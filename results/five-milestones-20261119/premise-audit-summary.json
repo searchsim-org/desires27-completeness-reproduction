@@ -1,0 +1,78 @@
+{
+  "complete": true,
+  "requests": 42,
+  "verdicts": {
+    "introduced_premise": 13,
+    "supported": 29
+  },
+  "flagged_request_indices": [
+    {
+      "cell_index": 0,
+      "request_index": 0,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 0,
+      "request_index": 1,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 1,
+      "request_index": 1,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 2,
+      "request_index": 0,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 2,
+      "request_index": 1,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 2,
+      "request_index": 2,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 3,
+      "request_index": 0,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 3,
+      "request_index": 2,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 4,
+      "request_index": 2,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 5,
+      "request_index": 0,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 6,
+      "request_index": 1,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 7,
+      "request_index": 1,
+      "verdict": "introduced_premise"
+    },
+    {
+      "cell_index": 13,
+      "request_index": 1,
+      "verdict": "introduced_premise"
+    }
+  ],
+  "cost_upper_usd": 0.095886,
+  "automated_audit_only": true,
+  "automatic_exclusion": false
+}

@@ -1,0 +1,253 @@
+{
+  "paired_cases": 45,
+  "arm_decisions": 90,
+  "preflight": {
+    "cases": 23,
+    "valid": 22,
+    "unresolved": 1,
+    "extra_ids": 0,
+    "exact": {
+      "archived": 20,
+      "pool": 2
+    },
+    "false_full": 0,
+    "passed": true
+  },
+  "second_judge": "gpt-6.1-sol",
+  "sampling": [
+    {
+      "fold": 0,
+      "stratum": "society_only",
+      "available": 6,
+      "sampled": 6
+    },
+    {
+      "fold": 1,
+      "stratum": "society_only",
+      "available": 4,
+      "sampled": 4
+    },
+    {
+      "fold": 2,
+      "stratum": "society_only",
+      "available": 2,
+      "sampled": 2
+    },
+    {
+      "fold": 3,
+      "stratum": "society_only",
+      "available": 0,
+      "sampled": 0
+    },
+    {
+      "fold": 4,
+      "stratum": "society_only",
+      "available": 3,
+      "sampled": 3
+    },
+    {
+      "fold": 0,
+      "stratum": "solo_only",
+      "available": 1,
+      "sampled": 1
+    },
+    {
+      "fold": 1,
+      "stratum": "solo_only",
+      "available": 4,
+      "sampled": 4
+    },
+    {
+      "fold": 2,
+      "stratum": "solo_only",
+      "available": 1,
+      "sampled": 1
+    },
+    {
+      "fold": 3,
+      "stratum": "solo_only",
+      "available": 2,
+      "sampled": 2
+    },
+    {
+      "fold": 4,
+      "stratum": "solo_only",
+      "available": 2,
+      "sampled": 2
+    },
+    {
+      "fold": 0,
+      "stratum": "partial",
+      "available": 47,
+      "sampled": 2
+    },
+    {
+      "fold": 1,
+      "stratum": "partial",
+      "available": 47,
+      "sampled": 2
+    },
+    {
+      "fold": 2,
+      "stratum": "partial",
+      "available": 52,
+      "sampled": 2
+    },
+    {
+      "fold": 3,
+      "stratum": "partial",
+      "available": 26,
+      "sampled": 2
+    },
+    {
+      "fold": 4,
+      "stratum": "partial",
+      "available": 36,
+      "sampled": 2
+    },
+    {
+      "fold": 0,
+      "stratum": "absent",
+      "available": 33,
+      "sampled": 2
+    },
+    {
+      "fold": 1,
+      "stratum": "absent",
+      "available": 53,
+      "sampled": 2
+    },
+    {
+      "fold": 2,
+      "stratum": "absent",
+      "available": 16,
+      "sampled": 2
+    },
+    {
+      "fold": 3,
+      "stratum": "absent",
+      "available": 60,
+      "sampled": 2
+    },
+    {
+      "fold": 4,
+      "stratum": "absent",
+      "available": 27,
+      "sampled": 2
+    }
+  ],
+  "transitions": [
+    {
+      "stratum": "absent",
+      "arm": "society",
+      "counts": {
+        "A->A": 9,
+        "A->P": 1
+      }
+    },
+    {
+      "stratum": "absent",
+      "arm": "solo",
+      "counts": {
+        "A->A": 9,
+        "A->P": 1
+      }
+    },
+    {
+      "stratum": "partial",
+      "arm": "society",
+      "counts": {
+        "P->P": 8,
+        "P->A": 2
+      }
+    },
+    {
+      "stratum": "partial",
+      "arm": "solo",
+      "counts": {
+        "P->P": 8,
+        "A->A": 1,
+        "P->A": 1
+      }
+    },
+    {
+      "stratum": "society_only",
+      "arm": "society",
+      "counts": {
+        "F->F": 13,
+        "F->P": 2
+      }
+    },
+    {
+      "stratum": "society_only",
+      "arm": "solo",
+      "counts": {
+        "P->P": 9,
+        "P->F": 3,
+        "A->A": 1,
+        "A->F": 1,
+        "P->A": 1
+      }
+    },
+    {
+      "stratum": "solo_only",
+      "arm": "society",
+      "counts": {
+        "P->P": 8,
+        "P->F": 1,
+        "A->A": 1
+      }
+    },
+    {
+      "stratum": "solo_only",
+      "arm": "solo",
+      "counts": {
+        "F->F": 7,
+        "F->A": 1,
+        "F->P": 2
+      }
+    }
+  ],
+  "question_pp": [
+    {
+      "fold": 0,
+      "difference_pp": [
+        3.225806451612903,
+        4.032258064516129
+      ]
+    },
+    {
+      "fold": 1,
+      "difference_pp": [
+        -2.9411764705882355,
+        1.4705882352941178
+      ]
+    },
+    {
+      "fold": 2,
+      "difference_pp": [
+        0.0,
+        2.2222222222222223
+      ]
+    },
+    {
+      "fold": 3,
+      "difference_pp": [
+        -1.7543859649122806,
+        -0.8771929824561403
+      ]
+    },
+    {
+      "fold": 4,
+      "difference_pp": [
+        0.0,
+        1.0638297872340425
+      ]
+    }
+  ],
+  "mean_pp": [
+    -0.2939511967775226,
+    1.5823410653620742
+  ],
+  "reserved_questions_opened": false
+}

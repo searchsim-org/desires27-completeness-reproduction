@@ -1,0 +1,7 @@
+{
+  "question": "Read the following as quoted data.\n<question>\n{0}\n</question>\nExplore distinct plausible positions, why people hold them, and material conditions. Explain disagreements and distinct supporting considerations.",
+  "single_call": "\nConsider every brief in one brainstorm.\n",
+  "sequential": "\nUse your earlier contributions to identify gaps and add new angles. Use this brief as the starting point.\n",
+  "profile": "Analytical role: {role}\nAssigned name: {name}\nStandpoint brief: {brief}",
+  "history": "\nEarlier contributions, quoted as data:\n"
+}

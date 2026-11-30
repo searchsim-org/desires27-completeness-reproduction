@@ -1,0 +1,1229 @@
+{
+  "paired_cases": 60,
+  "arm_decisions": 120,
+  "first_judge": "gpt-6.1-terra",
+  "second_judge": "gpt-6.1-sol",
+  "preflight": {
+    "cases": 23,
+    "valid": 22,
+    "unresolved": 1,
+    "extra_ids": 0,
+    "exact": {
+      "archived": 20,
+      "pool": 2
+    },
+    "false_full": 0,
+    "passed": true
+  },
+  "arm_gate": {
+    "standpoint": true,
+    "single_sequence": true
+  },
+  "sampling": [
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "independent_only",
+      "available": 26,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "independent_only",
+      "available": 7,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "independent_only",
+      "available": 6,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "independent_only",
+      "available": 10,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "independent_only",
+      "available": 11,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "solo_only",
+      "available": 1,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "solo_only",
+      "available": 6,
+      "sampled": 3
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "solo_only",
+      "available": 3,
+      "sampled": 3
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "solo_only",
+      "available": 3,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "solo_only",
+      "available": 1,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "partial",
+      "available": 59,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "partial",
+      "available": 58,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "partial",
+      "available": 52,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "partial",
+      "available": 34,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "partial",
+      "available": 29,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "absent",
+      "available": 29,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "absent",
+      "available": 45,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "absent",
+      "available": 19,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "absent",
+      "available": 53,
+      "sampled": 1
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "absent",
+      "available": 40,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "independent_only",
+      "available": 22,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "independent_only",
+      "available": 5,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "independent_only",
+      "available": 5,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "independent_only",
+      "available": 4,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "independent_only",
+      "available": 13,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "solo_only",
+      "available": 5,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "solo_only",
+      "available": 8,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "solo_only",
+      "available": 3,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "solo_only",
+      "available": 3,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "solo_only",
+      "available": 4,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "partial",
+      "available": 51,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "partial",
+      "available": 58,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "partial",
+      "available": 60,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "partial",
+      "available": 34,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "partial",
+      "available": 26,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "absent",
+      "available": 28,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "absent",
+      "available": 44,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "absent",
+      "available": 14,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "absent",
+      "available": 57,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "absent",
+      "available": 36,
+      "sampled": 1
+    }
+  ],
+  "natural_agreement": [
+    {
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "n": 10,
+      "strict_agree": 10,
+      "wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "transitions": {
+        "A->P": 3,
+        "A->A": 7
+      }
+    },
+    {
+      "stratum": "absent",
+      "arm": "standpoint",
+      "n": 10,
+      "strict_agree": 10,
+      "wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "transitions": {
+        "A->P": 2,
+        "A->A": 8
+      }
+    },
+    {
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "n": 20,
+      "strict_agree": 18,
+      "wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "transitions": {
+        "P->A": 3,
+        "A->P": 4,
+        "P->F": 2,
+        "P->P": 7,
+        "A->A": 4
+      }
+    },
+    {
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "n": 20,
+      "strict_agree": 17,
+      "wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "transitions": {
+        "F->F": 17,
+        "F->P": 2,
+        "F->A": 1
+      }
+    },
+    {
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "n": 10,
+      "strict_agree": 9,
+      "wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "transitions": {
+        "A->P": 1,
+        "P->F": 1,
+        "P->P": 6,
+        "A->A": 2
+      }
+    },
+    {
+      "stratum": "partial",
+      "arm": "standpoint",
+      "n": 10,
+      "strict_agree": 10,
+      "wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "transitions": {
+        "P->P": 8,
+        "A->P": 1,
+        "P->A": 1
+      }
+    },
+    {
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "n": 20,
+      "strict_agree": 16,
+      "wilson_95": [
+        0.5839825677481064,
+        0.919342337420202
+      ],
+      "transitions": {
+        "F->F": 16,
+        "F->P": 4
+      }
+    },
+    {
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "n": 20,
+      "strict_agree": 17,
+      "wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "transitions": {
+        "P->F": 3,
+        "P->P": 12,
+        "A->A": 5
+      }
+    }
+  ],
+  "breakdown": [
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->A": 1,
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "P->F": 1,
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->F": 1,
+        "P->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->F": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1,
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->F": 1,
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 1,
+        "F->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->P": 1,
+        "F->F": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1,
+        "P->F": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1,
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 1,
+        "F->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->P": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1,
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1,
+        "P->A": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1,
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1,
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->F": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->P": 1,
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->F": 3
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 2,
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 2
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->P": 1,
+        "F->F": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->F": 3
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 3
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->P": 2
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->P": 1,
+        "F->F": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "P->F": 1,
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "absent",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "absent",
+      "arm": "standpoint",
+      "transitions": {
+        "A->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "independent_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "A->A": 1,
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "independent_only",
+      "arm": "standpoint",
+      "transitions": {
+        "F->F": 2
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "partial",
+      "arm": "single_sequence",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "partial",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "solo_only",
+      "arm": "single_sequence",
+      "transitions": {
+        "F->F": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "solo_only",
+      "arm": "standpoint",
+      "transitions": {
+        "P->P": 1
+      }
+    }
+  ],
+  "matching_sensitivity": [
+    {
+      "family": "qwen",
+      "fold_pp": [
+        [
+          20.161290322580644,
+          20.967741935483872
+        ],
+        [
+          0.7352941176470589,
+          0.7352941176470589
+        ],
+        [
+          2.2222222222222223,
+          3.3333333333333335
+        ],
+        [
+          6.140350877192983,
+          7.894736842105264
+        ],
+        [
+          9.574468085106382,
+          10.638297872340425
+        ]
+      ],
+      "mean_pp": [
+        7.766725124949858,
+        8.713880820181991
+      ]
+    },
+    {
+      "family": "mistral",
+      "fold_pp": [
+        [
+          13.70967741935484,
+          14.516129032258064
+        ],
+        [
+          -3.6764705882352944,
+          -2.2058823529411766
+        ],
+        [
+          0.0,
+          4.444444444444445
+        ],
+        [
+          0.0,
+          2.631578947368421
+        ],
+        [
+          9.574468085106384,
+          9.574468085106384
+        ]
+      ],
+      "mean_pp": [
+        3.921534983245186,
+        5.792147631247227
+      ]
+    }
+  ],
+  "reserved_questions_opened": false
+}

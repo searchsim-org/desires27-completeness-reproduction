@@ -1,0 +1,4 @@
+import hashlib,importlib.util,json,os,pathlib,sys
+BASE=pathlib.Path('__COMPLETENESS_ARCHIVE__/interview-design-20261118');assert os.environ.get('SLURM_JOB_ID');selector=sys.argv[1];assert selector in ['complementary','top_individual','random']
+root=BASE/'facilitator-replay-v3/readout-shards'/selector;freeze=json.loads((root/'shard-freeze.json').read_text());assert hashlib.sha256(pathlib.Path(__file__).read_bytes()).hexdigest()==freeze['runner_sha256'];assert hashlib.sha256((root/'plan.json').read_bytes()).hexdigest()==freeze['shard_plan_sha256']
+sys.path.insert(0,str(BASE/'interaction-code'));spec=importlib.util.spec_from_file_location('fixed_original_runner',BASE/'interaction-code/run.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);module.ROOT=root;module.main('final','qwen')

@@ -1,0 +1,105 @@
+{
+  "human_ratings": 98,
+  "high_is": "4-5",
+  "low_is": "1-2",
+  "judge": "gpt-6.1-terra",
+  "counts": {
+    "high": {
+      "P": 36,
+      "A": 12,
+      "F": 2
+    },
+    "low": {
+      "P": 23,
+      "A": 23,
+      "F": 2
+    }
+  },
+  "by_question": [
+    {
+      "fold": 0,
+      "rating": "high",
+      "counts": {
+        "P": 9,
+        "F": 1
+      }
+    },
+    {
+      "fold": 0,
+      "rating": "low",
+      "counts": {
+        "P": 3,
+        "A": 6,
+        "F": 1
+      }
+    },
+    {
+      "fold": 1,
+      "rating": "high",
+      "counts": {
+        "A": 5,
+        "P": 5
+      }
+    },
+    {
+      "fold": 1,
+      "rating": "low",
+      "counts": {
+        "P": 6,
+        "A": 4
+      }
+    },
+    {
+      "fold": 2,
+      "rating": "high",
+      "counts": {
+        "P": 9,
+        "A": 1
+      }
+    },
+    {
+      "fold": 2,
+      "rating": "low",
+      "counts": {
+        "A": 3,
+        "P": 5
+      }
+    },
+    {
+      "fold": 3,
+      "rating": "high",
+      "counts": {
+        "P": 9,
+        "A": 1
+      }
+    },
+    {
+      "fold": 3,
+      "rating": "low",
+      "counts": {
+        "A": 7,
+        "P": 2,
+        "F": 1
+      }
+    },
+    {
+      "fold": 4,
+      "rating": "high",
+      "counts": {
+        "A": 5,
+        "F": 1,
+        "P": 4
+      }
+    },
+    {
+      "fold": 4,
+      "rating": "low",
+      "counts": {
+        "P": 7,
+        "A": 3
+      }
+    }
+  ],
+  "proxy": "respondent representation rating for released answers, not claim-level ground truth",
+  "reserved_questions_opened": false
+}

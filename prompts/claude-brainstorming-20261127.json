@@ -1,0 +1,10 @@
+{
+  "grade.15.4": "Work directly from the packet and produce the JSON reply yourself. Do not run scripts, open files, initiate tool calls, or validate the JSON with a tool.\n",
+  "run.93.14": {
+    "shared": "b80f2f48123c"
+  },
+  "run.82.21": {
+    "shared": "31ae7f09e8bd"
+  },
+  "run.90.14": ". Do not claim lived experience.\nUse the earlier contributions to identify gaps "
+}

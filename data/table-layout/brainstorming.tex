@@ -1,0 +1,21 @@
+\begin{table}[tb]
+\centering
+\caption{\textbf{Full-position recall by brainstorming procedure.}
+At 2,560 output tokens, ten independent agents and one agent using sequential brainstorming receive the same briefs. Paired entries list independent agents first. The output budget includes adaptive thinking for Opus and Fable. The rightmost columns score the first 300 visible words per procedure. Prompts and costs vary across those runs. Positive gains favor independent agents. Ranges reflect unresolved matches. Dashes indicate unavailable results.}
+\label{tab:public-coverage}
+\label{tab:family-brainstorming}
+\footnotesize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lrrr@{\hspace{8pt}}rr@{}}
+\toprule
+& \multicolumn{3}{c}{\shortstack{\textbf{2,560 output tokens}\\Five questions}}
+& \multicolumn{2}{c}{\shortstack{\textbf{300 visible words}\\Two shared questions}} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Model & \shortstack{Full-position\\recall (\%)}
+& \shortstack{Gain (pp)\\vs. sequential} & \shortstack{Mean input\\tokens}
+& \shortstack{Gain (pp)\\vs. single call} & \shortstack{Gain (pp)\\vs. sequential} \\
+\midrule
+@@ROWS@@
+\bottomrule
+\end{tabular}
+\end{table}

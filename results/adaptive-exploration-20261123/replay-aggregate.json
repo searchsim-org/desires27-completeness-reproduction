@@ -1,0 +1,774 @@
+{
+  "cells": [
+    {
+      "fold": 0,
+      "selector": "complementary",
+      "reference_count": 62,
+      "ten_updates": {
+        "against_private": [
+          -7.347670250896058,
+          10.483870967741936
+        ],
+        "against_ordinary": [
+          -10.931899641577061,
+          6.899641577060932
+        ],
+        "initial_tokens": 2613,
+        "update_cap": null,
+        "update_tokens": [
+          4329,
+          15978,
+          10153.5
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -17.025089605734767,
+          4.185867895545314
+        ],
+        "against_ordinary": [
+          -3.225806451612903,
+          4.057859703020993
+        ],
+        "initial_tokens": 2613,
+        "update_cap": 4329,
+        "update_tokens": [
+          4329,
+          3012,
+          3655.3928571428573
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.9007936507936507
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 0,
+      "selector": "top_individual",
+      "reference_count": 62,
+      "ten_updates": {
+        "against_private": [
+          -4.480286738351254,
+          6.451612903225806
+        ],
+        "against_ordinary": [
+          -7.2196620583717355,
+          4.480286738351254
+        ],
+        "initial_tokens": 2601,
+        "update_cap": null,
+        "update_tokens": [
+          4349,
+          16025,
+          10187
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -10.21505376344086,
+          2.5793650793650795
+        ],
+        "against_ordinary": [
+          -2.2593445980542755,
+          2.5473630312339988
+        ],
+        "initial_tokens": 2601,
+        "update_cap": 4349,
+        "update_tokens": [
+          4349,
+          3036,
+          3754.281746031746
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.9404761904761907
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 0,
+      "selector": "random",
+      "reference_count": 62,
+      "ten_updates": {
+        "against_private": [
+          -2.4193548387096775,
+          6.541218637992832
+        ],
+        "against_ordinary": [
+          -6.989247311827957,
+          3.539426523297491
+        ],
+        "initial_tokens": 2517,
+        "update_cap": null,
+        "update_tokens": [
+          4189,
+          15320,
+          9754.5
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -3.0913978494623655,
+          1.721710189452125
+        ],
+        "against_ordinary": [
+          -1.6129032258064515,
+          2.310547875064004
+        ],
+        "initial_tokens": 2517,
+        "update_cap": 4189,
+        "update_tokens": [
+          4189,
+          2921,
+          3539.4285714285716
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.8214285714285716
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 1,
+      "selector": "complementary",
+      "reference_count": 68,
+      "ten_updates": {
+        "against_private": [
+          -7.3120915032679745,
+          5.433006535947713
+        ],
+        "against_ordinary": [
+          -4.616013071895425,
+          5.473856209150327
+        ],
+        "initial_tokens": 2534,
+        "update_cap": null,
+        "update_tokens": [
+          4116,
+          14760,
+          9438
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -16.334033613445378,
+          -0.7294584500466854
+        ],
+        "against_ordinary": [
+          -1.1904761904761905,
+          6.76937441643324
+        ],
+        "initial_tokens": 2534,
+        "update_cap": 4116,
+        "update_tokens": [
+          4116,
+          2974,
+          3681.281746031746
+        ],
+        "update_turns": [
+          10,
+          2,
+          4.01984126984127
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 1,
+      "selector": "top_individual",
+      "reference_count": 68,
+      "ten_updates": {
+        "against_private": [
+          -5.678104575163399,
+          7.638888888888889
+        ],
+        "against_ordinary": [
+          -6.61764705882353,
+          7.92483660130719
+        ],
+        "initial_tokens": 2538,
+        "update_cap": null,
+        "update_tokens": [
+          4096,
+          14948,
+          9522
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -15.546218487394958,
+          -0.9978991596638657
+        ],
+        "against_ordinary": [
+          -1.1146125116713352,
+          3.5947712418300655
+        ],
+        "initial_tokens": 2538,
+        "update_cap": 4096,
+        "update_tokens": [
+          4096,
+          2981,
+          3529.34126984127
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.861111111111111
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 1,
+      "selector": "random",
+      "reference_count": 68,
+      "ten_updates": {
+        "against_private": [
+          -4.575163398692811,
+          9.967320261437909
+        ],
+        "against_ordinary": [
+          -10.988562091503269,
+          3.145424836601307
+        ],
+        "initial_tokens": 2562,
+        "update_cap": null,
+        "update_tokens": [
+          4117,
+          15152,
+          9634.5
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -8.30999066293184,
+          2.8302987861811393
+        ],
+        "against_ordinary": [
+          -1.4822595704948647,
+          8.193277310924369
+        ],
+        "initial_tokens": 2562,
+        "update_cap": 4117,
+        "update_tokens": [
+          4117,
+          3028,
+          3596.873015873016
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.9007936507936507
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 2,
+      "selector": "complementary",
+      "reference_count": 45,
+      "ten_updates": {
+        "against_private": [
+          -6.296296296296297,
+          -1.1111111111111112
+        ],
+        "against_ordinary": [
+          -0.4320987654320988,
+          4.444444444444445
+        ],
+        "initial_tokens": 2729,
+        "update_cap": null,
+        "update_tokens": [
+          4577,
+          17008,
+          10792.5
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -10.731922398589065,
+          -5.0
+        ],
+        "against_ordinary": [
+          -2.2045855379188715,
+          2.6455026455026456
+        ],
+        "initial_tokens": 2729,
+        "update_cap": 4577,
+        "update_tokens": [
+          4577,
+          3455,
+          3757.1190476190477
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.8214285714285716
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 2,
+      "selector": "top_individual",
+      "reference_count": 45,
+      "ten_updates": {
+        "against_private": [
+          -6.9753086419753085,
+          1.4197530864197532
+        ],
+        "against_ordinary": [
+          -2.6543209876543212,
+          6.9753086419753085
+        ],
+        "initial_tokens": 2724,
+        "update_cap": null,
+        "update_tokens": [
+          4524,
+          16768,
+          10646
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -12.292768959435627,
+          -4.091710758377425
+        ],
+        "against_ordinary": [
+          -0.9259259259259259,
+          6.763668430335097
+        ],
+        "initial_tokens": 2724,
+        "update_cap": 4524,
+        "update_tokens": [
+          4524,
+          3322,
+          3660.3174603174602
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.7817460317460316
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 2,
+      "selector": "random",
+      "reference_count": 45,
+      "ten_updates": {
+        "against_private": [
+          3.7125220458553794,
+          8.950617283950617
+        ],
+        "against_ordinary": [
+          -4.62962962962963,
+          2.724867724867725
+        ],
+        "initial_tokens": 2716,
+        "update_cap": null,
+        "update_tokens": [
+          4465,
+          16683,
+          10574
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -2.36331569664903,
+          0.652557319223986
+        ],
+        "against_ordinary": [
+          -0.9347442680776015,
+          3.668430335097002
+        ],
+        "initial_tokens": 2716,
+        "update_cap": 4465,
+        "update_tokens": [
+          4465,
+          3410,
+          3733.0238095238096
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.7817460317460316
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 3,
+      "selector": "complementary",
+      "reference_count": 57,
+      "ten_updates": {
+        "against_private": [
+          -4.455583402951824,
+          1.9980506822612085
+        ],
+        "against_ordinary": [
+          -1.824004455583403,
+          4.62962962962963
+        ],
+        "initial_tokens": 2752,
+        "update_cap": null,
+        "update_tokens": [
+          4435,
+          16014,
+          10224.5
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -12.496519075466445,
+          -2.6385407964355334
+        ],
+        "against_ordinary": [
+          2.199944305207463,
+          6.203007518796992
+        ],
+        "initial_tokens": 2752,
+        "update_cap": 4435,
+        "update_tokens": [
+          4435,
+          3383,
+          3890.5793650793653
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.7817460317460316
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 3,
+      "selector": "top_individual",
+      "reference_count": 57,
+      "ten_updates": {
+        "against_private": [
+          -0.9746588693957114,
+          9.468114731272626
+        ],
+        "against_ordinary": [
+          -7.894736842105264,
+          1.329713171818435
+        ],
+        "initial_tokens": 2765,
+        "update_cap": null,
+        "update_tokens": [
+          4440,
+          16290,
+          10365
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -10.533277638540797,
+          0.006961849067112317
+        ],
+        "against_ordinary": [
+          1.2461709830130883,
+          7.66499582289056
+        ],
+        "initial_tokens": 2765,
+        "update_cap": 4440,
+        "update_tokens": [
+          4440,
+          3434,
+          3904.2103174603176
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.7817460317460316
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 3,
+      "selector": "random",
+      "reference_count": 57,
+      "ten_updates": {
+        "against_private": [
+          -5.847953216374269,
+          5.680868838763575
+        ],
+        "against_ordinary": [
+          -5.019493177387914,
+          4.072681704260652
+        ],
+        "initial_tokens": 2679,
+        "update_cap": null,
+        "update_tokens": [
+          4310,
+          15588,
+          9949
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -10.066833751044278,
+          -0.29935950988582566
+        ],
+        "against_ordinary": [
+          -0.34809245335561123,
+          3.1397939292676136
+        ],
+        "initial_tokens": 2679,
+        "update_cap": 4310,
+        "update_tokens": [
+          4310,
+          3445,
+          3787.968253968254
+        ],
+        "update_turns": [
+          10,
+          2,
+          3.7817460317460316
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 4,
+      "selector": "complementary",
+      "reference_count": 47,
+      "ten_updates": {
+        "against_private": [
+          -3.900709219858156,
+          -1.0638297872340425
+        ],
+        "against_ordinary": [
+          -1.3002364066193852,
+          1.5366430260047281
+        ],
+        "initial_tokens": 2789,
+        "update_cap": null,
+        "update_tokens": [
+          4509,
+          16362,
+          10435.5
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -10.477879094900372,
+          -8.350219520432287
+        ],
+        "against_ordinary": [
+          1.2242485646740966,
+          3.3519081391421817
+        ],
+        "initial_tokens": 2789,
+        "update_cap": 4509,
+        "update_tokens": [
+          4509,
+          3278,
+          3976.9841269841268
+        ],
+        "update_turns": [
+          10,
+          2,
+          4.178571428571429
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 4,
+      "selector": "top_individual",
+      "reference_count": 47,
+      "ten_updates": {
+        "against_private": [
+          -2.6004728132387704,
+          7.2695035460992905
+        ],
+        "against_ordinary": [
+          -5.791962174940898,
+          4.078014184397163
+        ],
+        "initial_tokens": 2811,
+        "update_cap": null,
+        "update_tokens": [
+          4548,
+          16660,
+          10604
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -7.311719013846673,
+          3.368794326241135
+        ],
+        "against_ordinary": [
+          -2.1192164809186087,
+          0.303951367781155
+        ],
+        "initial_tokens": 2811,
+        "update_cap": 4548,
+        "update_tokens": [
+          4548,
+          3303,
+          3994.4880952380954
+        ],
+        "update_turns": [
+          10,
+          2,
+          4.178571428571429
+        ],
+        "mixed_assignments": 252
+      }
+    },
+    {
+      "fold": 4,
+      "selector": "random",
+      "reference_count": 47,
+      "ten_updates": {
+        "against_private": [
+          -3.309692671394799,
+          8.037825059101655
+        ],
+        "against_ordinary": [
+          -8.037825059101655,
+          2.7186761229314422
+        ],
+        "initial_tokens": 2793,
+        "update_cap": null,
+        "update_tokens": [
+          4604,
+          16381,
+          10492.5
+        ],
+        "update_turns": [
+          10,
+          10,
+          10
+        ],
+        "mixed_assignments": 252
+      },
+      "equal_token_cap": {
+        "against_private": [
+          -9.490037149611618,
+          0.40526849037487334
+        ],
+        "against_ordinary": [
+          0.008443093549476527,
+          2.414724755150287
+        ],
+        "initial_tokens": 2793,
+        "update_cap": 4604,
+        "update_tokens": [
+          4604,
+          3246,
+          4019.535714285714
+        ],
+        "update_turns": [
+          10,
+          2,
+          4.178571428571429
+        ],
+        "mixed_assignments": 252
+      }
+    }
+  ],
+  "unit": "question",
+  "token_proxy": "one unit per input or output token",
+  "metric": "archived binary full-position recall",
+  "reference_blind_assignments": true,
+  "reserved_questions_opened": false
+}

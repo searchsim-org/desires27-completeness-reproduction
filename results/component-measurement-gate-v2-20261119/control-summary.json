@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "model": "deepseek-flash",
+      "cases": 21,
+      "passed": false,
+      "errors": [
+        {
+          "case": "atomic_exact",
+          "unit": "c0",
+          "expected": true,
+          "observed": null
+        },
+        {
+          "case": "atomic_exact",
+          "unit": "whole",
+          "expected": true,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "cases": 21,
+      "passed": false,
+      "errors": [
+        {
+          "case": "disconnected_mentions",
+          "unit": "c0",
+          "expected": false,
+          "observed": null
+        },
+        {
+          "case": "disconnected_mentions",
+          "unit": "c1",
+          "expected": false,
+          "observed": null
+        },
+        {
+          "case": "disconnected_mentions",
+          "unit": "whole",
+          "expected": false,
+          "observed": null
+        }
+      ]
+    }
+  ],
+  "passed": false,
+  "stops": {
+    "deepseek-flash:stop": 21,
+    "claude-sonnet-5-5:end_turn": 21
+  }
+}

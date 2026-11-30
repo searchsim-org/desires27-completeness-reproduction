@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "items": 10,
+  "verdicts": {
+    "faithful": 6,
+    "not_faithful": 1,
+    "unclear": 3
+  },
+  "cost_upper_usd": 0.016074,
+  "no_score_replacement": true,
+  "human_validation": false
+}

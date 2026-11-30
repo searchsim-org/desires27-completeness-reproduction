@@ -1,0 +1,27 @@
+{
+  "endpoint_pairs": 1674,
+  "primary_records": 1674,
+  "secondary_records": 50,
+  "reference_maps": 279,
+  "maps_valid": 279,
+  "map_audits": 7,
+  "map_audits_passed": 7,
+  "controls_passed": 40,
+  "controls_total": 42,
+  "deepseek_spent": 0.6008733000000014,
+  "anthropic_spent": 0.25431799999999993,
+  "primary_labels_replaced": false,
+  "reserved_questions_opened": false,
+  "format_recovery_spent": 0.022500000000000006,
+  "negative_enum_normalized": {
+    "deepseek": 28,
+    "control_deepseek": 1
+  },
+  "literal_completion_deepseek": 0.0646296,
+  "literal_completion_anthropic": 0.034911999999999985,
+  "literal_reference_maps": 32,
+  "additional_negative_enum_normalizations": 1,
+  "independent_extracted_map_reviews": 5,
+  "deterministic_identity_fidelity_checks": 2,
+  "positive_class_audit_spent": 0.027238000000000002
+}

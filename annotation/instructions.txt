@@ -1,0 +1,14 @@
+Offline perspective annotation
+
+1. Give annotator_A1.html to reviewer A1 and annotator_A2.html to reviewer A2.
+2. Open your file directly in a modern browser. No server, installation or internet is needed.
+3. Follow the made-up walkthrough, then review one case at a time.
+4. Click Save answer & next to mark a case reviewed. Previous/Next preserve drafts.
+5. Use Save / return work to download a backup regularly and export an annotations ZIP.
+6. Return each reviewer's ZIP independently. Do not discuss judgments before both finish.
+
+Browser storage can be unavailable for local files; the tool shows a warning. Downloaded backups can be restored only to the same annotator and card pack. Closing the page without storage or a backup can lose work.
+
+Only saved cases enter the annotation export. The backup also contains drafts. No confidence or demographic questions are asked. Original ratings and model names are hidden. No automatic labels are treated as human judgments.
+
+This is instrument development, not a confirmatory test. The source is public OvertonBench data, Poole-Dayan et al., ICLR 2026, CC BY 4.0. https://huggingface.co/datasets/elinorpd/overtonbench

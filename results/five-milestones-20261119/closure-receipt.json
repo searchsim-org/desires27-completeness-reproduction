@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-19",
+  "remote_root": "interview-design-20261118/five-milestone-measurement-v3",
+  "expected_measurement_batches": 1121,
+  "attempted_batches": 1121,
+  "batch_states": {
+    "measured": 1121
+  },
+  "exact_request_cache_reuses": 57,
+  "providers": {
+    "anthropic": {
+      "cap": 50,
+      "charged_or_reserved": 49.736073999999995
+    },
+    "deepseek": {
+      "cap": 5,
+      "charged_or_reserved": 3.8108297999999987
+    }
+  },
+  "reference_counts_by_fold": [
+    62,
+    68,
+    45,
+    57,
+    47
+  ],
+  "artifact_sha256": {
+    "aggregate-report.json": "48045f4fcec050f6afe166d4373eafc7d9d07ff1f20fcec47459157c086a361b",
+    "canonical-union-report.json": "197be13ecbeb2df843385272fbcf9b3d914b440771adf319154b5ea92d07ac42",
+    "sensitivity-and-resources.json": "98e83c45432064b1dc0f56faf3d6c562af469e57f8756f109becc9fb98a204ea",
+    "fresh-family-supply.json": "dae4607855803be35ef83093cbc0edbfcaa082a9146b52ff675e33bb4ad7b781",
+    "fresh-selector-resampling.json": "5b857e5863864e8f68c6c1b00273f3fcf0072a411de7ef767cc85fc36a81aa25",
+    "screening-and-deployment-costs.json": "c77c4902fd8b84d6bfa5148fb3b5ab6b2752b671d11f50c13b96517e39ec0fcc",
+    "contrast-audit-summary.json": "1fa94826e411e63e46af80a14f15c72150f0c5a12f5807a82e59acfda3464cd3",
+    "consistency-audit-summary.json": "38a5977e6e36b7a19e79ce80d445610547f5560d099cb644a5dee6c148aace0c",
+    "contrast-audit-recovery-summary.json": "82d18608108385ef797402291a649c4091672956d23e5b1181401a7703309d8f",
+    "measurement-resolution-summary.json": "843ead09240afa864725aeed12d581baddb3a3c1515b083962fa0ec561adc05f",
+    "measurement-row-diagnosis.json": "ee106a29cac4a0e37e34b141c6422c1e62b186a3f7ccbb71cace91b869551837",
+    "paired-union-contrasts.json": "a69f853aea2da8718fc27547e19a4ff3e7c7038136565845f787ff601807691a"
+  },
+  "code_sha256": {
+    "analyze.py": "a442a42a45205b6797ad664908d761002c36767b469b54d84bbd8550aebeeaf7",
+    "analyze_all.py": "a738168375bf4af8270631d0b823d34443feabfd77c1594d5be88ffd726fcc5a",
+    "analyze_identity.py": "2ee13a68796f0107830c7e5b7064db76c18a6c1c836d994ec776b5b3bdf4988d",
+    "audit_consistency.py": "9d905525d1ffaedab7d2ed385375411838ce91b8e66e9cead9e9aa3dc68fd7e5",
+    "audit_contrasts.py": "8b61ab28e68da7f282bf556e616ed67456e3d972146bc5b0fde1bff7cf582bc8",
+    "audit_contrasts_identity.py": "308c84a3976df7709ff88d38ba5ff813a7d8d0a06249d09ced9c2ba4ffdadc9c",
+    "audit_facilitator.py": "678d10d8eab94cd08fb892af3a9f13baaa2914d57bd8a2343ebbd74e07648aa6",
+    "canonical_union_analysis.py": "641fcab3fef59f0a3cb199294d52b404221b11fadc1db6241ae40b4f9d4f491e",
+    "check_initial_consistency.py": "8115afad5859f93ca1c2b8c0fe373f18614473df43e549204a512e0784e5036f",
+    "collect_receipt.py": "d15552874c6693b66b44b01642519dd2020febebcbcf5abbb57beb2096892a2b",
+    "diagnose_measurement_rows.py": "ec265ee772d72596f8126e7f50e4fc753f332d0733a20d78a1032672d094bd48",
+    "facilitator_contract.py": "33ea7cf583bef8405cd26a814085c065a1c0aa45d5107bab9a7832e4ec5a752f",
+    "fresh_family_supply.py": "c70ba751e00d9172593a38b6da0fa84cb846a43782bffc1e6f2f4e26b565642c",
+    "fresh_family_supply_identity.py": "37fa321ec0749e07fdf1890e100c83c05870e62f679db4d3e618fa5b9e58a7f6",
+    "fresh_selector_resampling.py": "f4864467b7febeb903d22af85f099d4e086db85a7b88a5c7fc21ff4050f5f6d4",
+    "identified_inputs.py": "682d2689de5e0ff7ab45535548417ac4378ebf09dfed4f47f39f30e180dccf20",
+    "initial_readout.py": "411eb7b58ef5a912e6157f393504f8a03c98a71de07cc5185c9f652e5ac7b1a0",
+    "measure.py": "26273e75a421685c13dfa5eccee2916e02478423f692384f2ba4cad5ce2615aa",
+    "measure_after_generation.py": "e203deec77a52bde86b49169ee144b9857950ebf661f13b1a0f6d00dcff2b0b5",
+    "measure_all.py": "a928fb58290a0158bb2656cc60c15529e5cf9d444916ae324feb1caca47c02d2",
+    "measure_identity.py": "6bf9445664632ab2c4bc875e8c8c0a098a5106176427018f30aa17f594a6d41f",
+    "measure_initial_only.py": "537550a6fa2bec3f7437f9d25ddc6d42f624b103367a7ad617b04363f9ef586d",
+    "merge_readouts.py": "eb0b5cb4a7138d41caa13fa5641ace38f8d9060d979db711bc12663d45d003b1",
+    "paired_union_analysis.py": "e59ec536f851cfaadf27fdf4c0ca52e8971ea77c59f5d9dda47f5809e3b58b27",
+    "pre_resume.py": "7664fcdcb0df3b1a6ed9394fbbfd9dc15b4e0f131d92b7de84c6c98128349300",
+    "prepare_measurement.py": "4493cc3df28dc65e793a153453f0038db8162d1aea807fe2b3c04b1710054c33",
+    "prepare_measurement_all.py": "a9fe9d7f39b7246d99132715695aeeb0a2037b346bad9916b1901951fd668f9d",
+    "prepare_measurement_identity.py": "7ec6f4deae1c82664a33f9853cd2d433e73846733cb4fde54fa5fba229b4d244",
+    "prepare_readout_shards.py": "f0ca0c9262b9dac7b31d82e0bde42d44452f5367b628de1638b827b6db62ed32",
+    "prepare_replay.py": "6dd6eead0d79bf66ab08aab6efd82ec0ef0719fc2e690d37b429a14cc0473a42",
+    "prepare_replay_all.py": "d15948154aae5345028f83a53a66af918a9f19e37106aeaba27bb8d6ac6ba488",
+    "prepare_replay_identity.py": "5e436514d9dfd28de98ab56dd122b01fb70541763493b947df413001680b99a5",
+    "recover_contrast_audit.py": "ffe763339fadc89b65e8e2294645072b2b4196da6c4186c88c5b3b3016e7761d",
+    "recover_facilitator.py": "adfb4fda30814fbaa69daafc0d9a88db07ed2101ade142dce5423feec6645c7b",
+    "replay_all_integrity.py": "3475b8f0d1d6fd6459b62c804cc697b021757906756dff99af462be94442f448",
+    "replay_identity_integrity.py": "023702257465901c76432b4cad7d31a6ac0fdda9bc476ea34110f51a446a9daa",
+    "replay_integrity.py": "e6aa74ccaba6fec94faa5116bf741376b0d5f2054c8ac8d672b8aac21f301ef0",
+    "run_readout_shard.py": "cbc6ec68256fa6b1a736cfe5ead300393df644891ab8a44921010cdd8ec74d98",
+    "run_replay.py": "5c2c10a35d89dd42b7abe3ad3b5574ee1df99b28ab2d8d694739805fefe34927",
+    "run_replay_all.py": "8327674b32281a2cb9787917c9d4a738f8e3dc14b8b2c854e3057c2722153763",
+    "run_replay_identity.py": "f0d4511c3fee06be2ac2008fd148e19fbd935226bc8f49f4add108c7331eed14",
+    "screening_costs.py": "d77ca822f2d862acb73c34ed987a8f4bd6dcd49a37c081fe980aa2a5891827fb",
+    "sensitivity.py": "a3af47dd07651e16217f5b9ebdfef7635cd593f597120443c95e4ac5e05e5511",
+    "sensitivity_identity.py": "7e6d2341e44b190e164f7f9da5afba51bd2c86da183702d18ec0ef3d8af99e7b",
+    "verify_delivery.py": "d48efcf541cc8cdc83dc1d93d43bd51ae92d6f33744ca8ff3e2646df4c12b410"
+  },
+  "raw_processing_remote": true,
+  "manuscript_modified": false,
+  "overleaf_synced": false,
+  "reserved_questions_opened": false,
+  "all_semantic_labels_validated": false
+}

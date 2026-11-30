@@ -1,0 +1,31 @@
+{
+  "synthetic_passed": false,
+  "reference_passed": false,
+  "natural_run": false,
+  "natural_preliminary_consistency_passed": false,
+  "cleared_for_reserve": false,
+  "manuscript_modified": false,
+  "overleaf_synced": false,
+  "natural_skip_reason": "Frozen prerequisite failed; no revision or replacement.",
+  "execution_complete": true,
+  "stage_budget": {
+    "anthropic": {
+      "cap": 0.17,
+      "charged_or_reserved": 0.07096000000000001
+    },
+    "deepseek": {
+      "cap": 0.2,
+      "charged_or_reserved": 0.006214499999999996
+    }
+  },
+  "global_budget": {
+    "anthropic": {
+      "cap": 50,
+      "charged_or_reserved": 49.87675199999998
+    },
+    "deepseek": {
+      "cap": 5,
+      "charged_or_reserved": 3.8391812999999986
+    }
+  }
+}

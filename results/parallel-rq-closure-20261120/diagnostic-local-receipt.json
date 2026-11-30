@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "raw_files_remote": true,
+  "criterion_unchanged": true,
+  "primary_replaced": false,
+  "paid_provider_API_calls": 0,
+  "reserved_opened": false,
+  "manuscript_modified": false,
+  "overleaf_synced": false,
+  "aggregate_sha256": {
+    "diagnostic-aggregate.json": "032cc4d6bb4ccf370d6bd05fb942ce33c2eef2834ceb7fff4ed4df3672e911fd",
+    "diagnostic-inventory.json": "382efdd91cfecfc16bbb8d2f980c87efd82e4762c8d1b6752391b6ada4d2699b",
+    "diagnostic-natural-reasons.json": "4989076fe658a21bd71c2b45f9834ffc2e526dfb361fc2340422ba9e126a41cf"
+  }
+}

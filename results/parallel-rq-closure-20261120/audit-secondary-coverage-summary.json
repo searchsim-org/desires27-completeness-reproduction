@@ -1,0 +1,75 @@
+{
+  "all_secondary": {
+    "logical_entries": 50,
+    "status_counts": {
+      "completed_invalid_record": 4,
+      "resolved": 40,
+      "no_request_placeholder": 6
+    },
+    "verified_current_request_cases": 44,
+    "primary_full_entries": 4,
+    "primary_full_cases_with_verified_request": 3,
+    "resolved_table": {
+      "P/P": 4,
+      "A/P": 1,
+      "A/A": 28,
+      "P/A": 2,
+      "U/A": 1,
+      "F/P": 2,
+      "F/F": 1,
+      "P/F": 1
+    }
+  },
+  "top_three_endpoint_design": {
+    "logical_entries": 16,
+    "status_counts": {
+      "completed_invalid_record": 2,
+      "resolved": 11,
+      "no_request_placeholder": 3
+    },
+    "verified_current_request_cases": 13,
+    "primary_full_entries": 0,
+    "primary_full_cases_with_verified_request": 0,
+    "resolved_table": {
+      "A/A": 9,
+      "P/A": 1,
+      "P/P": 1
+    }
+  },
+  "positive_supplement_planned_cases": 8,
+  "positive_supplement_actual_request_cases": 6,
+  "positive_supplement_actual_status": {
+    "logical_entries": 6,
+    "status_counts": {
+      "resolved": 6
+    },
+    "verified_current_request_cases": 6,
+    "primary_full_entries": 3,
+    "primary_full_cases_with_verified_request": 3,
+    "resolved_table": {
+      "F/P": 2,
+      "P/P": 2,
+      "F/F": 1,
+      "P/F": 1
+    }
+  },
+  "placeholder_counts_by_selector": {
+    "complementary": 1,
+    "top_individual": 3,
+    "random": 2
+  },
+  "interpretation": "Logical U placeholders are not independent judgments. Same-criterion completed ambiguous votes remain distinct from no-call placeholders. Counts do not establish semantic truth.",
+  "providers": {
+    "anthropic": {
+      "cap": 51,
+      "charged_or_reserved": 50.98223799999993
+    },
+    "deepseek": {
+      "cap": 11,
+      "charged_or_reserved": 10.36356330000001
+    }
+  },
+  "no_API_calls": true,
+  "ledger_modified": false,
+  "raw_processing_remote": true
+}

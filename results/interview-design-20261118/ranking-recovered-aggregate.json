@@ -1,0 +1,2739 @@
+{
+  "measured": {
+    "deepseek-flash": {
+      "complete_packets": 138,
+      "expected_packets": 160,
+      "unresolved_decisions": 43
+    },
+    "claude-sonnet-5-5": {
+      "complete_packets": 40,
+      "expected_packets": 160,
+      "unresolved_decisions": 6587
+    }
+  },
+  "rows": [
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.4109362763395765,
+      "heldout_lower": 0.20967741935483872,
+      "heldout_upper": 0.24193548387096775
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.3641480761770927,
+      "heldout_lower": 0.2903225806451613,
+      "heldout_upper": 0.2903225806451613
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.28913358026114516,
+      "heldout_lower": 0.21483870967741936,
+      "heldout_upper": 0.23451612903225807
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.4396475126071332,
+      "heldout_lower": 0.08064516129032258,
+      "heldout_upper": 0.14516129032258066
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.41039045517423095,
+      "heldout_lower": 0.2903225806451613,
+      "heldout_upper": 0.2903225806451613
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.31104082634360203,
+      "heldout_lower": 0.21483870967741936,
+      "heldout_upper": 0.23451612903225807
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.15337647937114376,
+      "heldout_lower": 0.04838709677419355,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.1390489939910268,
+      "heldout_lower": 0.016129032258064516,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.09036691149024,
+      "heldout_lower": 0.036854838709677415,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 1.0,
+      "heldout_lower": 0.0,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 1.0,
+      "heldout_lower": 0.0,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 1.0,
+      "heldout_lower": 0.036854838709677415,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.10486390151431979,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.22580645161290322
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.09077282275358818,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.20967741935483872
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.053321658011842285,
+      "heldout_lower": 0.021612903225806453,
+      "heldout_upper": 0.23016129032258065
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.3867922439599206,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.22580645161290322
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.3533729113145818,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.22580645161290322
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2521180207898762,
+      "heldout_lower": 0.021612903225806453,
+      "heldout_upper": 0.23016129032258065
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.41457663548025864,
+      "heldout_lower": 0.2647058823529412,
+      "heldout_upper": 0.2647058823529412
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.35588377544180744,
+      "heldout_lower": 0.27941176470588236,
+      "heldout_upper": 0.29411764705882354
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2690286713265662,
+      "heldout_lower": 0.28139705882352944,
+      "heldout_upper": 0.29161764705882354
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.43492004720105,
+      "heldout_lower": 0.2647058823529412,
+      "heldout_upper": 0.2647058823529412
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.4061584125034618,
+      "heldout_lower": 0.2647058823529412,
+      "heldout_upper": 0.27941176470588236
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.29401633924951937,
+      "heldout_lower": 0.28139705882352944,
+      "heldout_upper": 0.29161764705882354
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.15551120422882875,
+      "heldout_lower": 0.04411764705882353,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.13750516763196025,
+      "heldout_lower": 0.0,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.07860700660654152,
+      "heldout_lower": 0.07588235294117647,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 1.0,
+      "heldout_lower": 0.029411764705882353,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 1.0,
+      "heldout_lower": 0.10294117647058823,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 1.0,
+      "heldout_lower": 0.07588235294117647,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.0978688284426463,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.2647058823529412
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.0890968986180849,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.25
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.0496473527676432,
+      "heldout_lower": 0.039338235294117646,
+      "heldout_upper": 0.27698529411764705
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.3744603587440346,
+      "heldout_lower": 0.07352941176470588,
+      "heldout_upper": 0.27941176470588236
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.355746908451637,
+      "heldout_lower": 0.058823529411764705,
+      "heldout_upper": 0.2647058823529412
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2456292730797481,
+      "heldout_lower": 0.039338235294117646,
+      "heldout_upper": 0.27698529411764705
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.3821150854952392,
+      "heldout_lower": 0.26666666666666666,
+      "heldout_upper": 0.3111111111111111
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.3439646367523638,
+      "heldout_lower": 0.26666666666666666,
+      "heldout_upper": 0.26666666666666666
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.27163159590227737,
+      "heldout_lower": 0.2962222222222222,
+      "heldout_upper": 0.31
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.40046003139181474,
+      "heldout_lower": 0.28888888888888886,
+      "heldout_upper": 0.3333333333333333
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.37401316232160603,
+      "heldout_lower": 0.26666666666666666,
+      "heldout_upper": 0.3111111111111111
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2958742300789116,
+      "heldout_lower": 0.2962222222222222,
+      "heldout_upper": 0.31
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.15265491740170403,
+      "heldout_lower": 0.022222222222222223,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.13914123518858107,
+      "heldout_lower": 0.044444444444444446,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.07894600915086983,
+      "heldout_lower": 0.069,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 1.0,
+      "heldout_lower": 0.044444444444444446,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 1.0,
+      "heldout_lower": 0.06666666666666667,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 1.0,
+      "heldout_lower": 0.069,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.0987707115501621,
+      "heldout_lower": 0.044444444444444446,
+      "heldout_upper": 0.2222222222222222
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.08964299424931985,
+      "heldout_lower": 0.022222222222222223,
+      "heldout_upper": 0.2
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.046750303506151225,
+      "heldout_lower": 0.044111111111111115,
+      "heldout_upper": 0.27255555555555555
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.3401197237916949,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.24444444444444444
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.3052525511161731,
+      "heldout_lower": 0.06666666666666667,
+      "heldout_upper": 0.4666666666666667
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.24582413164304842,
+      "heldout_lower": 0.044111111111111115,
+      "heldout_upper": 0.27255555555555555
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.3713650800059214,
+      "heldout_lower": 0.45614035087719296,
+      "heldout_upper": 0.49122807017543857
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.31755868670964155,
+      "heldout_lower": 0.2982456140350877,
+      "heldout_upper": 0.3157894736842105
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2600857338474168,
+      "heldout_lower": 0.31973684210526315,
+      "heldout_upper": 0.34271929824561403
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.39064320992638646,
+      "heldout_lower": 0.45614035087719296,
+      "heldout_upper": 0.49122807017543857
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.36751702396813224,
+      "heldout_lower": 0.2982456140350877,
+      "heldout_upper": 0.3333333333333333
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2818606639235424,
+      "heldout_lower": 0.31973684210526315,
+      "heldout_upper": 0.34271929824561403
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.1417728141359495,
+      "heldout_lower": 0.12280701754385964,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.1321850005158778,
+      "heldout_lower": 0.05263157894736842,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.07450080830204422,
+      "heldout_lower": 0.0906140350877193,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 1.0,
+      "heldout_lower": 0.05263157894736842,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 1.0,
+      "heldout_lower": 0.14035087719298245,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 1.0,
+      "heldout_lower": 0.0906140350877193,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.08993539191013857,
+      "heldout_lower": 0.03508771929824561,
+      "heldout_upper": 0.17543859649122806
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.08461624297396836,
+      "heldout_lower": 0.03508771929824561,
+      "heldout_upper": 0.19298245614035087
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.0445314727526792,
+      "heldout_lower": 0.051491228070175435,
+      "heldout_upper": 0.1724561403508772
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.39064320992638646,
+      "heldout_lower": 0.017543859649122806,
+      "heldout_upper": 0.21052631578947367
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.36419634085617775,
+      "heldout_lower": 0.07017543859649122,
+      "heldout_upper": 0.21052631578947367
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2649010369704963,
+      "heldout_lower": 0.051491228070175435,
+      "heldout_upper": 0.1724561403508772
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.4068308421274565,
+      "heldout_lower": 0.3191489361702128,
+      "heldout_upper": 0.3191489361702128
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.3620242296126147,
+      "heldout_lower": 0.2765957446808511,
+      "heldout_upper": 0.2978723404255319
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.2680378057136833,
+      "heldout_lower": 0.27797872340425533,
+      "heldout_upper": 0.3170212765957447
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.41524906510425336,
+      "heldout_lower": 0.3191489361702128,
+      "heldout_upper": 0.3191489361702128
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.39141338482195365,
+      "heldout_lower": 0.2765957446808511,
+      "heldout_upper": 0.2978723404255319
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.28617422420298055,
+      "heldout_lower": 0.27797872340425533,
+      "heldout_upper": 0.3170212765957447
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.1315077898731649,
+      "heldout_lower": 0.0,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.11279433958076722,
+      "heldout_lower": 0.0,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.06913137157805964,
+      "heldout_lower": 0.125531914893617,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 1.0,
+      "heldout_lower": 0.0851063829787234,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 1.0,
+      "heldout_lower": 0.1276595744680851,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 1.0,
+      "heldout_lower": 0.125531914893617,
+      "heldout_upper": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "training_recall": 0.0797266331546767,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.2765957446808511
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "training_recall": 0.0797266331546767,
+      "heldout_lower": 0.0,
+      "heldout_upper": 0.2765957446808511
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.03980141579835103,
+      "heldout_lower": 0.08351063829787234,
+      "heldout_upper": 0.3101063829787234
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "training_recall": 0.3552645449804144,
+      "heldout_lower": 0.0425531914893617,
+      "heldout_upper": 0.2765957446808511
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "training_recall": 0.33000987605002385,
+      "heldout_lower": 0.0425531914893617,
+      "heldout_upper": 0.3191489361702128
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "random_mean_200",
+      "training_recall": 0.23405495217328584,
+      "heldout_lower": 0.08351063829787234,
+      "heldout_upper": 0.3101063829787234
+    }
+  ],
+  "contrasts": [
+    {
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "comparator": "random_mean_200",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -2.483870967741936,
+          "upper_pp": 2.709677419354839
+        },
+        {
+          "fold": 1,
+          "lower_pp": -2.6911764705882355,
+          "upper_pp": -1.6691176470588265
+        },
+        {
+          "fold": 2,
+          "lower_pp": -4.333333333333334,
+          "upper_pp": 1.4888888888888896
+        },
+        {
+          "fold": 3,
+          "lower_pp": 11.342105263157892,
+          "upper_pp": 17.14912280701754
+        },
+        {
+          "fold": 4,
+          "lower_pp": 0.21276595744680882,
+          "upper_pp": 4.117021276595745
+        }
+      ],
+      "mean_lower_pp": 0.4092980897882391,
+      "mean_upper_pp": 4.759118548959638
+    },
+    {
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "comparator": "top_individual",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -8.06451612903226,
+          "upper_pp": -4.838709677419356
+        },
+        {
+          "fold": 1,
+          "lower_pp": -2.941176470588236,
+          "upper_pp": -1.470588235294118
+        },
+        {
+          "fold": 2,
+          "lower_pp": 0.0,
+          "upper_pp": 4.4444444444444455
+        },
+        {
+          "fold": 3,
+          "lower_pp": 14.035087719298245,
+          "upper_pp": 19.298245614035086
+        },
+        {
+          "fold": 4,
+          "lower_pp": 2.127659574468088,
+          "upper_pp": 4.255319148936171
+        }
+      ],
+      "mean_lower_pp": 1.0314109388291675,
+      "mean_upper_pp": 4.3377422589404455
+    },
+    {
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "comparator": "random_mean_200",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -15.387096774193548,
+          "upper_pp": -6.96774193548387
+        },
+        {
+          "fold": 1,
+          "lower_pp": -2.6911764705882355,
+          "upper_pp": -1.6691176470588265
+        },
+        {
+          "fold": 2,
+          "lower_pp": -2.1111111111111134,
+          "upper_pp": 3.7111111111111095
+        },
+        {
+          "fold": 3,
+          "lower_pp": 11.342105263157892,
+          "upper_pp": 17.14912280701754
+        },
+        {
+          "fold": 4,
+          "lower_pp": 0.21276595744680882,
+          "upper_pp": 4.117021276595745
+        }
+      ],
+      "mean_lower_pp": -1.7269026270576393,
+      "mean_upper_pp": 3.26807912243634
+    },
+    {
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "comparator": "top_individual",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -20.967741935483875,
+          "upper_pp": -14.516129032258066
+        },
+        {
+          "fold": 1,
+          "lower_pp": -1.470588235294118,
+          "upper_pp": 0.0
+        },
+        {
+          "fold": 2,
+          "lower_pp": -2.2222222222222254,
+          "upper_pp": 6.666666666666665
+        },
+        {
+          "fold": 3,
+          "lower_pp": 12.280701754385964,
+          "upper_pp": 19.298245614035086
+        },
+        {
+          "fold": 4,
+          "lower_pp": 2.127659574468088,
+          "upper_pp": 4.255319148936171
+        }
+      ],
+      "mean_lower_pp": -2.050438212829233,
+      "mean_upper_pp": 3.140820479475971
+    },
+    {
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "comparator": "random_mean_200",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -95.16129032258065,
+          "upper_pp": 96.31451612903226
+        },
+        {
+          "fold": 1,
+          "lower_pp": -95.58823529411765,
+          "upper_pp": 92.41176470588235
+        },
+        {
+          "fold": 2,
+          "lower_pp": -97.77777777777777,
+          "upper_pp": 93.10000000000001
+        },
+        {
+          "fold": 3,
+          "lower_pp": -87.71929824561404,
+          "upper_pp": 90.93859649122807
+        },
+        {
+          "fold": 4,
+          "lower_pp": -100.0,
+          "upper_pp": 87.44680851063829
+        }
+      ],
+      "mean_lower_pp": -95.24932032801803,
+      "mean_upper_pp": 92.0423371673562
+    },
+    {
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "comparator": "top_individual",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -95.16129032258065,
+          "upper_pp": 98.38709677419355
+        },
+        {
+          "fold": 1,
+          "lower_pp": -95.58823529411765,
+          "upper_pp": 100.0
+        },
+        {
+          "fold": 2,
+          "lower_pp": -97.77777777777777,
+          "upper_pp": 95.55555555555556
+        },
+        {
+          "fold": 3,
+          "lower_pp": -87.71929824561404,
+          "upper_pp": 94.73684210526316
+        },
+        {
+          "fold": 4,
+          "lower_pp": -100.0,
+          "upper_pp": 100.0
+        }
+      ],
+      "mean_lower_pp": -95.24932032801803,
+      "mean_upper_pp": 97.73589888700245
+    },
+    {
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "comparator": "random_mean_200",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -100.0,
+          "upper_pp": 96.31451612903226
+        },
+        {
+          "fold": 1,
+          "lower_pp": -97.05882352941177,
+          "upper_pp": 92.41176470588235
+        },
+        {
+          "fold": 2,
+          "lower_pp": -95.55555555555556,
+          "upper_pp": 93.10000000000001
+        },
+        {
+          "fold": 3,
+          "lower_pp": -94.73684210526316,
+          "upper_pp": 90.93859649122807
+        },
+        {
+          "fold": 4,
+          "lower_pp": -91.48936170212765,
+          "upper_pp": 87.44680851063829
+        }
+      ],
+      "mean_lower_pp": -95.76811657847163,
+      "mean_upper_pp": 92.0423371673562
+    },
+    {
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "comparator": "top_individual",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -100.0,
+          "upper_pp": 100.0
+        },
+        {
+          "fold": 1,
+          "lower_pp": -97.05882352941177,
+          "upper_pp": 89.70588235294117
+        },
+        {
+          "fold": 2,
+          "lower_pp": -95.55555555555556,
+          "upper_pp": 93.33333333333333
+        },
+        {
+          "fold": 3,
+          "lower_pp": -94.73684210526316,
+          "upper_pp": 85.96491228070175
+        },
+        {
+          "fold": 4,
+          "lower_pp": -91.48936170212765,
+          "upper_pp": 87.2340425531915
+        }
+      ],
+      "mean_lower_pp": -95.76811657847163,
+      "mean_upper_pp": 91.24763410403355
+    },
+    {
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "comparator": "random_mean_200",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -23.016129032258064,
+          "upper_pp": 20.419354838709676
+        },
+        {
+          "fold": 1,
+          "lower_pp": -27.698529411764707,
+          "upper_pp": 22.536764705882355
+        },
+        {
+          "fold": 2,
+          "lower_pp": -22.81111111111111,
+          "upper_pp": 17.81111111111111
+        },
+        {
+          "fold": 3,
+          "lower_pp": -13.736842105263158,
+          "upper_pp": 12.394736842105262
+        },
+        {
+          "fold": 4,
+          "lower_pp": -31.01063829787234,
+          "upper_pp": 19.308510638297875
+        }
+      ],
+      "mean_lower_pp": -23.654649991653876,
+      "mean_upper_pp": 18.494095627221256
+    },
+    {
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "comparator": "top_individual",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -20.967741935483872,
+          "upper_pp": 22.58064516129032
+        },
+        {
+          "fold": 1,
+          "lower_pp": -25.0,
+          "upper_pp": 26.47058823529412
+        },
+        {
+          "fold": 2,
+          "lower_pp": -15.555555555555555,
+          "upper_pp": 20.0
+        },
+        {
+          "fold": 3,
+          "lower_pp": -15.789473684210526,
+          "upper_pp": 14.035087719298245
+        },
+        {
+          "fold": 4,
+          "lower_pp": -27.659574468085108,
+          "upper_pp": 27.659574468085108
+        }
+      ],
+      "mean_lower_pp": -20.994469128667014,
+      "mean_upper_pp": 22.149179116793558
+    },
+    {
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "comparator": "random_mean_200",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -23.016129032258064,
+          "upper_pp": 20.419354838709676
+        },
+        {
+          "fold": 1,
+          "lower_pp": -20.345588235294116,
+          "upper_pp": 24.00735294117647
+        },
+        {
+          "fold": 2,
+          "lower_pp": -27.255555555555556,
+          "upper_pp": 20.03333333333333
+        },
+        {
+          "fold": 3,
+          "lower_pp": -15.491228070175438,
+          "upper_pp": 15.903508771929825
+        },
+        {
+          "fold": 4,
+          "lower_pp": -26.75531914893617,
+          "upper_pp": 19.308510638297875
+        }
+      ],
+      "mean_lower_pp": -22.57276400844387,
+      "mean_upper_pp": 19.934412104689436
+    },
+    {
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "comparator": "top_individual",
+      "folds": [
+        {
+          "fold": 0,
+          "lower_pp": -22.58064516129032,
+          "upper_pp": 22.58064516129032
+        },
+        {
+          "fold": 1,
+          "lower_pp": -19.11764705882353,
+          "upper_pp": 22.058823529411764
+        },
+        {
+          "fold": 2,
+          "lower_pp": -46.666666666666664,
+          "upper_pp": 17.777777777777775
+        },
+        {
+          "fold": 3,
+          "lower_pp": -19.298245614035086,
+          "upper_pp": 14.035087719298245
+        },
+        {
+          "fold": 4,
+          "lower_pp": -27.659574468085108,
+          "upper_pp": 23.404255319148938
+        }
+      ],
+      "mean_lower_pp": -27.06455579378014,
+      "mean_upper_pp": 19.971317901385408
+    }
+  ],
+  "rosters": [
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "mistral:role-07",
+        "mistral:role-02",
+        "qwen:role-05",
+        "qwen:role-14",
+        "mistral:role-03",
+        "qwen:role-10",
+        "qwen:role-09",
+        "qwen:role-01"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "mistral:role-12",
+        "qwen:role-09",
+        "mistral:role-11",
+        "mistral:role-07",
+        "qwen:role-05",
+        "qwen:role-00",
+        "qwen:role-13",
+        "qwen:role-08"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-06",
+        "mistral:role-02",
+        "mistral:role-07",
+        "qwen:role-05",
+        "mistral:role-09",
+        "qwen:role-01",
+        "qwen:role-08",
+        "qwen:role-10"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "mistral:role-12",
+        "mistral:role-11",
+        "qwen:role-06",
+        "mistral:role-07",
+        "qwen:role-09",
+        "qwen:role-05",
+        "qwen:role-00",
+        "qwen:role-13"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-12",
+        "qwen:role-08",
+        "mistral:role-05",
+        "qwen:role-15",
+        "qwen:role-11",
+        "qwen:role-14",
+        "mistral:role-06",
+        "mistral:role-07",
+        "mistral:role-10"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-15",
+        "qwen:role-12",
+        "qwen:role-08",
+        "qwen:role-11",
+        "mistral:role-12",
+        "qwen:role-06",
+        "mistral:role-05",
+        "mistral:role-02",
+        "mistral:role-11"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-01",
+        "mistral:role-02",
+        "mistral:role-03",
+        "mistral:role-04",
+        "qwen:role-00",
+        "qwen:role-01",
+        "qwen:role-02",
+        "qwen:role-03",
+        "qwen:role-04"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-03",
+        "qwen:role-07",
+        "qwen:role-09",
+        "mistral:role-15",
+        "qwen:role-13",
+        "mistral:role-01",
+        "qwen:role-11",
+        "mistral:role-02",
+        "qwen:role-10"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-12",
+        "mistral:role-05",
+        "mistral:role-11",
+        "qwen:role-14",
+        "qwen:role-15",
+        "mistral:role-08",
+        "qwen:role-08",
+        "qwen:role-13",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-12",
+        "qwen:role-10",
+        "mistral:role-11",
+        "qwen:role-08",
+        "mistral:role-08",
+        "qwen:role-12",
+        "mistral:role-05",
+        "qwen:role-00",
+        "qwen:role-13"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-09",
+        "qwen:role-06",
+        "mistral:role-07",
+        "mistral:role-02",
+        "mistral:role-10",
+        "mistral:role-03",
+        "qwen:role-13",
+        "qwen:role-10",
+        "qwen:role-01"
+      ]
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-09",
+        "qwen:role-06",
+        "mistral:role-07",
+        "mistral:role-05",
+        "mistral:role-12",
+        "mistral:role-10",
+        "qwen:role-13",
+        "qwen:role-05",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-13",
+        "mistral:role-07",
+        "qwen:role-14",
+        "qwen:role-09",
+        "qwen:role-03",
+        "qwen:role-10",
+        "mistral:role-03",
+        "mistral:role-09"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "mistral:role-12",
+        "mistral:role-11",
+        "mistral:role-14",
+        "qwen:role-09",
+        "qwen:role-14",
+        "qwen:role-13",
+        "qwen:role-00",
+        "qwen:role-05"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-06",
+        "mistral:role-07",
+        "mistral:role-09",
+        "qwen:role-03",
+        "qwen:role-09",
+        "qwen:role-14",
+        "mistral:role-03"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-06",
+        "mistral:role-11",
+        "mistral:role-12",
+        "mistral:role-14",
+        "qwen:role-09",
+        "qwen:role-13",
+        "qwen:role-14",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-08",
+        "mistral:role-05",
+        "qwen:role-15",
+        "mistral:role-13",
+        "mistral:role-06",
+        "qwen:role-11",
+        "qwen:role-14",
+        "mistral:role-10",
+        "qwen:role-04"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-15",
+        "qwen:role-08",
+        "qwen:role-11",
+        "mistral:role-05",
+        "mistral:role-13",
+        "mistral:role-02",
+        "qwen:role-10",
+        "mistral:role-11",
+        "qwen:role-14"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-01",
+        "mistral:role-02",
+        "mistral:role-03",
+        "mistral:role-04",
+        "qwen:role-00",
+        "qwen:role-01",
+        "qwen:role-02",
+        "qwen:role-03",
+        "qwen:role-04"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-01",
+        "mistral:role-03",
+        "qwen:role-07",
+        "qwen:role-09",
+        "qwen:role-13",
+        "qwen:role-06",
+        "qwen:role-03",
+        "mistral:role-02",
+        "mistral:role-08"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-13",
+        "mistral:role-11",
+        "qwen:role-14",
+        "mistral:role-05",
+        "qwen:role-15",
+        "mistral:role-08",
+        "qwen:role-08",
+        "qwen:role-00",
+        "qwen:role-01"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-13",
+        "qwen:role-10",
+        "mistral:role-11",
+        "qwen:role-08",
+        "mistral:role-08",
+        "mistral:role-05",
+        "qwen:role-00",
+        "qwen:role-02",
+        "qwen:role-15"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-09",
+        "qwen:role-06",
+        "mistral:role-10",
+        "mistral:role-04",
+        "qwen:role-03",
+        "mistral:role-07",
+        "qwen:role-10",
+        "mistral:role-03"
+      ]
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-06",
+        "qwen:role-09",
+        "qwen:role-13",
+        "qwen:role-14",
+        "mistral:role-14",
+        "mistral:role-04",
+        "mistral:role-07",
+        "mistral:role-12",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "qwen:role-09",
+        "mistral:role-07",
+        "qwen:role-13",
+        "mistral:role-02",
+        "qwen:role-14",
+        "mistral:role-03",
+        "qwen:role-03",
+        "qwen:role-06",
+        "mistral:role-11"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "qwen:role-09",
+        "mistral:role-12",
+        "mistral:role-07",
+        "mistral:role-11",
+        "mistral:role-10",
+        "qwen:role-05",
+        "qwen:role-13",
+        "qwen:role-14",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "qwen:role-13",
+        "qwen:role-06",
+        "mistral:role-02",
+        "mistral:role-07",
+        "qwen:role-09",
+        "qwen:role-03",
+        "qwen:role-01",
+        "mistral:role-03",
+        "mistral:role-11"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "qwen:role-09",
+        "mistral:role-12",
+        "mistral:role-07",
+        "qwen:role-06",
+        "mistral:role-11",
+        "qwen:role-13",
+        "mistral:role-10",
+        "qwen:role-05",
+        "qwen:role-14"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-08",
+        "qwen:role-06",
+        "qwen:role-15",
+        "mistral:role-13",
+        "mistral:role-10",
+        "qwen:role-11",
+        "qwen:role-14",
+        "mistral:role-07",
+        "mistral:role-09"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-15",
+        "qwen:role-11",
+        "qwen:role-08",
+        "mistral:role-12",
+        "qwen:role-06",
+        "mistral:role-02",
+        "mistral:role-10",
+        "qwen:role-12",
+        "mistral:role-13"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-01",
+        "mistral:role-02",
+        "mistral:role-03",
+        "mistral:role-04",
+        "qwen:role-00",
+        "qwen:role-01",
+        "qwen:role-02",
+        "qwen:role-03",
+        "qwen:role-04"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-03",
+        "qwen:role-00",
+        "qwen:role-01",
+        "qwen:role-07",
+        "qwen:role-09",
+        "mistral:role-06",
+        "qwen:role-05",
+        "mistral:role-01",
+        "mistral:role-02"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-12",
+        "mistral:role-13",
+        "qwen:role-14",
+        "qwen:role-15",
+        "mistral:role-08",
+        "qwen:role-08",
+        "mistral:role-09",
+        "qwen:role-13",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-12",
+        "mistral:role-13",
+        "qwen:role-10",
+        "mistral:role-08",
+        "mistral:role-10",
+        "qwen:role-13",
+        "qwen:role-02",
+        "qwen:role-15",
+        "qwen:role-08"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "qwen:role-09",
+        "qwen:role-06",
+        "mistral:role-07",
+        "mistral:role-02",
+        "qwen:role-13",
+        "mistral:role-04",
+        "mistral:role-03",
+        "mistral:role-10",
+        "qwen:role-03",
+        "qwen:role-01"
+      ]
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "qwen:role-09",
+        "mistral:role-07",
+        "qwen:role-13",
+        "qwen:role-06",
+        "qwen:role-14",
+        "mistral:role-10",
+        "mistral:role-02",
+        "qwen:role-00",
+        "mistral:role-05",
+        "mistral:role-00"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-13",
+        "mistral:role-07",
+        "mistral:role-02",
+        "qwen:role-14",
+        "mistral:role-04",
+        "qwen:role-09",
+        "qwen:role-03",
+        "qwen:role-10",
+        "mistral:role-11"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-09",
+        "mistral:role-11",
+        "mistral:role-07",
+        "mistral:role-12",
+        "qwen:role-14",
+        "qwen:role-05",
+        "mistral:role-13",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-06",
+        "mistral:role-02",
+        "mistral:role-07",
+        "qwen:role-09",
+        "mistral:role-04",
+        "qwen:role-03",
+        "qwen:role-01",
+        "mistral:role-11"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-06",
+        "qwen:role-09",
+        "mistral:role-11",
+        "mistral:role-07",
+        "qwen:role-01",
+        "mistral:role-12",
+        "mistral:role-14",
+        "qwen:role-14"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-12",
+        "mistral:role-05",
+        "qwen:role-15",
+        "mistral:role-13",
+        "mistral:role-10",
+        "qwen:role-11",
+        "mistral:role-06",
+        "qwen:role-08",
+        "qwen:role-06"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "qwen:role-15",
+        "qwen:role-12",
+        "qwen:role-11",
+        "mistral:role-05",
+        "mistral:role-02",
+        "mistral:role-10",
+        "qwen:role-06",
+        "mistral:role-13",
+        "qwen:role-10"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-01",
+        "mistral:role-02",
+        "mistral:role-03",
+        "mistral:role-04",
+        "qwen:role-00",
+        "qwen:role-01",
+        "qwen:role-02",
+        "qwen:role-03",
+        "qwen:role-04"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-03",
+        "mistral:role-04",
+        "mistral:role-07",
+        "mistral:role-08",
+        "qwen:role-04",
+        "qwen:role-07",
+        "qwen:role-09",
+        "qwen:role-14",
+        "qwen:role-13"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-13",
+        "mistral:role-11",
+        "mistral:role-10",
+        "qwen:role-13",
+        "mistral:role-05",
+        "qwen:role-15",
+        "qwen:role-00",
+        "qwen:role-01",
+        "qwen:role-02"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-14",
+        "mistral:role-13",
+        "qwen:role-10",
+        "qwen:role-12",
+        "mistral:role-05",
+        "mistral:role-11",
+        "qwen:role-00",
+        "mistral:role-10",
+        "qwen:role-13",
+        "qwen:role-02"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-06",
+        "mistral:role-02",
+        "mistral:role-07",
+        "qwen:role-09",
+        "mistral:role-04",
+        "qwen:role-03",
+        "qwen:role-01",
+        "mistral:role-11"
+      ]
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-06",
+        "qwen:role-09",
+        "mistral:role-07",
+        "qwen:role-14",
+        "mistral:role-05",
+        "mistral:role-04",
+        "mistral:role-14",
+        "qwen:role-07"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-13",
+        "qwen:role-01",
+        "qwen:role-09",
+        "mistral:role-03",
+        "qwen:role-03",
+        "mistral:role-07",
+        "mistral:role-02",
+        "qwen:role-14"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-09",
+        "mistral:role-11",
+        "mistral:role-12",
+        "qwen:role-13",
+        "qwen:role-00",
+        "qwen:role-05",
+        "qwen:role-07",
+        "mistral:role-07"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-13",
+        "mistral:role-02",
+        "qwen:role-01",
+        "qwen:role-03",
+        "qwen:role-09",
+        "mistral:role-07",
+        "qwen:role-14",
+        "mistral:role-03"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-04",
+        "mistral:role-00",
+        "qwen:role-09",
+        "mistral:role-11",
+        "mistral:role-12",
+        "qwen:role-13",
+        "qwen:role-00",
+        "mistral:role-07",
+        "qwen:role-01",
+        "qwen:role-05"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "qwen:role-08",
+        "qwen:role-12",
+        "mistral:role-05",
+        "mistral:role-13",
+        "mistral:role-10",
+        "mistral:role-08",
+        "qwen:role-14",
+        "qwen:role-06",
+        "mistral:role-06",
+        "qwen:role-04"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "qwen:role-08",
+        "qwen:role-12",
+        "mistral:role-12",
+        "qwen:role-06",
+        "mistral:role-05",
+        "mistral:role-13",
+        "mistral:role-10",
+        "mistral:role-11",
+        "qwen:role-14",
+        "qwen:role-00"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-01",
+        "mistral:role-02",
+        "mistral:role-03",
+        "mistral:role-04",
+        "qwen:role-00",
+        "qwen:role-01",
+        "qwen:role-02",
+        "qwen:role-03",
+        "qwen:role-04"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "mistral:role-02",
+        "mistral:role-03",
+        "qwen:role-02",
+        "qwen:role-07",
+        "qwen:role-09",
+        "qwen:role-10",
+        "qwen:role-11",
+        "mistral:role-01",
+        "mistral:role-08"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-13",
+        "mistral:role-12",
+        "mistral:role-11",
+        "mistral:role-08",
+        "qwen:role-14",
+        "mistral:role-05",
+        "qwen:role-08",
+        "qwen:role-13",
+        "qwen:role-00",
+        "qwen:role-01"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "known_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-13",
+        "mistral:role-12",
+        "mistral:role-11",
+        "qwen:role-08",
+        "mistral:role-08",
+        "qwen:role-12",
+        "mistral:role-05",
+        "qwen:role-00",
+        "qwen:role-13",
+        "qwen:role-14"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "complementary",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-09",
+        "qwen:role-13",
+        "mistral:role-02",
+        "mistral:role-04",
+        "qwen:role-14",
+        "mistral:role-10",
+        "mistral:role-03",
+        "qwen:role-03",
+        "qwen:role-01"
+      ]
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "scenario": "possible_full",
+      "selector": "top_individual",
+      "candidate_ids": [
+        "mistral:role-00",
+        "qwen:role-09",
+        "qwen:role-13",
+        "qwen:role-00",
+        "qwen:role-07",
+        "mistral:role-02",
+        "mistral:role-04",
+        "qwen:role-14",
+        "mistral:role-07",
+        "mistral:role-11"
+      ]
+    }
+  ],
+  "stability": [
+    {
+      "fold": 0,
+      "selector": "complementary",
+      "measurement_scenario_mean_jaccard": 0.2144013880855986
+    },
+    {
+      "fold": 1,
+      "selector": "complementary",
+      "measurement_scenario_mean_jaccard": 0.2504658109921268
+    },
+    {
+      "fold": 2,
+      "selector": "complementary",
+      "measurement_scenario_mean_jaccard": 0.2920884355868876
+    },
+    {
+      "fold": 3,
+      "selector": "complementary",
+      "measurement_scenario_mean_jaccard": 0.28860795780300424
+    },
+    {
+      "fold": 4,
+      "selector": "complementary",
+      "measurement_scenario_mean_jaccard": 0.344329331945431
+    },
+    {
+      "fold": 0,
+      "selector": "top_individual",
+      "measurement_scenario_mean_jaccard": 0.30441736912325146
+    },
+    {
+      "fold": 1,
+      "selector": "top_individual",
+      "measurement_scenario_mean_jaccard": 0.30342201085235143
+    },
+    {
+      "fold": 2,
+      "selector": "top_individual",
+      "measurement_scenario_mean_jaccard": 0.2414809304902184
+    },
+    {
+      "fold": 3,
+      "selector": "top_individual",
+      "measurement_scenario_mean_jaccard": 0.26931613851118497
+    },
+    {
+      "fold": 4,
+      "selector": "top_individual",
+      "measurement_scenario_mean_jaccard": 0.30397344886508976
+    }
+  ],
+  "family_supply": [
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.15056451612903227,
+      "upper_recall": 0.16620967741935483
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.2378225806451613,
+      "upper_recall": 0.24975806451612903
+    },
+    {
+      "fold": 0,
+      "channel": "deepseek-flash",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.21129032258064517,
+      "upper_recall": 0.23225806451612904
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.06266129032258064,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.01032258064516129,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "claude-sonnet-5-5",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.03717741935483871,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.042016129032258064,
+      "upper_recall": 0.14379032258064517
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.0,
+      "upper_recall": 0.24975806451612903
+    },
+    {
+      "fold": 0,
+      "channel": "both_primary",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.01967741935483871,
+      "upper_recall": 0.22620967741935483
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.27176470588235296,
+      "upper_recall": 0.28911764705882353
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.2611029411764706,
+      "upper_recall": 0.2611029411764706
+    },
+    {
+      "fold": 1,
+      "channel": "deepseek-flash",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.28058823529411764,
+      "upper_recall": 0.2886029411764706
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.07286764705882354,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.0863235294117647,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "claude-sonnet-5-5",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.07551470588235294,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.04522058823529412,
+      "upper_recall": 0.27625
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.0375,
+      "upper_recall": 0.25522058823529414
+    },
+    {
+      "fold": 1,
+      "channel": "both_primary",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.041176470588235294,
+      "upper_recall": 0.27397058823529413
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.32066666666666666,
+      "upper_recall": 0.32066666666666666
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.2383333333333333,
+      "upper_recall": 0.2702222222222222
+    },
+    {
+      "fold": 2,
+      "channel": "deepseek-flash",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.2698888888888889,
+      "upper_recall": 0.2862222222222222
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.09755555555555555,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.041444444444444443,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "claude-sonnet-5-5",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.07077777777777777,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.061,
+      "upper_recall": 0.3032222222222222
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.036000000000000004,
+      "upper_recall": 0.21333333333333332
+    },
+    {
+      "fold": 2,
+      "channel": "both_primary",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.047,
+      "upper_recall": 0.24066666666666667
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.4114912280701754,
+      "upper_recall": 0.4364035087719298
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.15736842105263157,
+      "upper_recall": 0.1793859649122807
+    },
+    {
+      "fold": 3,
+      "channel": "deepseek-flash",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.3128947368421052,
+      "upper_recall": 0.33499999999999996
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.05991228070175438,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.11008771929824561,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "claude-sonnet-5-5",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.09271929824561403,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.05552631578947368,
+      "upper_recall": 0.17236842105263156
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.04614035087719298,
+      "upper_recall": 0.1624561403508772
+    },
+    {
+      "fold": 3,
+      "channel": "both_primary",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.055175438596491225,
+      "upper_recall": 0.18114035087719296
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.26393617021276594,
+      "upper_recall": 0.27872340425531916
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.24712765957446808,
+      "upper_recall": 0.31627659574468087
+    },
+    {
+      "fold": 4,
+      "channel": "deepseek-flash",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.2763829787234043,
+      "upper_recall": 0.31436170212765957
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.10436170212765956,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.13074468085106383,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "claude-sonnet-5-5",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.12393617021276596,
+      "upper_recall": 1.0
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "population": "mistral_only",
+      "draws": 200,
+      "lower_recall": 0.08446808510638297,
+      "upper_recall": 0.27872340425531916
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "population": "qwen_only",
+      "draws": 200,
+      "lower_recall": 0.06723404255319149,
+      "upper_recall": 0.30861702127659574
+    },
+    {
+      "fold": 4,
+      "channel": "both_primary",
+      "population": "mixed",
+      "draws": 200,
+      "lower_recall": 0.08106382978723403,
+      "upper_recall": 0.30531914893617024
+    }
+  ],
+  "interpretation": [
+    "Provisional automated development analysis. No human accuracy or validation claim.",
+    "Intervals assign unresolved labels; they do not bound semantic error.",
+    "Five dependent development folds; no confirmatory significance or selected test roster.",
+    "Interview selection responses evaluated here; transfer to fresh initial answers must be tested separately.",
+    "All 32 candidates and all five questions retained even when labels missing."
+  ]
+}

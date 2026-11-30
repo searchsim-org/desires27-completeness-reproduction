@@ -1,0 +1,29 @@
+{
+  "status": "complete corrected development review and local scientific report",
+  "sha256": {
+    "corrected-hosted-results.json": "d411fcc683f820115a8e08c00b51ce196b4438dca0cb9c46bdbb7e35dcba8719",
+    "corrected-summary.json": "d9bdd5841cea2cc71f3b32466ae815eca82dd28977cfbe71dabe4a98b6717830",
+    "corrected-generation-expenditure.json": "02a68e7039f7085ae6467a5b0943c519a148b74e0eb330af78fac0dd1a81bf1f",
+    "corrected-comparison.png": "ec92ab12f22f27e6cd505f19f801315c72600e0a6b2b611435e1a1d27543846f",
+    "corrected-comparison.svg": "873a9e990431c05795123c55eb0314724a4a692580ec8b79c27d1d04aa8bcd6f",
+    "replay-hosted-analysis-contract.json": "7a8fcb2bec4d1d360f9deae8de69cf455eff4624d86c1eed52edeef1a20cb009",
+    "reference-census-aggregate.json": "29e06fc0764c468112b3240970734f6163d184af2eaec4bdeb7a35cf1f0b30f2",
+    "hosted-audit-results.json": "13808760d75e8a282204cfb4d99f2a3c8c5d4356abfcb90ef1bea21c9f6f5db1",
+    "diagnostic-aggregate.json": "032cc4d6bb4ccf370d6bd05fb942ce33c2eef2834ceb7fff4ed4df3672e911fd",
+    "budget-closure.json": "66f14ee99e1101ede9576920d334c80ed9ba749db1f54bb924f8b765b0d61622",
+    "milestone-results.md": "b577ff9604d452e093e8878abd2c3579f65df65b536536bd7aedc8235e4c6710"
+  },
+  "raw_files_remote": true,
+  "raw_packets_transit_hosted_contexts": true,
+  "paid_API_calls_for_corrected_review": 0,
+  "caps": {
+    "DeepSeek": 11,
+    "Anthropic": 51
+  },
+  "measurement_gate_released": false,
+  "reserved_55_opened": false,
+  "manuscript_modified_by_this_work": false,
+  "overleaf_synced": false,
+  "arithmetic_check_script": "experiments/parallel-rq-closure-20261120/replay_results_check.py",
+  "visual_QA": "Generated PNG inspected; text and panels legible; ranges identified as unresolved-label ranges, not confidence intervals."
+}

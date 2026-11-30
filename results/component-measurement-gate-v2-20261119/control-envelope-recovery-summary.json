@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "model": "deepseek-flash",
+      "cases": 21,
+      "all_judgments_correct_after_envelope_recovery": true,
+      "errors": []
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "cases": 21,
+      "all_judgments_correct_after_envelope_recovery": true,
+      "errors": []
+    }
+  ],
+  "new_API_calls": 0,
+  "original_strict_summary_preserved": true,
+  "frozen_gate_result_replaced": false,
+  "no_natural_scoring_triggered": true,
+  "recovery_scope": "Remove surrounding prose, or collapse identical atomic component/whole votes. Reject conflicting votes or nonexact evidence."
+}

@@ -1,0 +1,18 @@
+{
+  "nominated_witnesses": 54,
+  "judge": "gpt-6.1-sol",
+  "original_set_counts": {
+    "0": 82,
+    "1": 82
+  },
+  "verification_counts": {
+    "1": {
+      "F": 39,
+      "P": 4
+    },
+    "0": {
+      "F": 11
+    }
+  },
+  "reserved_questions_opened": false
+}

@@ -1,0 +1,19 @@
+{
+  "cases": 164,
+  "judge": "gpt-6.1-terra",
+  "counts": {
+    "1": {
+      "F": 43,
+      "P": 31,
+      "A": 8
+    },
+    "0": {
+      "P": 16,
+      "A": 55,
+      "F": 11
+    }
+  },
+  "topics": 41,
+  "source_sha256": "ef8f7577e5968b1551ff484afb105f625a145ffc077c71cc22f619429e3becee",
+  "reserved_questions_opened": false
+}

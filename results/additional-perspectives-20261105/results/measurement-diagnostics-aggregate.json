@@ -1,0 +1,215 @@
+{
+  "additional_unique_class_counts": [
+    {
+      "channel": "all_parent_components_supported",
+      "stage": "all_stages",
+      "condition": "all_conditions",
+      "unique_class_count": 4
+    },
+    {
+      "channel": "all_parent_components_supported",
+      "stage": "endpoint",
+      "condition": "deliberation",
+      "unique_class_count": 2
+    },
+    {
+      "channel": "all_parent_components_supported",
+      "stage": "endpoint",
+      "condition": "private_continuation",
+      "unique_class_count": 2
+    },
+    {
+      "channel": "all_parent_components_supported",
+      "stage": "public_cumulative",
+      "condition": "deliberation",
+      "unique_class_count": 2
+    },
+    {
+      "channel": "all_parent_components_supported",
+      "stage": "public_cumulative",
+      "condition": "private_continuation",
+      "unique_class_count": 2
+    },
+    {
+      "channel": "known_family_refinement",
+      "stage": "all_stages",
+      "condition": "all_conditions",
+      "unique_class_count": 7
+    },
+    {
+      "channel": "known_family_refinement",
+      "stage": "endpoint",
+      "condition": "deliberation",
+      "unique_class_count": 2
+    },
+    {
+      "channel": "known_family_refinement",
+      "stage": "endpoint",
+      "condition": "private_continuation",
+      "unique_class_count": 3
+    },
+    {
+      "channel": "known_family_refinement",
+      "stage": "public_cumulative",
+      "condition": "deliberation",
+      "unique_class_count": 5
+    },
+    {
+      "channel": "known_family_refinement",
+      "stage": "public_cumulative",
+      "condition": "private_continuation",
+      "unique_class_count": 5
+    },
+    {
+      "channel": "new_family_parent_components_supported",
+      "stage": "all_stages",
+      "condition": "all_conditions",
+      "unique_class_count": 1
+    },
+    {
+      "channel": "new_family_parent_components_supported",
+      "stage": "endpoint",
+      "condition": "deliberation",
+      "unique_class_count": 0
+    },
+    {
+      "channel": "new_family_parent_components_supported",
+      "stage": "endpoint",
+      "condition": "private_continuation",
+      "unique_class_count": 1
+    },
+    {
+      "channel": "new_family_parent_components_supported",
+      "stage": "public_cumulative",
+      "condition": "deliberation",
+      "unique_class_count": 1
+    },
+    {
+      "channel": "new_family_parent_components_supported",
+      "stage": "public_cumulative",
+      "condition": "private_continuation",
+      "unique_class_count": 1
+    },
+    {
+      "channel": "new_underlying_family",
+      "stage": "all_stages",
+      "condition": "all_conditions",
+      "unique_class_count": 9
+    },
+    {
+      "channel": "new_underlying_family",
+      "stage": "endpoint",
+      "condition": "deliberation",
+      "unique_class_count": 3
+    },
+    {
+      "channel": "new_underlying_family",
+      "stage": "endpoint",
+      "condition": "private_continuation",
+      "unique_class_count": 6
+    },
+    {
+      "channel": "new_underlying_family",
+      "stage": "public_cumulative",
+      "condition": "deliberation",
+      "unique_class_count": 7
+    },
+    {
+      "channel": "new_underlying_family",
+      "stage": "public_cumulative",
+      "condition": "private_continuation",
+      "unique_class_count": 5
+    },
+    {
+      "channel": "reviewed_own_claim",
+      "stage": "all_stages",
+      "condition": "all_conditions",
+      "unique_class_count": 20
+    },
+    {
+      "channel": "reviewed_own_claim",
+      "stage": "endpoint",
+      "condition": "deliberation",
+      "unique_class_count": 5
+    },
+    {
+      "channel": "reviewed_own_claim",
+      "stage": "endpoint",
+      "condition": "private_continuation",
+      "unique_class_count": 11
+    },
+    {
+      "channel": "reviewed_own_claim",
+      "stage": "public_cumulative",
+      "condition": "deliberation",
+      "unique_class_count": 12
+    },
+    {
+      "channel": "reviewed_own_claim",
+      "stage": "public_cumulative",
+      "condition": "private_continuation",
+      "unique_class_count": 11
+    },
+    {
+      "channel": "reviewed_speaker_own_claim",
+      "stage": "all_stages",
+      "condition": "all_conditions",
+      "unique_class_count": 18
+    },
+    {
+      "channel": "reviewed_speaker_own_claim",
+      "stage": "endpoint",
+      "condition": "deliberation",
+      "unique_class_count": 5
+    },
+    {
+      "channel": "reviewed_speaker_own_claim",
+      "stage": "endpoint",
+      "condition": "private_continuation",
+      "unique_class_count": 11
+    },
+    {
+      "channel": "reviewed_speaker_own_claim",
+      "stage": "public_cumulative",
+      "condition": "deliberation",
+      "unique_class_count": 10
+    },
+    {
+      "channel": "reviewed_speaker_own_claim",
+      "stage": "public_cumulative",
+      "condition": "private_continuation",
+      "unique_class_count": 9
+    }
+  ],
+  "endpoint_instrument_disagreements": {
+    "position": {
+      "denominator_count": 3348,
+      "atomic_expression_count": 182,
+      "raw_set_count": 537,
+      "concordant_count": 175,
+      "atomic_hit_raw_not_expressed": 0,
+      "atomic_hit_qualified_variant": 6,
+      "atomic_hit_partial": 1,
+      "atomic_hit_raw_unclear": 0,
+      "raw_hit_atomic_not_matched": 362,
+      "raw_unclear_count": 5,
+      "raw_qualified_variant_count": 32,
+      "raw_partial_count": 596
+    },
+    "consideration": {
+      "denominator_count": 3804,
+      "atomic_expression_count": 101,
+      "raw_set_count": 406,
+      "concordant_count": 69,
+      "atomic_hit_raw_not_expressed": 6,
+      "atomic_hit_qualified_variant": 2,
+      "atomic_hit_partial": 24,
+      "atomic_hit_raw_unclear": 0,
+      "raw_hit_atomic_not_matched": 337,
+      "raw_unclear_count": 20,
+      "raw_qualified_variant_count": 28,
+      "raw_partial_count": 728
+    }
+  },
+  "interpretation": "Pooled unique classes are descriptive, not equal-setting comparisons; direct-source disagreement is not certified error or ground truth."
+}

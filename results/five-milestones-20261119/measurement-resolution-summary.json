@@ -1,0 +1,82 @@
+{
+  "primary/update_facilitated": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 40,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 42
+  },
+  "primary/update_ordinary": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 19,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 67
+  },
+  "primary/final_private": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 117,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 22
+  },
+  "primary/update_private": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 22,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 68
+  },
+  "primary/initial_pool": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 35,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 82
+  },
+  "primary/final_direct": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 137,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 18
+  },
+  "primary/final_facilitated": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 182,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 20
+  },
+  "primary/final_single": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 79,
+    "semantic_unresolved_rows": 2,
+    "full_rows": 18
+  },
+  "primary/final_ordinary": {
+    "expected_decisions": 837,
+    "batches": 57,
+    "stop_stop": 57,
+    "missing_or_invalid_rows": 140,
+    "semantic_unresolved_rows": 0,
+    "full_rows": 22
+  },
+  "individual_initial/individual_initial": {
+    "expected_decisions": 8928,
+    "batches": 608,
+    "stop_stop": 608,
+    "missing_or_invalid_rows": 707,
+    "semantic_unresolved_rows": 1,
+    "full_rows": 295
+  }
+}

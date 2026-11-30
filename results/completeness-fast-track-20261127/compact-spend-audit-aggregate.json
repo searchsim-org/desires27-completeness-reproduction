@@ -1,0 +1,739 @@
+{
+  "pairs": 113,
+  "arm_decisions": 226,
+  "strict_disagreements": 33,
+  "full": {
+    "mistral": {
+      "by_question": [
+        {
+          "fold": 0,
+          "independent": [
+            24.193548387096776,
+            25.806451612903224
+          ],
+          "solo": [
+            15.32258064516129,
+            16.129032258064516
+          ],
+          "difference": [
+            8.064516129032258,
+            10.483870967741936
+          ],
+          "independent_only": [
+            11.29032258064516,
+            12.903225806451612
+          ],
+          "solo_only": [
+            2.419354838709677,
+            3.225806451612903
+          ]
+        },
+        {
+          "fold": 1,
+          "independent": [
+            19.852941176470587,
+            20.588235294117645
+          ],
+          "solo": [
+            18.38235294117647,
+            20.588235294117645
+          ],
+          "difference": [
+            -0.7352941176470589,
+            2.2058823529411766
+          ],
+          "independent_only": [
+            5.882352941176471,
+            7.352941176470588
+          ],
+          "solo_only": [
+            5.147058823529412,
+            6.61764705882353
+          ]
+        },
+        {
+          "fold": 2,
+          "independent": [
+            12.222222222222221,
+            13.333333333333332
+          ],
+          "solo": [
+            7.777777777777778,
+            8.88888888888889
+          ],
+          "difference": [
+            3.3333333333333335,
+            5.555555555555555
+          ],
+          "independent_only": [
+            4.444444444444445,
+            6.666666666666667
+          ],
+          "solo_only": [
+            1.1111111111111112,
+            1.1111111111111112
+          ]
+        },
+        {
+          "fold": 3,
+          "independent": [
+            14.912280701754385,
+            19.29824561403509
+          ],
+          "solo": [
+            21.05263157894737,
+            22.80701754385965
+          ],
+          "difference": [
+            -7.894736842105264,
+            -1.7543859649122806
+          ],
+          "independent_only": [
+            0.0,
+            2.631578947368421
+          ],
+          "solo_only": [
+            4.385964912280702,
+            7.894736842105264
+          ]
+        },
+        {
+          "fold": 4,
+          "independent": [
+            28.72340425531915,
+            30.851063829787233
+          ],
+          "solo": [
+            36.170212765957444,
+            38.297872340425535
+          ],
+          "difference": [
+            -9.574468085106382,
+            -5.319148936170213
+          ],
+          "independent_only": [
+            2.127659574468085,
+            4.25531914893617
+          ],
+          "solo_only": [
+            9.574468085106382,
+            11.702127659574469
+          ]
+        }
+      ],
+      "mean": {
+        "independent": [
+          19.980879348572625,
+          21.975465936835306
+        ],
+        "solo": [
+          19.74111114180407,
+          21.342209265071247
+        ],
+        "difference": [
+          -1.3613299164986226,
+          2.234354795031235
+        ],
+        "independent_only": [
+          4.748955908146832,
+          6.761946349178691
+        ],
+        "solo_only": [
+          4.527591554147457,
+          6.110285824645455
+        ]
+      }
+    },
+    "qwen": {
+      "by_question": [
+        {
+          "fold": 0,
+          "independent": [
+            20.967741935483872,
+            20.967741935483872
+          ],
+          "solo": [
+            4.032258064516129,
+            4.838709677419355
+          ],
+          "difference": [
+            16.129032258064516,
+            16.935483870967744
+          ],
+          "independent_only": [
+            16.129032258064516,
+            16.935483870967744
+          ],
+          "solo_only": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "fold": 1,
+          "independent": [
+            14.705882352941176,
+            15.441176470588236
+          ],
+          "solo": [
+            14.705882352941176,
+            17.647058823529413
+          ],
+          "difference": [
+            -2.9411764705882355,
+            0.7352941176470589
+          ],
+          "independent_only": [
+            1.4705882352941178,
+            2.9411764705882355
+          ],
+          "solo_only": [
+            2.2058823529411766,
+            4.411764705882353
+          ]
+        },
+        {
+          "fold": 2,
+          "independent": [
+            14.444444444444445,
+            16.666666666666668
+          ],
+          "solo": [
+            2.2222222222222223,
+            3.3333333333333335
+          ],
+          "difference": [
+            11.11111111111111,
+            14.444444444444445
+          ],
+          "independent_only": [
+            12.222222222222223,
+            14.444444444444445
+          ],
+          "solo_only": [
+            0.0,
+            1.1111111111111112
+          ]
+        },
+        {
+          "fold": 3,
+          "independent": [
+            17.54385964912281,
+            21.05263157894737
+          ],
+          "solo": [
+            11.403508771929825,
+            13.157894736842106
+          ],
+          "difference": [
+            4.385964912280701,
+            9.649122807017543
+          ],
+          "independent_only": [
+            9.649122807017543,
+            10.526315789473685
+          ],
+          "solo_only": [
+            0.8771929824561403,
+            5.2631578947368425
+          ]
+        },
+        {
+          "fold": 4,
+          "independent": [
+            27.659574468085108,
+            31.914893617021278
+          ],
+          "solo": [
+            22.340425531914896,
+            24.46808510638298
+          ],
+          "difference": [
+            3.1914893617021276,
+            9.574468085106382
+          ],
+          "independent_only": [
+            7.446808510638298,
+            12.76595744680851
+          ],
+          "solo_only": [
+            3.1914893617021276,
+            4.25531914893617
+          ]
+        }
+      ],
+      "mean": {
+        "independent": [
+          19.064300570015483,
+          21.208622053741486
+        ],
+        "solo": [
+          10.94085938870485,
+          12.689016335501437
+        ],
+        "difference": [
+          6.375284234514044,
+          10.267762665036635
+        ],
+        "independent_only": [
+          9.38355480664734,
+          11.522675604456524
+        ],
+        "solo_only": [
+          1.254912939419889,
+          3.0082705721332954
+        ]
+      }
+    }
+  },
+  "sampling": [
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "independent_only",
+      "available": 21,
+      "sampled": 4
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "independent_only",
+      "available": 4,
+      "sampled": 4
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "independent_only",
+      "available": 13,
+      "sampled": 4
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "independent_only",
+      "available": 11,
+      "sampled": 4
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "independent_only",
+      "available": 9,
+      "sampled": 4
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "solo_only",
+      "available": 0,
+      "sampled": 0
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "solo_only",
+      "available": 4,
+      "sampled": 4
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "solo_only",
+      "available": 0,
+      "sampled": 0
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "solo_only",
+      "available": 6,
+      "sampled": 6
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "solo_only",
+      "available": 3,
+      "sampled": 3
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "partial",
+      "available": 51,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "partial",
+      "available": 58,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "partial",
+      "available": 55,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "partial",
+      "available": 37,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "partial",
+      "available": 36,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 0,
+      "stratum": "absent",
+      "available": 47,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 1,
+      "stratum": "absent",
+      "available": 51,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 2,
+      "stratum": "absent",
+      "available": 20,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 3,
+      "stratum": "absent",
+      "available": 51,
+      "sampled": 2
+    },
+    {
+      "family": "qwen",
+      "fold": 4,
+      "stratum": "absent",
+      "available": 25,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "independent_only",
+      "available": 15,
+      "sampled": 5
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "independent_only",
+      "available": 10,
+      "sampled": 5
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "independent_only",
+      "available": 6,
+      "sampled": 4
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "independent_only",
+      "available": 2,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "independent_only",
+      "available": 4,
+      "sampled": 4
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "solo_only",
+      "available": 4,
+      "sampled": 4
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "solo_only",
+      "available": 8,
+      "sampled": 5
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "solo_only",
+      "available": 1,
+      "sampled": 1
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "solo_only",
+      "available": 7,
+      "sampled": 5
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "solo_only",
+      "available": 10,
+      "sampled": 5
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "partial",
+      "available": 61,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "partial",
+      "available": 60,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "partial",
+      "available": 65,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "partial",
+      "available": 31,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "partial",
+      "available": 28,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 0,
+      "stratum": "absent",
+      "available": 28,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 1,
+      "stratum": "absent",
+      "available": 39,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 2,
+      "stratum": "absent",
+      "available": 12,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 3,
+      "stratum": "absent",
+      "available": 57,
+      "sampled": 2
+    },
+    {
+      "family": "mistral",
+      "fold": 4,
+      "stratum": "absent",
+      "available": 28,
+      "sampled": 2
+    }
+  ],
+  "model": "gpt-6.1-sol",
+  "transitions": [
+    {
+      "family": "mistral",
+      "stratum": "absent",
+      "arm": "independent",
+      "counts": {
+        "A->A": 9,
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "stratum": "absent",
+      "arm": "solo",
+      "counts": {
+        "A->A": 9,
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "stratum": "independent_only",
+      "arm": "independent",
+      "counts": {
+        "F->F": 15,
+        "F->P": 5
+      }
+    },
+    {
+      "family": "mistral",
+      "stratum": "independent_only",
+      "arm": "solo",
+      "counts": {
+        "A->A": 5,
+        "A->P": 1,
+        "P->P": 9,
+        "P->F": 4,
+        "A->F": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "stratum": "partial",
+      "arm": "independent",
+      "counts": {
+        "P->P": 6,
+        "A->A": 1,
+        "P->A": 1,
+        "P->F": 1,
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "stratum": "partial",
+      "arm": "solo",
+      "counts": {
+        "P->P": 5,
+        "A->A": 2,
+        "P->A": 1,
+        "P->F": 2
+      }
+    },
+    {
+      "family": "mistral",
+      "stratum": "solo_only",
+      "arm": "independent",
+      "counts": {
+        "P->P": 9,
+        "P->F": 4,
+        "A->A": 5,
+        "P->A": 1,
+        "A->P": 1
+      }
+    },
+    {
+      "family": "mistral",
+      "stratum": "solo_only",
+      "arm": "solo",
+      "counts": {
+        "F->F": 19,
+        "F->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "absent",
+      "arm": "independent",
+      "counts": {
+        "A->A": 10
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "absent",
+      "arm": "solo",
+      "counts": {
+        "A->A": 9,
+        "A->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "independent_only",
+      "arm": "independent",
+      "counts": {
+        "F->F": 17,
+        "F->P": 3
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "independent_only",
+      "arm": "solo",
+      "counts": {
+        "A->F": 1,
+        "A->A": 5,
+        "A->P": 2,
+        "P->P": 8,
+        "P->A": 1,
+        "P->F": 3
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "partial",
+      "arm": "independent",
+      "counts": {
+        "P->P": 6,
+        "P->A": 2,
+        "A->A": 1,
+        "A->P": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "partial",
+      "arm": "solo",
+      "counts": {
+        "A->A": 3,
+        "P->A": 1,
+        "P->P": 5,
+        "P->F": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "solo_only",
+      "arm": "independent",
+      "counts": {
+        "P->P": 5,
+        "A->A": 3,
+        "P->F": 4,
+        "P->A": 1
+      }
+    },
+    {
+      "family": "qwen",
+      "stratum": "solo_only",
+      "arm": "solo",
+      "counts": {
+        "F->F": 10,
+        "F->P": 3
+      }
+    }
+  ],
+  "reserved_questions_opened": false
+}

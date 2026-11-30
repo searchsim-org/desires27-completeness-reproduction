@@ -1,0 +1,15 @@
+host = "your-ssh-alias"
+archive = "/path/to/experiment-archive"
+gpu_python = "/path/to/gpu-env/bin/python"
+model_cache = "/path/to/model-cache/hub"
+account = "your-slurm-account"
+partition = "gpu"
+qos = "normal"
+gpu = "gpu:1"
+
+# Required only when exporting the corresponding hosted generation runners.
+credential_dir = "/path/to/local-provider-config"
+gateway_profile = "/path/to/gateway.env"
+gateway_domain = ".example.org"
+gateway_token_key = "GATEWAY_API_TOKEN"
+gateway_url_key = "GATEWAY_BASE_URL"

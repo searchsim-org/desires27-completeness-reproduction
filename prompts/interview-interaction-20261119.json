@@ -1,0 +1,3 @@
+{
+  "prepare.45.20": "Private and ordinary updates use a common agent/question generation seed; facilitated uses the same seed as ordinary. Initial seeds differ from interviews. Shared identical private prompts are physically cached across rosters."
+}

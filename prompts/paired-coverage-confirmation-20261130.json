@@ -1,0 +1,9 @@
+{
+  "generate.118.24": {
+    "shared": "1781ba1e7cf0"
+  },
+  "generate.140.24": {
+    "shared": "0241d7508991"
+  },
+  "paired.17.4": "Score the two groups in each comparison against exactly the same standard. Each case may cite only its own group's answers. The nearby reference positions distinguish the specific claim at stake. Use them as disambiguating context. A statement that supports a neighboring position earns full credit here only if it additionally expresses this target's distinct stance, basis and material conditions. A shared topic or policy direction is insufficient. Count a full match only when the cited answer would make a reader independently recover the target's distinguishing claim. If a candidate covers the broad stance but leaves that distinction unclear, grade it partial. The comparison can have full matches in both groups, one group, or neither. Keep the same standard on both sides."
+}

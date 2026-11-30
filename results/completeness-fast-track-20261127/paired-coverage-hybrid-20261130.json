@@ -1,0 +1,42 @@
+{
+  "metric": "margin",
+  "cutoff": 0,
+  "calibration": {
+    "targets": 131,
+    "topics": 15,
+    "false_full": 12,
+    "positive_full": 70,
+    "correct_witness": 67,
+    "placebo_pp": 0.0,
+    "placebo_bootstrap_pp": [
+      0.0,
+      0.0
+    ]
+  },
+  "held_out": {
+    "targets": 144,
+    "topics": 16,
+    "false_full": 14,
+    "positive_full": 84,
+    "correct_witness": 82,
+    "placebo_pp": 0.0,
+    "placebo_bootstrap_pp": [
+      -2.0689655172413794,
+      2.0547945205479454
+    ]
+  },
+  "raw_held_out": {
+    "targets": 144,
+    "topics": 16,
+    "false_full": 22,
+    "positive_full": 109,
+    "correct_witness": 106,
+    "placebo_pp": -1.3888888888888888,
+    "placebo_bootstrap_pp": [
+      -4.081632653061225,
+      1.36986301369863
+    ]
+  },
+  "preliminary_screen_passed": true,
+  "replication_opened": false
+}

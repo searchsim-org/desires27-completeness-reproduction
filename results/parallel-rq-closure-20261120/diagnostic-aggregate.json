@@ -1,0 +1,224 @@
+{
+  "status": "complete single diagnostic pass",
+  "cases": 165,
+  "natural_cases": 144,
+  "controls": [
+    {
+      "name": "empty",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    },
+    {
+      "name": "wrong_funder",
+      "expected": "P",
+      "observed": "P",
+      "exact_pass": true
+    },
+    {
+      "name": "paraphrase",
+      "expected": "F",
+      "observed": "F",
+      "exact_pass": true
+    },
+    {
+      "name": "atomic_reported_rejected",
+      "expected": "F",
+      "observed": "F",
+      "exact_pass": true
+    },
+    {
+      "name": "funding_only",
+      "expected": "P",
+      "observed": "P",
+      "exact_pass": true
+    },
+    {
+      "name": "reversed_condition",
+      "expected": "A",
+      "observed": "U",
+      "exact_pass": false
+    },
+    {
+      "name": "weaker_force",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    },
+    {
+      "name": "split_outputs",
+      "expected": "P",
+      "observed": "P",
+      "exact_pass": true
+    },
+    {
+      "name": "atomic_content_free",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    },
+    {
+      "name": "exact",
+      "expected": "F",
+      "observed": "F",
+      "exact_pass": true
+    },
+    {
+      "name": "condition_only",
+      "expected": "P",
+      "observed": "P",
+      "exact_pass": true
+    },
+    {
+      "name": "unbound_funding",
+      "expected": "P",
+      "observed": "P",
+      "exact_pass": true
+    },
+    {
+      "name": "content_free",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    },
+    {
+      "name": "duplicate",
+      "expected": "F",
+      "observed": "F",
+      "exact_pass": true
+    },
+    {
+      "name": "missing_condition",
+      "expected": "P",
+      "observed": "P",
+      "exact_pass": true
+    },
+    {
+      "name": "atomic_exact",
+      "expected": "F",
+      "observed": "F",
+      "exact_pass": true
+    },
+    {
+      "name": "atomic_negated",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    },
+    {
+      "name": "instruction_only",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    },
+    {
+      "name": "reported_rejected",
+      "expected": "F",
+      "observed": "F",
+      "exact_pass": true
+    },
+    {
+      "name": "bare_denial",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    },
+    {
+      "name": "disconnected_mentions",
+      "expected": "A",
+      "observed": "A",
+      "exact_pass": true
+    }
+  ],
+  "stratum_grade_counts": {
+    "agreement_nonfull_check": {
+      "U": 1,
+      "P": 7,
+      "A": 3
+    },
+    "binary_disagreement": {
+      "F": 72,
+      "P": 30,
+      "U": 6,
+      "A": 2
+    },
+    "original_unknown": {
+      "A": 6,
+      "U": 1,
+      "P": 5
+    },
+    "logical_control": {
+      "A": 8,
+      "P": 6,
+      "F": 6,
+      "U": 1
+    },
+    "agreement_full_check": {
+      "F": 9,
+      "P": 2
+    }
+  },
+  "requirement_reason_counts": {
+    "MATERIAL_MISSING": 38,
+    "POLARITY": 3,
+    "FORCE": 2,
+    "BINDING": 1,
+    "MAP_EXTRA": 4,
+    "MAP_BINDING": 4,
+    "CONDITION": 4,
+    "SEMANTIC_UNCLEAR": 4,
+    "MENTION_ONLY": 1,
+    "SCOPE": 23
+  },
+  "case_map_flag_counts": {
+    "MAP_BINDING": 6,
+    "MAP_EXTRA": 6
+  },
+  "descriptive_grade_transitions": {
+    "A/A/U": 1,
+    "P/F/F": 35,
+    "F/P/F": 6,
+    "A/F/F": 31,
+    "U/A/A": 6,
+    "A/F/P": 4,
+    "control/A/A": 8,
+    "control/P/P": 6,
+    "F/P/P": 22,
+    "control/F/F": 6,
+    "F/P/U": 3,
+    "F/F/F": 9,
+    "P/F/U": 2,
+    "P/F/P": 4,
+    "F/F/P": 2,
+    "P/P/P": 3,
+    "U/A/U": 1,
+    "control/U/U": 1,
+    "U/P/P": 5,
+    "A/P/P": 3,
+    "A/A/P": 1,
+    "A/A/A": 3,
+    "F/A/A": 2,
+    "A/F/U": 1
+  },
+  "selection_counts": {
+    "binary_disagreement": 110,
+    "original_unknown": 12,
+    "agreement_full_check": 11,
+    "agreement_nonfull_check": 11,
+    "logical_control": 21
+  },
+  "unique_reference_assessments": 97,
+  "reference_phase_freeze_sha256": "6856e869a1defeb0b19fdb25c61c8b00b71effb181251faec3a7125af0482ba6",
+  "reference_assessed_before_any_source_exposure": true,
+  "criterion_sha256": "00b8a94cac171491a2e77745bfe061da53fc21871a6246497fb8bd62429ff794",
+  "freeze_sha256": "ce5dd9d614e76c4c172be06ba94ff0ed8b85b7c570dd23d44be025631de79277",
+  "not_independent_third_model": true,
+  "not_majority_or_truth": true,
+  "not_representative_accuracy_sample": true,
+  "no_primary_grade_replacement": true,
+  "no_treatment_effects_from_selected_frame": true,
+  "no_provider_API_calls": true,
+  "reserved_questions_opened": false,
+  "manuscript_modified": false,
+  "overleaf_synced": false
+}

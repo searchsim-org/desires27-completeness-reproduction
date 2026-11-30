@@ -1,0 +1,168 @@
+{
+  "contrasts_pp": {
+    "full": {
+      "random": {
+        "ordinary_minus_private": [
+          0.1640755906210813,
+          0.7523108847387284
+        ],
+        "facilitated_minus_ordinary": [
+          -0.7889740972669335,
+          -0.36344218237331644
+        ]
+      },
+      "top_individual": {
+        "ordinary_minus_private": [
+          -2.0462804972920545,
+          -2.0462804972920545
+        ],
+        "facilitated_minus_ordinary": [
+          2.033903915453646,
+          2.033903915453646
+        ]
+      },
+      "complementary": {
+        "ordinary_minus_private": [
+          -1.4583781037370096,
+          -1.4583781037370096
+        ],
+        "facilitated_minus_ordinary": [
+          1.9595820941050865,
+          1.9595820941050865
+        ]
+      }
+    },
+    "substantive": {
+      "random": {
+        "ordinary_minus_private": [
+          0.23719165085389005,
+          0.825426944971537
+        ],
+        "facilitated_minus_ordinary": [
+          -3.527769455263713,
+          -3.102237540370096
+        ]
+      },
+      "top_individual": {
+        "ordinary_minus_private": [
+          -4.007693308391762,
+          -4.007693308391762
+        ],
+        "facilitated_minus_ordinary": [
+          -0.6265597040632048,
+          -0.6265597040632048
+        ]
+      },
+      "complementary": {
+        "ordinary_minus_private": [
+          0.047375527653294204,
+          0.047375527653294204
+        ],
+        "facilitated_minus_ordinary": [
+          1.664280643201663,
+          1.664280643201663
+        ]
+      }
+    }
+  },
+  "subset_checks": {
+    "full": {
+      "random:private": {
+        "initial_positive": 58,
+        "lost_in_superset_certain": 5,
+        "possible_unresolved_loss": 0
+      },
+      "random:ordinary": {
+        "initial_positive": 58,
+        "lost_in_superset_certain": 3,
+        "possible_unresolved_loss": 0
+      },
+      "random:facilitated": {
+        "initial_positive": 58,
+        "lost_in_superset_certain": 7,
+        "possible_unresolved_loss": 0
+      },
+      "top_individual:private": {
+        "initial_positive": 59,
+        "lost_in_superset_certain": 3,
+        "possible_unresolved_loss": 0
+      },
+      "top_individual:ordinary": {
+        "initial_positive": 59,
+        "lost_in_superset_certain": 8,
+        "possible_unresolved_loss": 0
+      },
+      "top_individual:facilitated": {
+        "initial_positive": 59,
+        "lost_in_superset_certain": 5,
+        "possible_unresolved_loss": 0
+      },
+      "complementary:private": {
+        "initial_positive": 56,
+        "lost_in_superset_certain": 3,
+        "possible_unresolved_loss": 0
+      },
+      "complementary:ordinary": {
+        "initial_positive": 56,
+        "lost_in_superset_certain": 4,
+        "possible_unresolved_loss": 0
+      },
+      "complementary:facilitated": {
+        "initial_positive": 56,
+        "lost_in_superset_certain": 2,
+        "possible_unresolved_loss": 0
+      }
+    },
+    "substantive": {
+      "random:private": {
+        "initial_positive": 167,
+        "lost_in_superset_certain": 11,
+        "possible_unresolved_loss": 2
+      },
+      "random:ordinary": {
+        "initial_positive": 167,
+        "lost_in_superset_certain": 10,
+        "possible_unresolved_loss": 0
+      },
+      "random:facilitated": {
+        "initial_positive": 167,
+        "lost_in_superset_certain": 14,
+        "possible_unresolved_loss": 0
+      },
+      "top_individual:private": {
+        "initial_positive": 167,
+        "lost_in_superset_certain": 0,
+        "possible_unresolved_loss": 0
+      },
+      "top_individual:ordinary": {
+        "initial_positive": 167,
+        "lost_in_superset_certain": 3,
+        "possible_unresolved_loss": 0
+      },
+      "top_individual:facilitated": {
+        "initial_positive": 167,
+        "lost_in_superset_certain": 6,
+        "possible_unresolved_loss": 0
+      },
+      "complementary:private": {
+        "initial_positive": 165,
+        "lost_in_superset_certain": 6,
+        "possible_unresolved_loss": 0
+      },
+      "complementary:ordinary": {
+        "initial_positive": 165,
+        "lost_in_superset_certain": 7,
+        "possible_unresolved_loss": 0
+      },
+      "complementary:facilitated": {
+        "initial_positive": 165,
+        "lost_in_superset_certain": 7,
+        "possible_unresolved_loss": 0
+      }
+    }
+  },
+  "questions": 5,
+  "rule": "Independently judged initial pools must be subsets of their cumulative pools",
+  "bounds": "Unresolved decisions, before any cross-instrument correction",
+  "manifest_sha256": "94228b4c26c6eeb54732a6b87809f674935f34fdc20409617e6338fdde567297"
+}

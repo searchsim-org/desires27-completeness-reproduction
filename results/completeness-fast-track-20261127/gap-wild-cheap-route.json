@@ -1,0 +1,692 @@
+{
+  "questions": 12,
+  "mean_costs": {
+    "society": 6828.333333333333,
+    "solo": 6651.333333333333
+  },
+  "society_minus_solo_pp": {
+    "all": {
+      "full": [
+        2.306313235676784,
+        2.306313235676784
+      ],
+      "full_or_partial": [
+        -1.2717061842549169,
+        -1.2717061842549169
+      ]
+    },
+    "supported": {
+      "full": [
+        2.5527554326573934,
+        2.5527554326573934
+      ],
+      "full_or_partial": [
+        0.977787191022485,
+        0.977787191022485
+      ]
+    }
+  },
+  "by_thread": [
+    {
+      "thread": 0,
+      "domain": "AmItheAsshole",
+      "budget": 9377,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 9223,
+          "turns": 5,
+          "under_spend": 154,
+          "cues": [
+            "exceptions",
+            "access",
+            "side effects",
+            "cost",
+            "evidence"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 8850,
+          "turns": 5,
+          "under_spend": 527,
+          "cues": [
+            "exceptions",
+            "access",
+            "side effects",
+            "cost",
+            "implementation"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            2.941176470588235,
+            2.941176470588235
+          ],
+          "full_or_partial": [
+            -2.941176470588235,
+            -2.941176470588235
+          ]
+        },
+        "supported": {
+          "full": [
+            3.7037037037037033,
+            3.7037037037037033
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "thread": 1,
+      "domain": "AmItheAsshole",
+      "budget": 6154,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 5220,
+          "turns": 5,
+          "under_spend": 934,
+          "cues": [
+            "fairness",
+            "access",
+            "affected people",
+            "side effects",
+            "cost"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 5326,
+          "turns": 5,
+          "under_spend": 828,
+          "cues": [
+            "fairness",
+            "access",
+            "affected people",
+            "cost",
+            "side effects"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            10.0,
+            10.0
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        },
+        "supported": {
+          "full": [
+            11.11111111111111,
+            11.11111111111111
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "thread": 2,
+      "domain": "AmItheAsshole",
+      "budget": 7403,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 7387,
+          "turns": 5,
+          "under_spend": 16,
+          "cues": [
+            "affected people",
+            "access",
+            "evidence",
+            "roles and authority",
+            "cost"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 7033,
+          "turns": 5,
+          "under_spend": 370,
+          "cues": [
+            "affected people",
+            "access",
+            "cost",
+            "evidence",
+            "roles and authority"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            8.333333333333332,
+            8.333333333333332
+          ],
+          "full_or_partial": [
+            8.333333333333332,
+            8.333333333333332
+          ]
+        },
+        "supported": {
+          "full": [
+            12.5,
+            12.5
+          ],
+          "full_or_partial": [
+            12.5,
+            12.5
+          ]
+        }
+      }
+    },
+    {
+      "thread": 3,
+      "domain": "AmItheAsshole",
+      "budget": 7436,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 7162,
+          "turns": 5,
+          "under_spend": 274,
+          "cues": [
+            "exceptions",
+            "fairness",
+            "access",
+            "cost",
+            "alternatives"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 7426,
+          "turns": 5,
+          "under_spend": 10,
+          "cues": [
+            "exceptions",
+            "fairness",
+            "access",
+            "cost",
+            "implementation"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            10.526315789473683,
+            10.526315789473683
+          ]
+        },
+        "supported": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            21.428571428571427,
+            21.428571428571427
+          ]
+        }
+      }
+    },
+    {
+      "thread": 4,
+      "domain": "AskEconomics",
+      "budget": 5454,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 5454,
+          "turns": 5,
+          "under_spend": 0,
+          "cues": [
+            "affected people",
+            "evidence",
+            "fairness",
+            "alternatives",
+            "roles and authority"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 5375,
+          "turns": 5,
+          "under_spend": 79,
+          "cues": [
+            "affected people",
+            "fairness",
+            "alternatives",
+            "roles and authority",
+            "access"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            -7.6923076923076925,
+            -7.6923076923076925
+          ]
+        },
+        "supported": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            -11.11111111111111,
+            -11.11111111111111
+          ]
+        }
+      }
+    },
+    {
+      "thread": 5,
+      "domain": "AskEconomics",
+      "budget": 5879,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 5766,
+          "turns": 5,
+          "under_spend": 113,
+          "cues": [
+            "exceptions",
+            "evidence",
+            "long-term effects",
+            "side effects",
+            "roles and authority"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 5752,
+          "turns": 5,
+          "under_spend": 127,
+          "cues": [
+            "exceptions",
+            "evidence",
+            "long-term effects",
+            "side effects",
+            "roles and authority"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        },
+        "supported": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "thread": 6,
+      "domain": "AskEconomics",
+      "budget": 6278,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 6278,
+          "turns": 5,
+          "under_spend": 0,
+          "cues": [
+            "access",
+            "evidence",
+            "side effects",
+            "implementation",
+            "alternatives"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 5685,
+          "turns": 5,
+          "under_spend": 593,
+          "cues": [
+            "access",
+            "implementation",
+            "side effects",
+            "evidence",
+            "alternatives"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            -20.0,
+            -20.0
+          ]
+        },
+        "supported": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            -14.285714285714285,
+            -14.285714285714285
+          ]
+        }
+      }
+    },
+    {
+      "thread": 7,
+      "domain": "AskEconomics",
+      "budget": 6127,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 6127,
+          "turns": 5,
+          "under_spend": 0,
+          "cues": [
+            "alternatives",
+            "side effects",
+            "roles and authority",
+            "affected people",
+            "cost"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 6127,
+          "turns": 5,
+          "under_spend": 0,
+          "cues": [
+            "alternatives",
+            "affected people",
+            "side effects",
+            "roles and authority",
+            "cost"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        },
+        "supported": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "thread": 8,
+      "domain": "PoliticalDiscussion",
+      "budget": 8091,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 7973,
+          "turns": 5,
+          "under_spend": 118,
+          "cues": [
+            "implementation",
+            "roles and authority",
+            "access",
+            "evidence",
+            "fairness"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 7639,
+          "turns": 5,
+          "under_spend": 452,
+          "cues": [
+            "implementation",
+            "evidence",
+            "alternatives",
+            "side effects",
+            "fairness"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            4.761904761904762,
+            4.761904761904762
+          ],
+          "full_or_partial": [
+            0,
+            0
+          ]
+        },
+        "supported": {
+          "full": [
+            5.88235294117647,
+            5.88235294117647
+          ],
+          "full_or_partial": [
+            5.88235294117647,
+            5.88235294117647
+          ]
+        }
+      }
+    },
+    {
+      "thread": 9,
+      "domain": "PoliticalDiscussion",
+      "budget": 12423,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 11654,
+          "turns": 5,
+          "under_spend": 769,
+          "cues": [
+            "access",
+            "cost",
+            "implementation",
+            "side effects",
+            "fairness"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 11813,
+          "turns": 5,
+          "under_spend": 610,
+          "cues": [
+            "access",
+            "cost",
+            "fairness",
+            "alternatives",
+            "affected people"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            2.3255813953488373,
+            2.3255813953488373
+          ]
+        },
+        "supported": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            3.8461538461538463,
+            3.8461538461538463
+          ]
+        }
+      }
+    },
+    {
+      "thread": 10,
+      "domain": "PoliticalDiscussion",
+      "budget": 5014,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 5014,
+          "turns": 5,
+          "under_spend": 0,
+          "cues": [
+            "access",
+            "side effects",
+            "alternatives",
+            "cost",
+            "roles and authority"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 4719,
+          "turns": 5,
+          "under_spend": 295,
+          "cues": [
+            "access",
+            "cost",
+            "side effects",
+            "alternatives",
+            "exceptions"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            -9.090909090909092,
+            -9.090909090909092
+          ]
+        },
+        "supported": {
+          "full": [
+            0,
+            0
+          ],
+          "full_or_partial": [
+            -9.090909090909092,
+            -9.090909090909092
+          ]
+        }
+      }
+    },
+    {
+      "thread": 11,
+      "domain": "PoliticalDiscussion",
+      "budget": 4682,
+      "arms": {
+        "society": {
+          "answers": 5,
+          "tokens": 4682,
+          "turns": 5,
+          "under_spend": 0,
+          "cues": [
+            "cost",
+            "exceptions",
+            "access",
+            "side effects",
+            "implementation"
+          ]
+        },
+        "solo": {
+          "answers": 5,
+          "tokens": 4071,
+          "turns": 5,
+          "under_spend": 611,
+          "cues": [
+            "cost",
+            "access",
+            "side effects",
+            "alternatives",
+            "implementation"
+          ]
+        }
+      },
+      "society_minus_solo_pp": {
+        "all": {
+          "full": [
+            1.639344262295082,
+            1.639344262295082
+          ],
+          "full_or_partial": [
+            3.278688524590164,
+            3.278688524590164
+          ]
+        },
+        "supported": {
+          "full": [
+            -2.564102564102564,
+            -2.564102564102564
+          ],
+          "full_or_partial": [
+            2.564102564102564,
+            2.564102564102564
+          ]
+        }
+      }
+    }
+  ],
+  "replication_opened": false
+}

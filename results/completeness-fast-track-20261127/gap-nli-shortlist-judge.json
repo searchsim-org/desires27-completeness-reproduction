@@ -1,0 +1,17 @@
+{
+  "pairs": 138,
+  "counts": {
+    "correct_witness/both": 22,
+    "correct_witness/llm": 81,
+    "correct_witness/nli": 23,
+    "false_full/both": 1,
+    "false_full/llm": 10,
+    "false_full/nli": 5,
+    "positive_pool/both": 24,
+    "positive_pool/llm": 85,
+    "positive_pool/nli": 25
+  },
+  "unresolved_pool_count": 0,
+  "candidates_shown": 3,
+  "positive_witness_available": 127
+}

@@ -1,0 +1,3 @@
+{
+  "run.103.16": "Question: {0}\nAnalytical briefs:\n{1}\nCompact list of positions already considered:\n{2}\nBrainstorm distinct plausible positions relevant to the question. Use the briefs to seek overlooked viewpoints, trade-offs and material conditions, including views you disagree with. Avoid repeating a position from the list or another item. Write numbered items, each on a new line, with a short position label followed by ' | ' and a self-contained explanation. State who or what the position concerns and any condition necessary to understand it. Continue with distinct substantive positions while useful. Do not write an introduction or summary."
+}

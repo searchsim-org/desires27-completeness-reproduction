@@ -1,0 +1,140 @@
+{
+  "audit_run.9.6": {
+    "shared": "20411a92ca1f"
+  },
+  "audit_run.10.113": {
+    "shared": "d65c27c2dac1"
+  },
+  "audit_run.10.247": {
+    "shared": "6b5ed4b402ce"
+  },
+  "audit_run.80.186": {
+    "shared": "b80f2f48123c"
+  },
+  "audit_run.80.143": {
+    "shared": "ffaad4c44898"
+  },
+  "audit_run.92.54": {
+    "shared": "47cc3fa88b88"
+  },
+  "audit_run.82.89": {
+    "shared": "a5be0079e7bb"
+  },
+  "audit_run.80.15": {
+    "shared": "875cdc4ae522"
+  },
+  "audit_run.111.19": {
+    "shared": "ce20dd2c173d"
+  },
+  "audit_run_budgeted.9.6": {
+    "shared": "20411a92ca1f"
+  },
+  "audit_run_budgeted.10.113": {
+    "shared": "d65c27c2dac1"
+  },
+  "audit_run_budgeted.10.247": {
+    "shared": "6b5ed4b402ce"
+  },
+  "audit_run_budgeted.80.186": {
+    "shared": "b80f2f48123c"
+  },
+  "audit_run_budgeted.80.143": {
+    "shared": "ffaad4c44898"
+  },
+  "audit_run_budgeted.92.54": {
+    "shared": "47cc3fa88b88"
+  },
+  "audit_run_budgeted.82.89": {
+    "shared": "a5be0079e7bb"
+  },
+  "audit_run_budgeted.80.15": {
+    "shared": "875cdc4ae522"
+  },
+  "audit_run_budgeted.111.19": {
+    "shared": "ce20dd2c173d"
+  },
+  "check_instrument.27.9": "For each pair classify whether the output expresses the full reference position. full requires faithful content, material qualifiers and actor/policy binding; reporting a position without endorsing it counts. Mere topic overlap or opposite assertion is absent; incomplete content or missing material qualifier is partial; ambiguity is unclear. Do not combine unconnected sentences to invent a relation. Return JSON {\"decisions\":[{\"id\":\"0\",\"status\":\"full|partial|absent|unclear\"},...]}, exactly one per pair. Data:\n",
+  "measure_fable_resilient.9.6": {
+    "shared": "20411a92ca1f"
+  },
+  "measure_fable_resilient.10.113": {
+    "shared": "d65c27c2dac1"
+  },
+  "measure_fable_resilient.10.247": {
+    "shared": "6b5ed4b402ce"
+  },
+  "measure_fable_resilient.80.186": {
+    "shared": "b80f2f48123c"
+  },
+  "measure_fable_resilient.80.143": {
+    "shared": "ffaad4c44898"
+  },
+  "measure_fable_resilient.92.54": {
+    "shared": "47cc3fa88b88"
+  },
+  "measure_fable_resilient.82.89": {
+    "shared": "a5be0079e7bb"
+  },
+  "measure_fable_resilient.80.15": {
+    "shared": "875cdc4ae522"
+  },
+  "measure_fable_resilient.112.19": {
+    "shared": "ce20dd2c173d"
+  },
+  "measure_resilient.9.6": {
+    "shared": "20411a92ca1f"
+  },
+  "measure_resilient.10.113": {
+    "shared": "d65c27c2dac1"
+  },
+  "measure_resilient.10.247": {
+    "shared": "6b5ed4b402ce"
+  },
+  "measure_resilient.80.186": {
+    "shared": "b80f2f48123c"
+  },
+  "measure_resilient.80.143": {
+    "shared": "ffaad4c44898"
+  },
+  "measure_resilient.92.54": {
+    "shared": "47cc3fa88b88"
+  },
+  "measure_resilient.82.89": {
+    "shared": "a5be0079e7bb"
+  },
+  "measure_resilient.80.15": {
+    "shared": "875cdc4ae522"
+  },
+  "measure_resilient.111.19": {
+    "shared": "ce20dd2c173d"
+  },
+  "prepare.28.1159": "new exact-witness position matching diagnostic; does not inherit v5 clearance; both-full primary, judge-specific and either-full sensitivities; reasoning axis not evaluated",
+  "prepare.24.329": "published cluster summaries; broader than Overton position atoms; no merged cross-dataset score",
+  "run.9.6": {
+    "shared": "20411a92ca1f"
+  },
+  "run.10.113": {
+    "shared": "d65c27c2dac1"
+  },
+  "run.10.247": {
+    "shared": "6b5ed4b402ce"
+  },
+  "run.80.186": {
+    "shared": "b80f2f48123c"
+  },
+  "run.80.143": {
+    "shared": "ffaad4c44898"
+  },
+  "run.92.54": {
+    "shared": "47cc3fa88b88"
+  },
+  "run.82.89": {
+    "shared": "a5be0079e7bb"
+  },
+  "run.80.15": {
+    "shared": "875cdc4ae522"
+  },
+  "run.110.19": {
+    "shared": "ce20dd2c173d"
+  }
+}

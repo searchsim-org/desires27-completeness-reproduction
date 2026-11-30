@@ -1,0 +1,283 @@
+{
+  "source_sha256": "d411fcc683f820115a8e08c00b51ce196b4438dca0cb9c46bdbb7e35dcba8719",
+  "natural_grade_counts": {
+    "A": 649,
+    "F": 326,
+    "P": 695,
+    "U": 4
+  },
+  "logical_controls": {
+    "n": 21,
+    "exact": 20,
+    "false_full": 0
+  },
+  "unique_controls": {
+    "n": 19,
+    "exact": 18
+  },
+  "frames": {
+    "original_reference_frame": {
+      "reference_count": 279,
+      "coverage": [
+        {
+          "metric": "full",
+          "condition": "private",
+          "lower_percent": 19.79308282211848,
+          "upper_percent": 20.0153050443407
+        },
+        {
+          "metric": "full",
+          "condition": "ordinary",
+          "lower_percent": 17.825612991527088,
+          "upper_percent": 18.133962137637145
+        },
+        {
+          "metric": "full",
+          "condition": "direct",
+          "lower_percent": 21.036621777032646,
+          "upper_percent": 21.19791209961329
+        },
+        {
+          "metric": "substantive",
+          "condition": "private",
+          "lower_percent": 60.84493043204585,
+          "upper_percent": 61.06715265426808
+        },
+        {
+          "metric": "substantive",
+          "condition": "ordinary",
+          "lower_percent": 60.122521573018865,
+          "upper_percent": 60.43087071912892
+        },
+        {
+          "metric": "substantive",
+          "condition": "direct",
+          "lower_percent": 66.06998974619042,
+          "upper_percent": 66.23128006877106
+        }
+      ],
+      "contrasts": [
+        {
+          "metric": "full",
+          "comparison": "ordinary_minus_private",
+          "lower_pp": -2.1896920528136117,
+          "upper_pp": -1.6591206844813324,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -4.40664134261394,
+              "upper_pp": -4.40664134261394
+            },
+            {
+              "repetition": 2,
+              "lower_pp": 0.02725723698671656,
+              "upper_pp": 1.0883999736512748
+            }
+          ],
+          "positive_questions": 1,
+          "negative_questions": 3,
+          "loo_min_lower_pp": -3.2885856542523086,
+          "loo_max_upper_pp": -0.47815617475060207
+        },
+        {
+          "metric": "full",
+          "comparison": "ordinary_minus_direct",
+          "lower_pp": -3.372299108086202,
+          "upper_pp": -2.9026596393955,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -3.253115158331993,
+              "upper_pp": -2.930534513170703
+            },
+            {
+              "repetition": 2,
+              "lower_pp": -3.49148305784041,
+              "upper_pp": -2.874784765620296
+            }
+          ],
+          "positive_questions": 1,
+          "negative_questions": 4,
+          "loo_min_lower_pp": -4.766844473343045,
+          "loo_max_upper_pp": -2.015421323437923
+        },
+        {
+          "metric": "substantive",
+          "comparison": "ordinary_minus_private",
+          "lower_pp": -0.9446310812492223,
+          "upper_pp": -0.41405971291694316,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -1.8323361662935114,
+              "upper_pp": -1.8323361662935114
+            },
+            {
+              "repetition": 2,
+              "lower_pp": -0.05692599620493359,
+              "upper_pp": 1.0042167404596245
+            }
+          ],
+          "positive_questions": 1,
+          "negative_questions": 2,
+          "loo_min_lower_pp": -1.6193853427895983,
+          "loo_max_upper_pp": 0.5462551460878633
+        },
+        {
+          "metric": "substantive",
+          "comparison": "ordinary_minus_direct",
+          "lower_pp": -6.1087584957522125,
+          "upper_pp": -5.63911902706151,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -0.8632739613443421,
+              "upper_pp": -0.5406933161830517
+            },
+            {
+              "repetition": 2,
+              "lower_pp": -11.354243030160076,
+              "upper_pp": -10.737544737939961
+            }
+          ],
+          "positive_questions": 2,
+          "negative_questions": 3,
+          "loo_min_lower_pp": -7.913725897468036,
+          "loo_max_upper_pp": -1.4037374935043074
+        }
+      ]
+    },
+    "known_map_flag_sensitivity": {
+      "reference_count": 277,
+      "coverage": [
+        {
+          "metric": "full",
+          "condition": "private",
+          "lower_percent": 19.54969146170584,
+          "upper_percent": 19.77696418897857
+        },
+        {
+          "metric": "full",
+          "condition": "ordinary",
+          "lower_percent": 17.31709581233461,
+          "upper_percent": 17.625444958444668
+        },
+        {
+          "metric": "full",
+          "condition": "direct",
+          "lower_percent": 20.560907184296777,
+          "upper_percent": 20.722197506877425
+        },
+        {
+          "metric": "substantive",
+          "condition": "private",
+          "lower_percent": 60.64933899501134,
+          "upper_percent": 60.876611722284075
+        },
+        {
+          "metric": "substantive",
+          "condition": "ordinary",
+          "lower_percent": 59.90337824332977,
+          "upper_percent": 60.211727389439815
+        },
+        {
+          "metric": "substantive",
+          "condition": "direct",
+          "lower_percent": 65.85967195215387,
+          "upper_percent": 66.02096227473452
+        }
+      ],
+      "contrasts": [
+        {
+          "metric": "full",
+          "comparison": "ordinary_minus_private",
+          "lower_pp": -2.45986837664396,
+          "upper_pp": -1.9242465032611753,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -4.503399862129166,
+              "upper_pp": -4.503399862129166
+            },
+            {
+              "repetition": 2,
+              "lower_pp": -0.416336891158753,
+              "upper_pp": 0.654906855606815
+            }
+          ],
+          "positive_questions": 1,
+          "negative_questions": 3,
+          "loo_min_lower_pp": -3.626306059040243,
+          "loo_max_upper_pp": -0.7748733464677738
+        },
+        {
+          "metric": "full",
+          "comparison": "ordinary_minus_direct",
+          "lower_pp": -3.4051016945428128,
+          "upper_pp": -2.9354622258521115,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -3.3212712801421396,
+              "upper_pp": -2.998690634980849
+            },
+            {
+              "repetition": 2,
+              "lower_pp": -3.488932108943485,
+              "upper_pp": -2.8722338167233716
+            }
+          ],
+          "positive_questions": 1,
+          "negative_questions": 4,
+          "loo_min_lower_pp": -4.807847706413808,
+          "loo_max_upper_pp": -2.038892999706442
+        },
+        {
+          "metric": "substantive",
+          "comparison": "ordinary_minus_private",
+          "lower_pp": -0.9732334789543027,
+          "upper_pp": -0.4376116055715185,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -1.889540961703672,
+              "upper_pp": -1.889540961703672
+            },
+            {
+              "repetition": 2,
+              "lower_pp": -0.05692599620493359,
+              "upper_pp": 1.0143177505606347
+            }
+          ],
+          "positive_questions": 1,
+          "negative_questions": 2,
+          "loo_min_lower_pp": -1.6551383399209487,
+          "loo_max_upper_pp": 0.5399420147747321
+        },
+        {
+          "metric": "substantive",
+          "comparison": "ordinary_minus_direct",
+          "lower_pp": -6.11758403140476,
+          "upper_pp": -5.647944562714057,
+          "per_run": [
+            {
+              "repetition": 1,
+              "lower_pp": -0.8624236450453671,
+              "upper_pp": -0.5398429998840767
+            },
+            {
+              "repetition": 2,
+              "lower_pp": -11.372744417764146,
+              "upper_pp": -10.756046125544032
+            }
+          ],
+          "positive_questions": 2,
+          "negative_questions": 3,
+          "loo_min_lower_pp": -7.931070948346851,
+          "loo_max_upper_pp": -1.414769413069992
+        }
+      ]
+    }
+  },
+  "interpretation": "Equal-question descriptive development effects; U ranges are not confidence intervals or truth bounds."
+}

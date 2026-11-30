@@ -1,0 +1,51 @@
+{
+  "questions": 5,
+  "pair_count": 10,
+  "fallback_pairs": 4,
+  "router_mean_input_plus_output": 518.4,
+  "reply_caps": {
+    "directed": 147.3,
+    "fixed": 252
+  },
+  "discovery": {
+    "directed": {
+      "new_recall_pp": {
+        "full": [
+          2.089058219586405,
+          2.5145901344800223
+        ],
+        "full_or_partial": [
+          3.8021494043558977,
+          4.014915361802706
+        ]
+      },
+      "mean_tokens": 3597.9
+    },
+    "fixed": {
+      "new_recall_pp": {
+        "full": [
+          3.566713036645741,
+          3.7794789940925497
+        ],
+        "full_or_partial": [
+          6.346880025234335,
+          6.559645982681143
+        ]
+      },
+      "mean_tokens": 3598
+    },
+    "independent": {
+      "new_recall_pp": {
+        "full": [
+          3.5221840449023833,
+          3.896240324929837
+        ],
+        "full_or_partial": [
+          6.261251035592264,
+          6.635307315619718
+        ]
+      },
+      "mean_tokens": 3529
+    }
+  }
+}

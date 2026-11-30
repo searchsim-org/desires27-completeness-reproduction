@@ -1,0 +1,2831 @@
+{
+  "threads": 120,
+  "split": "replication",
+  "effects": {
+    "coverage": {
+      "full": {
+        "judgment_bounds_pp": [
+          -3.224215931944263,
+          4.879970244424864
+        ],
+        "thread_bootstrap_envelope_pp": [
+          -4.403014013560326,
+          5.938635960400322
+        ]
+      },
+      "full_or_partial": {
+        "judgment_bounds_pp": [
+          -2.2505037594128856,
+          1.3622181488818577
+        ],
+        "thread_bootstrap_envelope_pp": [
+          -3.480787312055024,
+          2.553868471047982
+        ]
+      }
+    }
+  },
+  "by_thread": [
+    {
+      "index": 0,
+      "domain": "AmItheAsshole",
+      "budget": 10596,
+      "reference_count": 20,
+      "turns": 5,
+      "spend": {
+        "society": 9801,
+        "solo": 9626
+      },
+      "coverage": {
+        "full": [
+          0,
+          5.0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "domain": "AmItheAsshole",
+      "budget": 8520,
+      "reference_count": 21,
+      "turns": 5,
+      "spend": {
+        "society": 7928,
+        "solo": 7968
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          -4.761904761904762,
+          -4.761904761904762
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "domain": "AmItheAsshole",
+      "budget": 8388,
+      "reference_count": 15,
+      "turns": 5,
+      "spend": {
+        "society": 8388,
+        "solo": 8039
+      },
+      "coverage": {
+        "full": [
+          0,
+          20.0
+        ],
+        "full_or_partial": [
+          0,
+          13.333333333333334
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "domain": "AmItheAsshole",
+      "budget": 8184,
+      "reference_count": 15,
+      "turns": 5,
+      "spend": {
+        "society": 7693,
+        "solo": 7434
+      },
+      "coverage": {
+        "full": [
+          -20.0,
+          13.333333333333334
+        ],
+        "full_or_partial": [
+          -6.666666666666667,
+          -6.666666666666667
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "domain": "AmItheAsshole",
+      "budget": 10404,
+      "reference_count": 9,
+      "turns": 5,
+      "spend": {
+        "society": 9708,
+        "solo": 9473
+      },
+      "coverage": {
+        "full": [
+          11.11111111111111,
+          22.22222222222222
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "domain": "AmItheAsshole",
+      "budget": 6960,
+      "reference_count": 18,
+      "turns": 5,
+      "spend": {
+        "society": 6363,
+        "solo": 6590
+      },
+      "coverage": {
+        "full": [
+          -11.11111111111111,
+          -5.555555555555555
+        ],
+        "full_or_partial": [
+          -11.11111111111111,
+          -5.555555555555555
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "domain": "AmItheAsshole",
+      "budget": 5772,
+      "reference_count": 14,
+      "turns": 5,
+      "spend": {
+        "society": 5539,
+        "solo": 5439
+      },
+      "coverage": {
+        "full": [
+          -14.285714285714285,
+          14.285714285714285
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "domain": "AmItheAsshole",
+      "budget": 5148,
+      "reference_count": 12,
+      "turns": 5,
+      "spend": {
+        "society": 4872,
+        "solo": 4642
+      },
+      "coverage": {
+        "full": [
+          -25.0,
+          16.666666666666664
+        ],
+        "full_or_partial": [
+          -16.666666666666664,
+          16.666666666666664
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "domain": "AmItheAsshole",
+      "budget": 9624,
+      "reference_count": 17,
+      "turns": 5,
+      "spend": {
+        "society": 8695,
+        "solo": 8198
+      },
+      "coverage": {
+        "full": [
+          -11.76470588235294,
+          -5.88235294117647
+        ],
+        "full_or_partial": [
+          5.88235294117647,
+          11.76470588235294
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "domain": "AmItheAsshole",
+      "budget": 6996,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 6479,
+        "solo": 6549
+      },
+      "coverage": {
+        "full": [
+          -9.090909090909092,
+          9.090909090909092
+        ],
+        "full_or_partial": [
+          -27.27272727272727,
+          -18.181818181818183
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "domain": "AmItheAsshole",
+      "budget": 12192,
+      "reference_count": 21,
+      "turns": 5,
+      "spend": {
+        "society": 10993,
+        "solo": 10975
+      },
+      "coverage": {
+        "full": [
+          0,
+          9.523809523809524
+        ],
+        "full_or_partial": [
+          4.761904761904762,
+          9.523809523809524
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "domain": "AmItheAsshole",
+      "budget": 11172,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 10240,
+        "solo": 10078
+      },
+      "coverage": {
+        "full": [
+          -9.090909090909092,
+          18.181818181818183
+        ],
+        "full_or_partial": [
+          0,
+          18.181818181818183
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "domain": "AmItheAsshole",
+      "budget": 6708,
+      "reference_count": 8,
+      "turns": 5,
+      "spend": {
+        "society": 6559,
+        "solo": 6336
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "domain": "AmItheAsshole",
+      "budget": 5868,
+      "reference_count": 28,
+      "turns": 5,
+      "spend": {
+        "society": 5404,
+        "solo": 5584
+      },
+      "coverage": {
+        "full": [
+          -10.714285714285714,
+          0
+        ],
+        "full_or_partial": [
+          -10.714285714285714,
+          -3.571428571428571
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "domain": "AmItheAsshole",
+      "budget": 8124,
+      "reference_count": 15,
+      "turns": 5,
+      "spend": {
+        "society": 7411,
+        "solo": 7490
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "domain": "AmItheAsshole",
+      "budget": 7224,
+      "reference_count": 16,
+      "turns": 5,
+      "spend": {
+        "society": 6709,
+        "solo": 6639
+      },
+      "coverage": {
+        "full": [
+          -6.25,
+          18.75
+        ],
+        "full_or_partial": [
+          -6.25,
+          -6.25
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "domain": "AmItheAsshole",
+      "budget": 14988,
+      "reference_count": 33,
+      "turns": 5,
+      "spend": {
+        "society": 13407,
+        "solo": 13758
+      },
+      "coverage": {
+        "full": [
+          -3.0303030303030303,
+          9.090909090909092
+        ],
+        "full_or_partial": [
+          0,
+          3.0303030303030303
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "domain": "AmItheAsshole",
+      "budget": 6660,
+      "reference_count": 9,
+      "turns": 5,
+      "spend": {
+        "society": 5986,
+        "solo": 6317
+      },
+      "coverage": {
+        "full": [
+          -11.11111111111111,
+          -11.11111111111111
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "domain": "AmItheAsshole",
+      "budget": 9384,
+      "reference_count": 13,
+      "turns": 5,
+      "spend": {
+        "society": 8885,
+        "solo": 8345
+      },
+      "coverage": {
+        "full": [
+          -15.384615384615385,
+          15.384615384615385
+        ],
+        "full_or_partial": [
+          0,
+          7.6923076923076925
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "domain": "AmItheAsshole",
+      "budget": 9156,
+      "reference_count": 16,
+      "turns": 5,
+      "spend": {
+        "society": 8402,
+        "solo": 8526
+      },
+      "coverage": {
+        "full": [
+          -6.25,
+          6.25
+        ],
+        "full_or_partial": [
+          -6.25,
+          6.25
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "domain": "AmItheAsshole",
+      "budget": 12660,
+      "reference_count": 17,
+      "turns": 5,
+      "spend": {
+        "society": 11456,
+        "solo": 11709
+      },
+      "coverage": {
+        "full": [
+          0,
+          5.88235294117647
+        ],
+        "full_or_partial": [
+          -11.76470588235294,
+          -5.88235294117647
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "domain": "AmItheAsshole",
+      "budget": 11928,
+      "reference_count": 29,
+      "turns": 5,
+      "spend": {
+        "society": 11059,
+        "solo": 11044
+      },
+      "coverage": {
+        "full": [
+          -3.4482758620689653,
+          10.344827586206897
+        ],
+        "full_or_partial": [
+          -6.896551724137931,
+          -3.4482758620689653
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "domain": "AmItheAsshole",
+      "budget": 7920,
+      "reference_count": 15,
+      "turns": 5,
+      "spend": {
+        "society": 7237,
+        "solo": 7180
+      },
+      "coverage": {
+        "full": [
+          0,
+          6.666666666666667
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "domain": "AmItheAsshole",
+      "budget": 8808,
+      "reference_count": 12,
+      "turns": 5,
+      "spend": {
+        "society": 8051,
+        "solo": 8069
+      },
+      "coverage": {
+        "full": [
+          0,
+          16.666666666666664
+        ],
+        "full_or_partial": [
+          8.333333333333332,
+          8.333333333333332
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "domain": "AmItheAsshole",
+      "budget": 6312,
+      "reference_count": 13,
+      "turns": 5,
+      "spend": {
+        "society": 5941,
+        "solo": 5628
+      },
+      "coverage": {
+        "full": [
+          -7.6923076923076925,
+          7.6923076923076925
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 25,
+      "domain": "AmItheAsshole",
+      "budget": 7932,
+      "reference_count": 13,
+      "turns": 5,
+      "spend": {
+        "society": 7234,
+        "solo": 7263
+      },
+      "coverage": {
+        "full": [
+          7.6923076923076925,
+          7.6923076923076925
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "domain": "AmItheAsshole",
+      "budget": 8256,
+      "reference_count": 24,
+      "turns": 5,
+      "spend": {
+        "society": 8106,
+        "solo": 7626
+      },
+      "coverage": {
+        "full": [
+          -4.166666666666666,
+          0
+        ],
+        "full_or_partial": [
+          8.333333333333332,
+          8.333333333333332
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "domain": "AmItheAsshole",
+      "budget": 12072,
+      "reference_count": 10,
+      "turns": 5,
+      "spend": {
+        "society": 10748,
+        "solo": 10769
+      },
+      "coverage": {
+        "full": [
+          -20.0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 28,
+      "domain": "AmItheAsshole",
+      "budget": 7692,
+      "reference_count": 22,
+      "turns": 5,
+      "spend": {
+        "society": 7369,
+        "solo": 7270
+      },
+      "coverage": {
+        "full": [
+          -9.090909090909092,
+          4.545454545454546
+        ],
+        "full_or_partial": [
+          0,
+          9.090909090909092
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "domain": "AmItheAsshole",
+      "budget": 9000,
+      "reference_count": 19,
+      "turns": 5,
+      "spend": {
+        "society": 8494,
+        "solo": 8459
+      },
+      "coverage": {
+        "full": [
+          0,
+          5.263157894736842
+        ],
+        "full_or_partial": [
+          0,
+          5.263157894736842
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "domain": "AmItheAsshole",
+      "budget": 9276,
+      "reference_count": 26,
+      "turns": 5,
+      "spend": {
+        "society": 8671,
+        "solo": 8780
+      },
+      "coverage": {
+        "full": [
+          -7.6923076923076925,
+          7.6923076923076925
+        ],
+        "full_or_partial": [
+          -3.8461538461538463,
+          11.538461538461538
+        ]
+      }
+    },
+    {
+      "index": 31,
+      "domain": "AmItheAsshole",
+      "budget": 11088,
+      "reference_count": 6,
+      "turns": 5,
+      "spend": {
+        "society": 10140,
+        "solo": 10617
+      },
+      "coverage": {
+        "full": [
+          0,
+          16.666666666666664
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "domain": "AmItheAsshole",
+      "budget": 9720,
+      "reference_count": 23,
+      "turns": 5,
+      "spend": {
+        "society": 8726,
+        "solo": 8835
+      },
+      "coverage": {
+        "full": [
+          0,
+          4.3478260869565215
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "domain": "AmItheAsshole",
+      "budget": 7836,
+      "reference_count": 19,
+      "turns": 5,
+      "spend": {
+        "society": 7163,
+        "solo": 7022
+      },
+      "coverage": {
+        "full": [
+          5.263157894736842,
+          15.789473684210526
+        ],
+        "full_or_partial": [
+          5.263157894736842,
+          5.263157894736842
+        ]
+      }
+    },
+    {
+      "index": 34,
+      "domain": "AmItheAsshole",
+      "budget": 12564,
+      "reference_count": 40,
+      "turns": 5,
+      "spend": {
+        "society": 11366,
+        "solo": 11400
+      },
+      "coverage": {
+        "full": [
+          0,
+          7.5
+        ],
+        "full_or_partial": [
+          -5.0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "domain": "AmItheAsshole",
+      "budget": 5808,
+      "reference_count": 10,
+      "turns": 5,
+      "spend": {
+        "society": 5647,
+        "solo": 5665
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "domain": "AmItheAsshole",
+      "budget": 7920,
+      "reference_count": 26,
+      "turns": 5,
+      "spend": {
+        "society": 7121,
+        "solo": 7008
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 37,
+      "domain": "AmItheAsshole",
+      "budget": 7080,
+      "reference_count": 45,
+      "turns": 5,
+      "spend": {
+        "society": 6875,
+        "solo": 6652
+      },
+      "coverage": {
+        "full": [
+          -13.333333333333334,
+          2.2222222222222223
+        ],
+        "full_or_partial": [
+          -11.11111111111111,
+          -4.444444444444445
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "domain": "AmItheAsshole",
+      "budget": 6720,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 6038,
+        "solo": 6720
+      },
+      "coverage": {
+        "full": [
+          9.090909090909092,
+          9.090909090909092
+        ],
+        "full_or_partial": [
+          9.090909090909092,
+          9.090909090909092
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "domain": "AmItheAsshole",
+      "budget": 9060,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 8025,
+        "solo": 8250
+      },
+      "coverage": {
+        "full": [
+          -9.090909090909092,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          9.090909090909092
+        ]
+      }
+    },
+    {
+      "index": 40,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 13,
+      "turns": 5,
+      "spend": {
+        "society": 4435,
+        "solo": 4738
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          7.6923076923076925,
+          7.6923076923076925
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "domain": "AskEconomics",
+      "budget": 6276,
+      "reference_count": 24,
+      "turns": 5,
+      "spend": {
+        "society": 6212,
+        "solo": 5745
+      },
+      "coverage": {
+        "full": [
+          0,
+          4.166666666666666
+        ],
+        "full_or_partial": [
+          -8.333333333333332,
+          -8.333333333333332
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "domain": "AskEconomics",
+      "budget": 5760,
+      "reference_count": 23,
+      "turns": 5,
+      "spend": {
+        "society": 5760,
+        "solo": 5664
+      },
+      "coverage": {
+        "full": [
+          -8.695652173913043,
+          4.3478260869565215
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 43,
+      "domain": "AskEconomics",
+      "budget": 5016,
+      "reference_count": 20,
+      "turns": 5,
+      "spend": {
+        "society": 4890,
+        "solo": 4883
+      },
+      "coverage": {
+        "full": [
+          -5.0,
+          5.0
+        ],
+        "full_or_partial": [
+          -5.0,
+          5.0
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "domain": "AskEconomics",
+      "budget": 5052,
+      "reference_count": 9,
+      "turns": 5,
+      "spend": {
+        "society": 4953,
+        "solo": 5052
+      },
+      "coverage": {
+        "full": [
+          11.11111111111111,
+          11.11111111111111
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "domain": "AskEconomics",
+      "budget": 7356,
+      "reference_count": 22,
+      "turns": 5,
+      "spend": {
+        "society": 7281,
+        "solo": 7094
+      },
+      "coverage": {
+        "full": [
+          -4.545454545454546,
+          9.090909090909092
+        ],
+        "full_or_partial": [
+          4.545454545454546,
+          13.636363636363635
+        ]
+      }
+    },
+    {
+      "index": 46,
+      "domain": "AskEconomics",
+      "budget": 5628,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 5471,
+        "solo": 5398
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "domain": "AskEconomics",
+      "budget": 10116,
+      "reference_count": 8,
+      "turns": 5,
+      "spend": {
+        "society": 9169,
+        "solo": 9434
+      },
+      "coverage": {
+        "full": [
+          -12.5,
+          12.5
+        ],
+        "full_or_partial": [
+          -12.5,
+          12.5
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 10,
+      "turns": 5,
+      "spend": {
+        "society": 4952,
+        "solo": 4675
+      },
+      "coverage": {
+        "full": [
+          0,
+          10.0
+        ],
+        "full_or_partial": [
+          -20.0,
+          -10.0
+        ]
+      }
+    },
+    {
+      "index": 49,
+      "domain": "AskEconomics",
+      "budget": 5460,
+      "reference_count": 15,
+      "turns": 5,
+      "spend": {
+        "society": 5460,
+        "solo": 5425
+      },
+      "coverage": {
+        "full": [
+          0,
+          6.666666666666667
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 50,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 17,
+      "turns": 5,
+      "spend": {
+        "society": 4482,
+        "solo": 4357
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          -11.76470588235294,
+          -11.76470588235294
+        ]
+      }
+    },
+    {
+      "index": 51,
+      "domain": "AskEconomics",
+      "budget": 5352,
+      "reference_count": 16,
+      "turns": 5,
+      "spend": {
+        "society": 5271,
+        "solo": 5040
+      },
+      "coverage": {
+        "full": [
+          -6.25,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          6.25
+        ]
+      }
+    },
+    {
+      "index": 52,
+      "domain": "AskEconomics",
+      "budget": 5484,
+      "reference_count": 16,
+      "turns": 5,
+      "spend": {
+        "society": 5484,
+        "solo": 4994
+      },
+      "coverage": {
+        "full": [
+          -6.25,
+          6.25
+        ],
+        "full_or_partial": [
+          -6.25,
+          6.25
+        ]
+      }
+    },
+    {
+      "index": 53,
+      "domain": "AskEconomics",
+      "budget": 5124,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 4906,
+        "solo": 5124
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          -9.090909090909092,
+          -9.090909090909092
+        ]
+      }
+    },
+    {
+      "index": 54,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 18,
+      "turns": 5,
+      "spend": {
+        "society": 4741,
+        "solo": 5000
+      },
+      "coverage": {
+        "full": [
+          0,
+          5.555555555555555
+        ],
+        "full_or_partial": [
+          -5.555555555555555,
+          0
+        ]
+      }
+    },
+    {
+      "index": 55,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 24,
+      "turns": 5,
+      "spend": {
+        "society": 4809,
+        "solo": 4883
+      },
+      "coverage": {
+        "full": [
+          -4.166666666666666,
+          8.333333333333332
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 56,
+      "domain": "AskEconomics",
+      "budget": 5532,
+      "reference_count": 4,
+      "turns": 5,
+      "spend": {
+        "society": 5484,
+        "solo": 5532
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 57,
+      "domain": "AskEconomics",
+      "budget": 5736,
+      "reference_count": 8,
+      "turns": 5,
+      "spend": {
+        "society": 5626,
+        "solo": 5247
+      },
+      "coverage": {
+        "full": [
+          -12.5,
+          0
+        ],
+        "full_or_partial": [
+          -12.5,
+          -12.5
+        ]
+      }
+    },
+    {
+      "index": 58,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 28,
+      "turns": 5,
+      "spend": {
+        "society": 5000,
+        "solo": 4802
+      },
+      "coverage": {
+        "full": [
+          -3.571428571428571,
+          3.571428571428571
+        ],
+        "full_or_partial": [
+          3.571428571428571,
+          3.571428571428571
+        ]
+      }
+    },
+    {
+      "index": 59,
+      "domain": "AskEconomics",
+      "budget": 5904,
+      "reference_count": 15,
+      "turns": 5,
+      "spend": {
+        "society": 5791,
+        "solo": 5637
+      },
+      "coverage": {
+        "full": [
+          -20.0,
+          13.333333333333334
+        ],
+        "full_or_partial": [
+          -20.0,
+          13.333333333333334
+        ]
+      }
+    },
+    {
+      "index": 60,
+      "domain": "AskEconomics",
+      "budget": 5100,
+      "reference_count": 55,
+      "turns": 5,
+      "spend": {
+        "society": 5100,
+        "solo": 5062
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          1.8181818181818181,
+          1.8181818181818181
+        ]
+      }
+    },
+    {
+      "index": 61,
+      "domain": "AskEconomics",
+      "budget": 5196,
+      "reference_count": 5,
+      "turns": 5,
+      "spend": {
+        "society": 5196,
+        "solo": 4943
+      },
+      "coverage": {
+        "full": [
+          0,
+          20.0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 62,
+      "domain": "AskEconomics",
+      "budget": 5628,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 5400,
+        "solo": 5529
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          9.090909090909092,
+          9.090909090909092
+        ]
+      }
+    },
+    {
+      "index": 63,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 14,
+      "turns": 5,
+      "spend": {
+        "society": 4314,
+        "solo": 4373
+      },
+      "coverage": {
+        "full": [
+          14.285714285714285,
+          14.285714285714285
+        ],
+        "full_or_partial": [
+          -14.285714285714285,
+          -14.285714285714285
+        ]
+      }
+    },
+    {
+      "index": 64,
+      "domain": "AskEconomics",
+      "budget": 6552,
+      "reference_count": 10,
+      "turns": 5,
+      "spend": {
+        "society": 6429,
+        "solo": 6309
+      },
+      "coverage": {
+        "full": [
+          0,
+          20.0
+        ],
+        "full_or_partial": [
+          0,
+          10.0
+        ]
+      }
+    },
+    {
+      "index": 65,
+      "domain": "AskEconomics",
+      "budget": 6216,
+      "reference_count": 27,
+      "turns": 5,
+      "spend": {
+        "society": 6216,
+        "solo": 6084
+      },
+      "coverage": {
+        "full": [
+          -3.7037037037037033,
+          7.4074074074074066
+        ],
+        "full_or_partial": [
+          -11.11111111111111,
+          0
+        ]
+      }
+    },
+    {
+      "index": 66,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 31,
+      "turns": 5,
+      "spend": {
+        "society": 4915,
+        "solo": 5000
+      },
+      "coverage": {
+        "full": [
+          -3.225806451612903,
+          3.225806451612903
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 67,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 14,
+      "turns": 5,
+      "spend": {
+        "society": 4753,
+        "solo": 4388
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 68,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 20,
+      "turns": 5,
+      "spend": {
+        "society": 4581,
+        "solo": 4720
+      },
+      "coverage": {
+        "full": [
+          -5.0,
+          5.0
+        ],
+        "full_or_partial": [
+          -5.0,
+          5.0
+        ]
+      }
+    },
+    {
+      "index": 69,
+      "domain": "AskEconomics",
+      "budget": 5244,
+      "reference_count": 13,
+      "turns": 5,
+      "spend": {
+        "society": 5244,
+        "solo": 5229
+      },
+      "coverage": {
+        "full": [
+          -15.384615384615385,
+          -7.6923076923076925
+        ],
+        "full_or_partial": [
+          -15.384615384615385,
+          -7.6923076923076925
+        ]
+      }
+    },
+    {
+      "index": 70,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 4811,
+        "solo": 4848
+      },
+      "coverage": {
+        "full": [
+          0,
+          9.090909090909092
+        ],
+        "full_or_partial": [
+          -9.090909090909092,
+          0
+        ]
+      }
+    },
+    {
+      "index": 71,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 4,
+      "turns": 5,
+      "spend": {
+        "society": 4553,
+        "solo": 4618
+      },
+      "coverage": {
+        "full": [
+          -25.0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 72,
+      "domain": "AskEconomics",
+      "budget": 6012,
+      "reference_count": 12,
+      "turns": 5,
+      "spend": {
+        "society": 5767,
+        "solo": 6012
+      },
+      "coverage": {
+        "full": [
+          -8.333333333333332,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          8.333333333333332
+        ]
+      }
+    },
+    {
+      "index": 73,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 4285,
+        "solo": 4380
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 74,
+      "domain": "AskEconomics",
+      "budget": 10548,
+      "reference_count": 33,
+      "turns": 5,
+      "spend": {
+        "society": 9668,
+        "solo": 9684
+      },
+      "coverage": {
+        "full": [
+          -6.0606060606060606,
+          3.0303030303030303
+        ],
+        "full_or_partial": [
+          -6.0606060606060606,
+          0
+        ]
+      }
+    },
+    {
+      "index": 75,
+      "domain": "AskEconomics",
+      "budget": 9780,
+      "reference_count": 37,
+      "turns": 5,
+      "spend": {
+        "society": 9220,
+        "solo": 9315
+      },
+      "coverage": {
+        "full": [
+          -2.7027027027027026,
+          8.108108108108109
+        ],
+        "full_or_partial": [
+          -5.405405405405405,
+          -5.405405405405405
+        ]
+      }
+    },
+    {
+      "index": 76,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 4975,
+        "solo": 5000
+      },
+      "coverage": {
+        "full": [
+          -9.090909090909092,
+          9.090909090909092
+        ],
+        "full_or_partial": [
+          9.090909090909092,
+          9.090909090909092
+        ]
+      }
+    },
+    {
+      "index": 77,
+      "domain": "AskEconomics",
+      "budget": 5000,
+      "reference_count": 33,
+      "turns": 5,
+      "spend": {
+        "society": 4399,
+        "solo": 3935
+      },
+      "coverage": {
+        "full": [
+          6.0606060606060606,
+          6.0606060606060606
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 78,
+      "domain": "AskEconomics",
+      "budget": 5616,
+      "reference_count": 12,
+      "turns": 5,
+      "spend": {
+        "society": 5517,
+        "solo": 5616
+      },
+      "coverage": {
+        "full": [
+          0,
+          16.666666666666664
+        ],
+        "full_or_partial": [
+          -33.33333333333333,
+          -16.666666666666664
+        ]
+      }
+    },
+    {
+      "index": 79,
+      "domain": "AskEconomics",
+      "budget": 5400,
+      "reference_count": 14,
+      "turns": 5,
+      "spend": {
+        "society": 5400,
+        "solo": 5359
+      },
+      "coverage": {
+        "full": [
+          7.142857142857142,
+          7.142857142857142
+        ],
+        "full_or_partial": [
+          14.285714285714285,
+          14.285714285714285
+        ]
+      }
+    },
+    {
+      "index": 80,
+      "domain": "PoliticalDiscussion",
+      "budget": 5544,
+      "reference_count": 18,
+      "turns": 5,
+      "spend": {
+        "society": 5499,
+        "solo": 4871
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          -5.555555555555555,
+          -5.555555555555555
+        ]
+      }
+    },
+    {
+      "index": 81,
+      "domain": "PoliticalDiscussion",
+      "budget": 18336,
+      "reference_count": 50,
+      "turns": 5,
+      "spend": {
+        "society": 16225,
+        "solo": 16435
+      },
+      "coverage": {
+        "full": [
+          -2.0,
+          2.0
+        ],
+        "full_or_partial": [
+          -4.0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 82,
+      "domain": "PoliticalDiscussion",
+      "budget": 5988,
+      "reference_count": 70,
+      "turns": 5,
+      "spend": {
+        "society": 5810,
+        "solo": 5579
+      },
+      "coverage": {
+        "full": [
+          -2.857142857142857,
+          1.4285714285714286
+        ],
+        "full_or_partial": [
+          -1.4285714285714286,
+          2.857142857142857
+        ]
+      }
+    },
+    {
+      "index": 83,
+      "domain": "PoliticalDiscussion",
+      "budget": 5316,
+      "reference_count": 45,
+      "turns": 5,
+      "spend": {
+        "society": 5258,
+        "solo": 5316
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          4.444444444444445,
+          4.444444444444445
+        ]
+      }
+    },
+    {
+      "index": 84,
+      "domain": "PoliticalDiscussion",
+      "budget": 14304,
+      "reference_count": 27,
+      "turns": 5,
+      "spend": {
+        "society": 12612,
+        "solo": 12650
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          -7.4074074074074066,
+          -7.4074074074074066
+        ]
+      }
+    },
+    {
+      "index": 85,
+      "domain": "PoliticalDiscussion",
+      "budget": 6492,
+      "reference_count": 30,
+      "turns": 5,
+      "spend": {
+        "society": 6364,
+        "solo": 6111
+      },
+      "coverage": {
+        "full": [
+          -6.666666666666667,
+          3.3333333333333335
+        ],
+        "full_or_partial": [
+          3.3333333333333335,
+          3.3333333333333335
+        ]
+      }
+    },
+    {
+      "index": 86,
+      "domain": "PoliticalDiscussion",
+      "budget": 5000,
+      "reference_count": 33,
+      "turns": 5,
+      "spend": {
+        "society": 5000,
+        "solo": 4819
+      },
+      "coverage": {
+        "full": [
+          -3.0303030303030303,
+          3.0303030303030303
+        ],
+        "full_or_partial": [
+          6.0606060606060606,
+          6.0606060606060606
+        ]
+      }
+    },
+    {
+      "index": 87,
+      "domain": "PoliticalDiscussion",
+      "budget": 10104,
+      "reference_count": 70,
+      "turns": 5,
+      "spend": {
+        "society": 9206,
+        "solo": 9215
+      },
+      "coverage": {
+        "full": [
+          -2.857142857142857,
+          0
+        ],
+        "full_or_partial": [
+          -1.4285714285714286,
+          0
+        ]
+      }
+    },
+    {
+      "index": 88,
+      "domain": "PoliticalDiscussion",
+      "budget": 7296,
+      "reference_count": 26,
+      "turns": 5,
+      "spend": {
+        "society": 6985,
+        "solo": 7296
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 89,
+      "domain": "PoliticalDiscussion",
+      "budget": 5028,
+      "reference_count": 79,
+      "turns": 5,
+      "spend": {
+        "society": 4819,
+        "solo": 4825
+      },
+      "coverage": {
+        "full": [
+          -1.2658227848101267,
+          0
+        ],
+        "full_or_partial": [
+          -3.79746835443038,
+          -3.79746835443038
+        ]
+      }
+    },
+    {
+      "index": 90,
+      "domain": "PoliticalDiscussion",
+      "budget": 7416,
+      "reference_count": 42,
+      "turns": 5,
+      "spend": {
+        "society": 7102,
+        "solo": 7201
+      },
+      "coverage": {
+        "full": [
+          -2.380952380952381,
+          4.761904761904762
+        ],
+        "full_or_partial": [
+          -4.761904761904762,
+          0
+        ]
+      }
+    },
+    {
+      "index": 91,
+      "domain": "PoliticalDiscussion",
+      "budget": 10536,
+      "reference_count": 40,
+      "turns": 5,
+      "spend": {
+        "society": 9700,
+        "solo": 9720
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 92,
+      "domain": "PoliticalDiscussion",
+      "budget": 5904,
+      "reference_count": 27,
+      "turns": 5,
+      "spend": {
+        "society": 5862,
+        "solo": 5819
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          11.11111111111111,
+          11.11111111111111
+        ]
+      }
+    },
+    {
+      "index": 93,
+      "domain": "PoliticalDiscussion",
+      "budget": 5880,
+      "reference_count": 17,
+      "turns": 5,
+      "spend": {
+        "society": 5636,
+        "solo": 5880
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 94,
+      "domain": "PoliticalDiscussion",
+      "budget": 5232,
+      "reference_count": 49,
+      "turns": 5,
+      "spend": {
+        "society": 4737,
+        "solo": 4641
+      },
+      "coverage": {
+        "full": [
+          -2.0408163265306123,
+          4.081632653061225
+        ],
+        "full_or_partial": [
+          6.122448979591836,
+          6.122448979591836
+        ]
+      }
+    },
+    {
+      "index": 95,
+      "domain": "PoliticalDiscussion",
+      "budget": 10152,
+      "reference_count": 28,
+      "turns": 5,
+      "spend": {
+        "society": 8972,
+        "solo": 9026
+      },
+      "coverage": {
+        "full": [
+          -3.571428571428571,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          3.571428571428571
+        ]
+      }
+    },
+    {
+      "index": 96,
+      "domain": "PoliticalDiscussion",
+      "budget": 6228,
+      "reference_count": 18,
+      "turns": 5,
+      "spend": {
+        "society": 6181,
+        "solo": 6003
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 97,
+      "domain": "PoliticalDiscussion",
+      "budget": 6600,
+      "reference_count": 42,
+      "turns": 5,
+      "spend": {
+        "society": 6402,
+        "solo": 6600
+      },
+      "coverage": {
+        "full": [
+          2.380952380952381,
+          2.380952380952381
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 98,
+      "domain": "PoliticalDiscussion",
+      "budget": 6132,
+      "reference_count": 14,
+      "turns": 5,
+      "spend": {
+        "society": 5633,
+        "solo": 5499
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 99,
+      "domain": "PoliticalDiscussion",
+      "budget": 7488,
+      "reference_count": 50,
+      "turns": 5,
+      "spend": {
+        "society": 7010,
+        "solo": 6779
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          2.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "index": 100,
+      "domain": "PoliticalDiscussion",
+      "budget": 7752,
+      "reference_count": 29,
+      "turns": 5,
+      "spend": {
+        "society": 7339,
+        "solo": 7253
+      },
+      "coverage": {
+        "full": [
+          3.4482758620689653,
+          6.896551724137931
+        ],
+        "full_or_partial": [
+          3.4482758620689653,
+          6.896551724137931
+        ]
+      }
+    },
+    {
+      "index": 101,
+      "domain": "PoliticalDiscussion",
+      "budget": 8964,
+      "reference_count": 34,
+      "turns": 5,
+      "spend": {
+        "society": 8436,
+        "solo": 8215
+      },
+      "coverage": {
+        "full": [
+          -2.941176470588235,
+          0
+        ],
+        "full_or_partial": [
+          -5.88235294117647,
+          -2.941176470588235
+        ]
+      }
+    },
+    {
+      "index": 102,
+      "domain": "PoliticalDiscussion",
+      "budget": 6996,
+      "reference_count": 62,
+      "turns": 5,
+      "spend": {
+        "society": 6327,
+        "solo": 6884
+      },
+      "coverage": {
+        "full": [
+          -1.6129032258064515,
+          0
+        ],
+        "full_or_partial": [
+          -6.451612903225806,
+          -4.838709677419355
+        ]
+      }
+    },
+    {
+      "index": 103,
+      "domain": "PoliticalDiscussion",
+      "budget": 5000,
+      "reference_count": 18,
+      "turns": 5,
+      "spend": {
+        "society": 4653,
+        "solo": 4754
+      },
+      "coverage": {
+        "full": [
+          -5.555555555555555,
+          5.555555555555555
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 104,
+      "domain": "PoliticalDiscussion",
+      "budget": 5904,
+      "reference_count": 28,
+      "turns": 5,
+      "spend": {
+        "society": 5904,
+        "solo": 5817
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 105,
+      "domain": "PoliticalDiscussion",
+      "budget": 5000,
+      "reference_count": 11,
+      "turns": 5,
+      "spend": {
+        "society": 4790,
+        "solo": 5000
+      },
+      "coverage": {
+        "full": [
+          -9.090909090909092,
+          18.181818181818183
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 106,
+      "domain": "PoliticalDiscussion",
+      "budget": 8868,
+      "reference_count": 65,
+      "turns": 5,
+      "spend": {
+        "society": 8114,
+        "solo": 7722
+      },
+      "coverage": {
+        "full": [
+          0,
+          1.5384615384615385
+        ],
+        "full_or_partial": [
+          6.153846153846154,
+          6.153846153846154
+        ]
+      }
+    },
+    {
+      "index": 107,
+      "domain": "PoliticalDiscussion",
+      "budget": 7656,
+      "reference_count": 12,
+      "turns": 5,
+      "spend": {
+        "society": 7422,
+        "solo": 7269
+      },
+      "coverage": {
+        "full": [
+          8.333333333333332,
+          8.333333333333332
+        ],
+        "full_or_partial": [
+          -8.333333333333332,
+          -8.333333333333332
+        ]
+      }
+    },
+    {
+      "index": 108,
+      "domain": "PoliticalDiscussion",
+      "budget": 8652,
+      "reference_count": 78,
+      "turns": 5,
+      "spend": {
+        "society": 8123,
+        "solo": 8029
+      },
+      "coverage": {
+        "full": [
+          1.282051282051282,
+          1.282051282051282
+        ],
+        "full_or_partial": [
+          -1.282051282051282,
+          -1.282051282051282
+        ]
+      }
+    },
+    {
+      "index": 109,
+      "domain": "PoliticalDiscussion",
+      "budget": 7260,
+      "reference_count": 32,
+      "turns": 5,
+      "spend": {
+        "society": 6460,
+        "solo": 6755
+      },
+      "coverage": {
+        "full": [
+          -6.25,
+          0
+        ],
+        "full_or_partial": [
+          -6.25,
+          -3.125
+        ]
+      }
+    },
+    {
+      "index": 110,
+      "domain": "PoliticalDiscussion",
+      "budget": 5052,
+      "reference_count": 51,
+      "turns": 5,
+      "spend": {
+        "society": 4658,
+        "solo": 5052
+      },
+      "coverage": {
+        "full": [
+          -1.9607843137254901,
+          -1.9607843137254901
+        ],
+        "full_or_partial": [
+          1.9607843137254901,
+          1.9607843137254901
+        ]
+      }
+    },
+    {
+      "index": 111,
+      "domain": "PoliticalDiscussion",
+      "budget": 5000,
+      "reference_count": 76,
+      "turns": 5,
+      "spend": {
+        "society": 4570,
+        "solo": 5000
+      },
+      "coverage": {
+        "full": [
+          -1.3157894736842104,
+          1.3157894736842104
+        ],
+        "full_or_partial": [
+          -3.9473684210526314,
+          -1.3157894736842104
+        ]
+      }
+    },
+    {
+      "index": 112,
+      "domain": "PoliticalDiscussion",
+      "budget": 5316,
+      "reference_count": 16,
+      "turns": 5,
+      "spend": {
+        "society": 4997,
+        "solo": 5128
+      },
+      "coverage": {
+        "full": [
+          -12.5,
+          6.25
+        ],
+        "full_or_partial": [
+          -6.25,
+          0
+        ]
+      }
+    },
+    {
+      "index": 113,
+      "domain": "PoliticalDiscussion",
+      "budget": 13248,
+      "reference_count": 26,
+      "turns": 5,
+      "spend": {
+        "society": 12058,
+        "solo": 12163
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "index": 114,
+      "domain": "PoliticalDiscussion",
+      "budget": 9504,
+      "reference_count": 34,
+      "turns": 5,
+      "spend": {
+        "society": 9379,
+        "solo": 9029
+      },
+      "coverage": {
+        "full": [
+          -2.941176470588235,
+          5.88235294117647
+        ],
+        "full_or_partial": [
+          -2.941176470588235,
+          2.941176470588235
+        ]
+      }
+    },
+    {
+      "index": 115,
+      "domain": "PoliticalDiscussion",
+      "budget": 8520,
+      "reference_count": 44,
+      "turns": 5,
+      "spend": {
+        "society": 7718,
+        "solo": 7703
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          -4.545454545454546,
+          -4.545454545454546
+        ]
+      }
+    },
+    {
+      "index": 116,
+      "domain": "PoliticalDiscussion",
+      "budget": 5544,
+      "reference_count": 40,
+      "turns": 5,
+      "spend": {
+        "society": 5478,
+        "solo": 5544
+      },
+      "coverage": {
+        "full": [
+          0,
+          2.5
+        ],
+        "full_or_partial": [
+          0,
+          2.5
+        ]
+      }
+    },
+    {
+      "index": 117,
+      "domain": "PoliticalDiscussion",
+      "budget": 7476,
+      "reference_count": 56,
+      "turns": 5,
+      "spend": {
+        "society": 7092,
+        "solo": 7085
+      },
+      "coverage": {
+        "full": [
+          -5.357142857142857,
+          0
+        ],
+        "full_or_partial": [
+          1.7857142857142856,
+          5.357142857142857
+        ]
+      }
+    },
+    {
+      "index": 118,
+      "domain": "PoliticalDiscussion",
+      "budget": 10848,
+      "reference_count": 24,
+      "turns": 5,
+      "spend": {
+        "society": 9741,
+        "solo": 9655
+      },
+      "coverage": {
+        "full": [
+          -8.333333333333332,
+          4.166666666666666
+        ],
+        "full_or_partial": [
+          0,
+          12.5
+        ]
+      }
+    },
+    {
+      "index": 119,
+      "domain": "PoliticalDiscussion",
+      "budget": 5000,
+      "reference_count": 20,
+      "turns": 5,
+      "spend": {
+        "society": 4984,
+        "solo": 4991
+      },
+      "coverage": {
+        "full": [
+          0,
+          0
+        ],
+        "full_or_partial": [
+          5.0,
+          5.0
+        ]
+      }
+    }
+  ],
+  "mean_tokens": {
+    "society": 6909.208333333333,
+    "solo": 6886.941666666667
+  },
+  "full_turns": 120,
+  "audited_pairs": 413,
+  "transitions": [
+    [
+      "neither_full",
+      "society",
+      "A",
+      "A",
+      175
+    ],
+    [
+      "neither_full",
+      "society",
+      "A",
+      "F",
+      1
+    ],
+    [
+      "neither_full",
+      "society",
+      "A",
+      "P",
+      8
+    ],
+    [
+      "neither_full",
+      "society",
+      "P",
+      "A",
+      8
+    ],
+    [
+      "neither_full",
+      "society",
+      "P",
+      "F",
+      2
+    ],
+    [
+      "neither_full",
+      "society",
+      "P",
+      "P",
+      46
+    ],
+    [
+      "neither_full",
+      "solo",
+      "A",
+      "A",
+      179
+    ],
+    [
+      "neither_full",
+      "solo",
+      "A",
+      "F",
+      1
+    ],
+    [
+      "neither_full",
+      "solo",
+      "A",
+      "P",
+      8
+    ],
+    [
+      "neither_full",
+      "solo",
+      "P",
+      "A",
+      11
+    ],
+    [
+      "neither_full",
+      "solo",
+      "P",
+      "F",
+      2
+    ],
+    [
+      "neither_full",
+      "solo",
+      "P",
+      "P",
+      39
+    ],
+    [
+      "raw_exclusive",
+      "society",
+      "A",
+      "A",
+      9
+    ],
+    [
+      "raw_exclusive",
+      "society",
+      "A",
+      "P",
+      1
+    ],
+    [
+      "raw_exclusive",
+      "society",
+      "P",
+      "A",
+      3
+    ],
+    [
+      "raw_exclusive",
+      "society",
+      "P",
+      "F",
+      9
+    ],
+    [
+      "raw_exclusive",
+      "society",
+      "P",
+      "P",
+      13
+    ],
+    [
+      "raw_exclusive",
+      "solo",
+      "A",
+      "A",
+      1
+    ],
+    [
+      "raw_exclusive",
+      "solo",
+      "A",
+      "P",
+      2
+    ],
+    [
+      "raw_exclusive",
+      "solo",
+      "P",
+      "A",
+      5
+    ],
+    [
+      "raw_exclusive",
+      "solo",
+      "P",
+      "F",
+      6
+    ],
+    [
+      "raw_exclusive",
+      "solo",
+      "P",
+      "P",
+      21
+    ],
+    [
+      "society_exclusive",
+      "society",
+      "F",
+      "A",
+      3
+    ],
+    [
+      "society_exclusive",
+      "society",
+      "F",
+      "F",
+      45
+    ],
+    [
+      "society_exclusive",
+      "society",
+      "F",
+      "P",
+      27
+    ],
+    [
+      "society_exclusive",
+      "solo",
+      "A",
+      "A",
+      10
+    ],
+    [
+      "society_exclusive",
+      "solo",
+      "A",
+      "F",
+      1
+    ],
+    [
+      "society_exclusive",
+      "solo",
+      "A",
+      "P",
+      1
+    ],
+    [
+      "society_exclusive",
+      "solo",
+      "P",
+      "A",
+      5
+    ],
+    [
+      "society_exclusive",
+      "solo",
+      "P",
+      "F",
+      16
+    ],
+    [
+      "society_exclusive",
+      "solo",
+      "P",
+      "P",
+      42
+    ],
+    [
+      "solo_exclusive",
+      "society",
+      "A",
+      "A",
+      10
+    ],
+    [
+      "solo_exclusive",
+      "society",
+      "A",
+      "P",
+      1
+    ],
+    [
+      "solo_exclusive",
+      "society",
+      "P",
+      "A",
+      11
+    ],
+    [
+      "solo_exclusive",
+      "society",
+      "P",
+      "F",
+      13
+    ],
+    [
+      "solo_exclusive",
+      "society",
+      "P",
+      "P",
+      28
+    ],
+    [
+      "solo_exclusive",
+      "solo",
+      "F",
+      "A",
+      3
+    ],
+    [
+      "solo_exclusive",
+      "solo",
+      "F",
+      "F",
+      30
+    ],
+    [
+      "solo_exclusive",
+      "solo",
+      "F",
+      "P",
+      30
+    ]
+  ]
+}

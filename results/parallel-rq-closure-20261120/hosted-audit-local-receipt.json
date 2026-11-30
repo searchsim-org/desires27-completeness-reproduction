@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "natural_cases": 837,
+  "synthetic_cases": 21,
+  "fresh_contexts": 28,
+  "model_level_assessments": 1,
+  "raw_files_remote": true,
+  "raw_pages_transited_hosted_tool_bridge": true,
+  "provider_API_calls_for_hosted_review": 0,
+  "measurement_gate_released": false,
+  "reserved_questions_opened": false,
+  "manuscript_modified": false,
+  "overleaf_synced": false,
+  "aggregate_sha256": {
+    "hosted-audit-results.json": "13808760d75e8a282204cfb4d99f2a3c8c5d4356abfcb90ef1bea21c9f6f5db1",
+    "hosted-endpoint-flows.json": "44c5957f4c9878bd70585284c504259a825fa6e88db83be6c278f1ac2bd65bda"
+  },
+  "decision_rules_sha256": "c0fff7dd2e5a8c9c972a34c6fee26735251fad56057e5d062ff805cc361d928f"
+}

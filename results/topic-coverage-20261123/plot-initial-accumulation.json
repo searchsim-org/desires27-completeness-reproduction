@@ -1,0 +1,80 @@
+{
+  "questions": 5,
+  "units": 279,
+  "bank_size": 32,
+  "omission_counts": [
+    {
+      "fold": 0,
+      "references": 62,
+      "never_in_initial_bank_certain": 16,
+      "never_in_initial_bank_possible": 31,
+      "single_initial_witness_certain": 4
+    },
+    {
+      "fold": 1,
+      "references": 68,
+      "never_in_initial_bank_certain": 15,
+      "never_in_initial_bank_possible": 23,
+      "single_initial_witness_certain": 4
+    },
+    {
+      "fold": 2,
+      "references": 45,
+      "never_in_initial_bank_certain": 7,
+      "never_in_initial_bank_possible": 14,
+      "single_initial_witness_certain": 2
+    },
+    {
+      "fold": 3,
+      "references": 57,
+      "never_in_initial_bank_certain": 17,
+      "never_in_initial_bank_possible": 25,
+      "single_initial_witness_certain": 3
+    },
+    {
+      "fold": 4,
+      "references": 47,
+      "never_in_initial_bank_certain": 11,
+      "never_in_initial_bank_possible": 17,
+      "single_initial_witness_certain": 3
+    }
+  ],
+  "curves": [
+    {
+      "agents": 1,
+      "lower": 0.1396906212821677,
+      "upper": 0.1640097180993314,
+      "generation_tokens": 268.881
+    },
+    {
+      "agents": 2,
+      "lower": 0.22398509615986215,
+      "upper": 0.26471887796455623,
+      "generation_tokens": 534.808
+    },
+    {
+      "agents": 5,
+      "lower": 0.35024374028892463,
+      "upper": 0.42291707932170447,
+      "generation_tokens": 1340.68
+    },
+    {
+      "agents": 10,
+      "lower": 0.44832645965681966,
+      "upper": 0.5530630904174455,
+      "generation_tokens": 2678.294
+    },
+    {
+      "agents": 16,
+      "lower": 0.5147279796312075,
+      "upper": 0.6424503694487945,
+      "generation_tokens": 4288.764
+    },
+    {
+      "agents": 32,
+      "lower": 0.6100709951767195,
+      "upper": 0.7667007051589435,
+      "generation_tokens": 8576.8
+    }
+  ]
+}

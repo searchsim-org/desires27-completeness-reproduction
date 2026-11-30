@@ -1,0 +1,22 @@
+{
+  "remote_aggregate_receipt_verified": true,
+  "raw_data_downloaded": false,
+  "remote_primary_measurement_sha256": "158fe655b6bdc39b549753660b907acf1bc9d3e353c6768a0ac630b034dee76d",
+  "files_sha256": {
+    "paper-notes/parallel-rq-closure-20261120/direct-freeze.json": "aaf51a782a09a259da06286dad9213dc80c1b947760d559a94301322f917a79f",
+    "paper-notes/parallel-rq-closure-20261120/direct-protocol.md": "64660a91c5f5ed673df5572309504abd0ef0eea7d48cf8468aacf6960af11ce0",
+    "paper-notes/parallel-rq-closure-20261120/direct-summary.json": "c76c0da5958143ec964f973ac59038f3d6236e85a8de2963f46e06d04ae7db10",
+    "paper-notes/parallel-rq-closure-20261120/direct-execution.json": "31af3e1386b4f2bb3f4c3eeabf2c6713161de73c5f0fb58a72124936604e7a86",
+    "paper-notes/parallel-rq-closure-20261120/direct-results.md": "b67cb500724446a2f4412e5248b0c8a68944920fd9d400986a0aca1ee4135c3e",
+    "paper-notes/parallel-rq-closure-20261120/direct-tables.md": "6e31e3a4262d5b60ebf6be8dd33a6b8d0d860a40cabae710f8062d330f5d4a60",
+    "paper-notes/parallel-rq-closure-20261120/direct-comparison.svg": "ea81b4385d80889a217617091c020ac2ede41a4472d4a0937dee8eb8fb12c0cf",
+    "paper-notes/parallel-rq-closure-20261120/direct-receipt.json": "8fd4087f334eb4de0c92fac8bb1301f5609b6b661728c4da68997228b66dbaaa",
+    "paper-notes/parallel-rq-closure-20261120/direct-comparison.png": "8069039d26472e354fb21203093264a084abc3815af499b40c36143c0a380158",
+    "paper-notes/parallel-rq-closure-20261120/direct-comparison.pdf": "7e3c478d4b90b5249e3c6d4d38a62c066329adcb53ea2e5399c29c091267dd0a",
+    "paper-notes/parallel-rq-closure-20261120/direct-report.json": "b427af89f4a94f95bf7e5074103d5987cd920bbe0a563cbf0a87cb3ecddd9bcc",
+    "experiments/parallel-rq-closure-20261120/direct_math.py": "a355930eaef28315c0c06805a53d0d2401ec858add3029abd809d86ca1277a13",
+    "experiments/parallel-rq-closure-20261120/direct_test_math.py": "9190aac9b93b7938a56417f1f7a181efa0387b4782aaf4c908b3df1617ab525c",
+    "experiments/parallel-rq-closure-20261120/direct_figures.py": "19e69a44a1f9c41240d58a254ee7b032f2e4ecb4f0ac62b2339b238502a84ac8",
+    "experiments/parallel-rq-closure-20261120/direct_pipeline.py": "bdb53cb98f2ec0c58e4eeabcb98bf373448929cc2db973958ddc9b9403dbf15c"
+  }
+}

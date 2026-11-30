@@ -1,0 +1,485 @@
+{
+  "rows": [
+    {
+      "fold": 0,
+      "model": "claude-fable-5-2",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 991,
+        "output_tokens": 2759
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 31,
+        "F": 21,
+        "A": 10
+      },
+      "full": [
+        33.87096774193548,
+        33.87096774193548
+      ],
+      "full_or_partial": [
+        83.87096774193549,
+        83.87096774193549
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-opus-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 132,
+        "output_tokens": 1480
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 37,
+        "F": 13,
+        "A": 18
+      },
+      "full": [
+        19.11764705882353,
+        19.11764705882353
+      ],
+      "full_or_partial": [
+        73.52941176470588,
+        73.52941176470588
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-fable-5-2",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 1071,
+        "output_tokens": 2668
+      },
+      "reference_count": 68,
+      "counts": {
+        "F": 22,
+        "P": 25,
+        "A": 21
+      },
+      "full": [
+        32.35294117647059,
+        32.35294117647059
+      ],
+      "full_or_partial": [
+        69.11764705882354,
+        69.11764705882354
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "deepseek-flash",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 594,
+        "output_tokens": 1243
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 26,
+        "A": 21,
+        "F": 15
+      },
+      "full": [
+        24.193548387096776,
+        24.193548387096776
+      ],
+      "full_or_partial": [
+        66.12903225806451,
+        66.12903225806451
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "deepseek-flash",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 76,
+        "output_tokens": 734
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 32,
+        "F": 8,
+        "A": 28
+      },
+      "full": [
+        11.764705882352942,
+        11.764705882352942
+      ],
+      "full_or_partial": [
+        58.8235294117647,
+        58.8235294117647
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-opus-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 124,
+        "output_tokens": 1414
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 31,
+        "A": 19,
+        "F": 12
+      },
+      "full": [
+        19.35483870967742,
+        19.35483870967742
+      ],
+      "full_or_partial": [
+        69.35483870967742,
+        69.35483870967742
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-sonnet-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 124,
+        "output_tokens": 1373
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 21,
+        "F": 18,
+        "A": 23
+      },
+      "full": [
+        29.032258064516128,
+        29.032258064516128
+      ],
+      "full_or_partial": [
+        62.903225806451616,
+        62.903225806451616
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-sonnet-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 1071,
+        "output_tokens": 2596
+      },
+      "reference_count": 68,
+      "counts": {
+        "F": 25,
+        "P": 18,
+        "A": 25
+      },
+      "full": [
+        36.76470588235294,
+        36.76470588235294
+      ],
+      "full_or_partial": [
+        63.23529411764706,
+        63.23529411764706
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "deepseek-flash",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 72,
+        "output_tokens": 677
+      },
+      "reference_count": 62,
+      "counts": {
+        "A": 32,
+        "F": 10,
+        "P": 20
+      },
+      "full": [
+        16.129032258064516,
+        16.129032258064516
+      ],
+      "full_or_partial": [
+        48.38709677419355,
+        48.38709677419355
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-sonnet-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 132,
+        "output_tokens": 1331
+      },
+      "reference_count": 68,
+      "counts": {
+        "F": 17,
+        "A": 26,
+        "P": 25
+      },
+      "full": [
+        25.0,
+        25.0
+      ],
+      "full_or_partial": [
+        61.76470588235294,
+        61.76470588235294
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-opus-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 991,
+        "output_tokens": 3208
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 24,
+        "A": 19,
+        "F": 19
+      },
+      "full": [
+        30.64516129032258,
+        30.64516129032258
+      ],
+      "full_or_partial": [
+        69.35483870967742,
+        69.35483870967742
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "deepseek-flash",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 634,
+        "output_tokens": 1217
+      },
+      "reference_count": 68,
+      "counts": {
+        "F": 21,
+        "P": 28,
+        "A": 19
+      },
+      "full": [
+        30.88235294117647,
+        30.88235294117647
+      ],
+      "full_or_partial": [
+        72.05882352941177,
+        72.05882352941177
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-fable-5-2",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 132,
+        "output_tokens": 1487
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 32,
+        "A": 21,
+        "F": 14,
+        "U": 1
+      },
+      "full": [
+        20.58823529411765,
+        22.058823529411764
+      ],
+      "full_or_partial": [
+        67.6470588235294,
+        69.11764705882354
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-sonnet-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 991,
+        "output_tokens": 2881
+      },
+      "reference_count": 62,
+      "counts": {
+        "A": 23,
+        "F": 18,
+        "P": 21
+      },
+      "full": [
+        29.032258064516128,
+        29.032258064516128
+      ],
+      "full_or_partial": [
+        62.903225806451616,
+        62.903225806451616
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-opus-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 1071,
+        "output_tokens": 3153
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 25,
+        "F": 19,
+        "A": 24
+      },
+      "full": [
+        27.941176470588236,
+        27.941176470588236
+      ],
+      "full_or_partial": [
+        64.70588235294117,
+        64.70588235294117
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-fable-5-2",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 124,
+        "output_tokens": 1217
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 26,
+        "F": 20,
+        "A": 16
+      },
+      "full": [
+        32.25806451612903,
+        32.25806451612903
+      ],
+      "full_or_partial": [
+        74.19354838709677,
+        74.19354838709677
+      ]
+    }
+  ],
+  "summary": {
+    "claude-sonnet-5-5": {
+      "independent": {
+        "full": [
+          32.898481973434535,
+          32.898481973434535
+        ],
+        "full_or_partial": [
+          63.06925996204934,
+          63.06925996204934
+        ],
+        "input": 1031,
+        "output_includes_reasoning": 2738.5
+      },
+      "single_call": {
+        "full": [
+          27.016129032258064,
+          27.016129032258064
+        ],
+        "full_or_partial": [
+          62.33396584440228,
+          62.33396584440228
+        ],
+        "input": 128,
+        "output_includes_reasoning": 1352
+      }
+    },
+    "claude-opus-5-5": {
+      "independent": {
+        "full": [
+          29.293168880455408,
+          29.293168880455408
+        ],
+        "full_or_partial": [
+          67.0303605313093,
+          67.0303605313093
+        ],
+        "input": 1031,
+        "output_includes_reasoning": 3180.5
+      },
+      "single_call": {
+        "full": [
+          19.236242884250473,
+          19.236242884250473
+        ],
+        "full_or_partial": [
+          71.44212523719165,
+          71.44212523719165
+        ],
+        "input": 128,
+        "output_includes_reasoning": 1447
+      }
+    },
+    "claude-fable-5-2": {
+      "independent": {
+        "full": [
+          33.111954459203034,
+          33.111954459203034
+        ],
+        "full_or_partial": [
+          76.49430740037951,
+          76.49430740037951
+        ],
+        "input": 1031,
+        "output_includes_reasoning": 2713.5
+      },
+      "single_call": {
+        "full": [
+          26.42314990512334,
+          27.158444022770396
+        ],
+        "full_or_partial": [
+          70.92030360531308,
+          71.65559772296015
+        ],
+        "input": 128,
+        "output_includes_reasoning": 1352
+      }
+    },
+    "deepseek-flash": {
+      "independent": {
+        "full": [
+          27.537950664136623,
+          27.537950664136623
+        ],
+        "full_or_partial": [
+          69.09392789373814,
+          69.09392789373814
+        ],
+        "input": 614,
+        "output_includes_reasoning": 1230
+      },
+      "single_call": {
+        "full": [
+          13.946869070208729,
+          13.946869070208729
+        ],
+        "full_or_partial": [
+          53.60531309297913,
+          53.60531309297913
+        ],
+        "input": 74,
+        "output_includes_reasoning": 705.5
+      }
+    }
+  },
+  "question_folds": [
+    0,
+    1
+  ],
+  "judge": "gpt-6.1-terra",
+  "reserved_questions_opened": false
+}

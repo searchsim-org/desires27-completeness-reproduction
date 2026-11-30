@@ -1,0 +1,357 @@
+{
+  "contrasts": {
+    "300": {
+      "eligible_folds": [
+        0,
+        1
+      ],
+      "independent_minus_control_pp": {
+        "single": {
+          "full": [
+            6.973434535104364,
+            6.973434535104364
+          ],
+          "full_or_partial": [
+            10.128083491461101,
+            10.128083491461101
+          ]
+        },
+        "sequential": {
+          "full": [
+            4.696394686907021,
+            4.696394686907021
+          ],
+          "full_or_partial": [
+            15.464895635673628,
+            15.464895635673628
+          ]
+        }
+      }
+    }
+  },
+  "generation_model": "deepseek-flash",
+  "judge": "gpt-6.1-terra",
+  "eligibility_and_expenditure": [
+    {
+      "fold": 0,
+      "words": 300,
+      "eligible": true,
+      "realized_words": {
+        "single": 300,
+        "independent": 300,
+        "sequential": 300
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 290,
+          "output_tokens": 1971,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 815,
+          "output_tokens": 1380,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2812,
+          "output_tokens": 899,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 0,
+      "words": 600,
+      "eligible": true,
+      "realized_words": {
+        "single": 600,
+        "independent": 600,
+        "sequential": 600
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 290,
+          "output_tokens": 1971,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 815,
+          "output_tokens": 1380,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2812,
+          "output_tokens": 899,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 1,
+      "words": 300,
+      "eligible": true,
+      "realized_words": {
+        "single": 300,
+        "independent": 300,
+        "sequential": 300
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 294,
+          "output_tokens": 1596,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 855,
+          "output_tokens": 1304,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2795,
+          "output_tokens": 926,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 1,
+      "words": 600,
+      "eligible": true,
+      "realized_words": {
+        "single": 600,
+        "independent": 600,
+        "sequential": 600
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 294,
+          "output_tokens": 1596,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 855,
+          "output_tokens": 1304,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2795,
+          "output_tokens": 926,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 2,
+      "words": 300,
+      "eligible": true,
+      "realized_words": {
+        "single": 300,
+        "independent": 300,
+        "sequential": 300
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 297,
+          "output_tokens": 1889,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 885,
+          "output_tokens": 1280,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2844,
+          "output_tokens": 930,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 2,
+      "words": 600,
+      "eligible": true,
+      "realized_words": {
+        "single": 600,
+        "independent": 600,
+        "sequential": 600
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 297,
+          "output_tokens": 1889,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 885,
+          "output_tokens": 1280,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2844,
+          "output_tokens": 930,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 3,
+      "words": 300,
+      "eligible": true,
+      "realized_words": {
+        "single": 300,
+        "independent": 300,
+        "sequential": 300
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 305,
+          "output_tokens": 2048,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 965,
+          "output_tokens": 1292,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2815,
+          "output_tokens": 914,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 3,
+      "words": 600,
+      "eligible": true,
+      "realized_words": {
+        "single": 600,
+        "independent": 600,
+        "sequential": 600
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 305,
+          "output_tokens": 2048,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 965,
+          "output_tokens": 1292,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2815,
+          "output_tokens": 914,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 4,
+      "words": 300,
+      "eligible": true,
+      "realized_words": {
+        "single": 300,
+        "independent": 300,
+        "sequential": 300
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 304,
+          "output_tokens": 1886,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 955,
+          "output_tokens": 1256,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2611,
+          "output_tokens": 831,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    },
+    {
+      "fold": 4,
+      "words": 600,
+      "eligible": true,
+      "realized_words": {
+        "single": 600,
+        "independent": 600,
+        "sequential": 600
+      },
+      "expenditure": {
+        "single": {
+          "input_tokens": 304,
+          "output_tokens": 1886,
+          "cached_input_tokens": null
+        },
+        "independent": {
+          "input_tokens": 955,
+          "output_tokens": 1256,
+          "cached_input_tokens": null
+        },
+        "sequential": {
+          "input_tokens": 2611,
+          "output_tokens": 831,
+          "cached_input_tokens": null
+        }
+      },
+      "full_records_available": {
+        "single": true,
+        "independent": true,
+        "sequential": false
+      }
+    }
+  ],
+  "reserved_questions_opened": false
+}

@@ -1,0 +1,486 @@
+{
+  "rows": [
+    {
+      "fold": 0,
+      "model": "claude-fable-5-2",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 991,
+        "output_tokens": 2759
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 27,
+        "F": 13,
+        "A": 22
+      },
+      "full": [
+        20.967741935483872,
+        20.967741935483872
+      ],
+      "full_or_partial": [
+        64.51612903225806,
+        64.51612903225806
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-opus-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 132,
+        "output_tokens": 1480
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 28,
+        "F": 13,
+        "A": 27
+      },
+      "full": [
+        19.11764705882353,
+        19.11764705882353
+      ],
+      "full_or_partial": [
+        60.294117647058826,
+        60.294117647058826
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-fable-5-2",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 1071,
+        "output_tokens": 2668
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 25,
+        "F": 14,
+        "A": 29
+      },
+      "full": [
+        20.58823529411765,
+        20.58823529411765
+      ],
+      "full_or_partial": [
+        57.35294117647059,
+        57.35294117647059
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "deepseek-flash",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 594,
+        "output_tokens": 1243
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 22,
+        "A": 24,
+        "F": 16
+      },
+      "full": [
+        25.806451612903224,
+        25.806451612903224
+      ],
+      "full_or_partial": [
+        61.29032258064516,
+        61.29032258064516
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "deepseek-flash",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 76,
+        "output_tokens": 734
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 26,
+        "F": 9,
+        "A": 33
+      },
+      "full": [
+        13.235294117647058,
+        13.235294117647058
+      ],
+      "full_or_partial": [
+        51.470588235294116,
+        51.470588235294116
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-opus-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 124,
+        "output_tokens": 1414
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 31,
+        "A": 25,
+        "F": 6
+      },
+      "full": [
+        9.67741935483871,
+        9.67741935483871
+      ],
+      "full_or_partial": [
+        59.67741935483871,
+        59.67741935483871
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-sonnet-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 124,
+        "output_tokens": 1373
+      },
+      "reference_count": 62,
+      "counts": {
+        "A": 35,
+        "F": 7,
+        "P": 20
+      },
+      "full": [
+        11.290322580645162,
+        11.290322580645162
+      ],
+      "full_or_partial": [
+        43.54838709677419,
+        43.54838709677419
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-sonnet-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 1071,
+        "output_tokens": 2596
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 25,
+        "F": 16,
+        "A": 27
+      },
+      "full": [
+        23.529411764705884,
+        23.529411764705884
+      ],
+      "full_or_partial": [
+        60.294117647058826,
+        60.294117647058826
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "deepseek-flash",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 72,
+        "output_tokens": 677
+      },
+      "reference_count": 62,
+      "counts": {
+        "A": 34,
+        "F": 8,
+        "P": 20
+      },
+      "full": [
+        12.903225806451612,
+        12.903225806451612
+      ],
+      "full_or_partial": [
+        45.16129032258065,
+        45.16129032258065
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-sonnet-5-5",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 132,
+        "output_tokens": 1331
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 19,
+        "F": 12,
+        "A": 36,
+        "U": 1
+      },
+      "full": [
+        17.647058823529413,
+        19.11764705882353
+      ],
+      "full_or_partial": [
+        45.588235294117645,
+        47.05882352941177
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-opus-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 991,
+        "output_tokens": 3208
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 22,
+        "F": 11,
+        "A": 29
+      },
+      "full": [
+        17.741935483870968,
+        17.741935483870968
+      ],
+      "full_or_partial": [
+        53.225806451612904,
+        53.225806451612904
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "deepseek-flash",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 634,
+        "output_tokens": 1217
+      },
+      "reference_count": 68,
+      "counts": {
+        "F": 15,
+        "P": 23,
+        "A": 30
+      },
+      "full": [
+        22.058823529411764,
+        22.058823529411764
+      ],
+      "full_or_partial": [
+        55.88235294117647,
+        55.88235294117647
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-fable-5-2",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 132,
+        "output_tokens": 1487
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 31,
+        "A": 28,
+        "F": 9
+      },
+      "full": [
+        13.235294117647058,
+        13.235294117647058
+      ],
+      "full_or_partial": [
+        58.8235294117647,
+        58.8235294117647
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-sonnet-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 991,
+        "output_tokens": 2881
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 23,
+        "F": 13,
+        "A": 26
+      },
+      "full": [
+        20.967741935483872,
+        20.967741935483872
+      ],
+      "full_or_partial": [
+        58.064516129032256,
+        58.064516129032256
+      ]
+    },
+    {
+      "fold": 1,
+      "model": "claude-opus-5-5",
+      "arm": "independent",
+      "tokens": {
+        "input_tokens": 1071,
+        "output_tokens": 3153
+      },
+      "reference_count": 68,
+      "counts": {
+        "P": 32,
+        "F": 14,
+        "A": 22
+      },
+      "full": [
+        20.58823529411765,
+        20.58823529411765
+      ],
+      "full_or_partial": [
+        67.6470588235294,
+        67.6470588235294
+      ]
+    },
+    {
+      "fold": 0,
+      "model": "claude-fable-5-2",
+      "arm": "single_call",
+      "tokens": {
+        "input_tokens": 124,
+        "output_tokens": 1217
+      },
+      "reference_count": 62,
+      "counts": {
+        "P": 30,
+        "F": 9,
+        "A": 23
+      },
+      "full": [
+        14.516129032258064,
+        14.516129032258064
+      ],
+      "full_or_partial": [
+        62.903225806451616,
+        62.903225806451616
+      ]
+    }
+  ],
+  "summary": {
+    "claude-sonnet-5-5": {
+      "independent": {
+        "full": [
+          22.248576850094878,
+          22.248576850094878
+        ],
+        "full_or_partial": [
+          59.17931688804554,
+          59.17931688804554
+        ],
+        "input": 1031,
+        "output_includes_reasoning": 2738.5
+      },
+      "single_call": {
+        "full": [
+          14.468690702087287,
+          15.203984819734345
+        ],
+        "full_or_partial": [
+          44.568311195445915,
+          45.30360531309298
+        ],
+        "input": 128,
+        "output_includes_reasoning": 1352
+      }
+    },
+    "claude-opus-5-5": {
+      "independent": {
+        "full": [
+          19.165085388994306,
+          19.165085388994306
+        ],
+        "full_or_partial": [
+          60.43643263757116,
+          60.43643263757116
+        ],
+        "input": 1031,
+        "output_includes_reasoning": 3180.5
+      },
+      "single_call": {
+        "full": [
+          14.39753320683112,
+          14.39753320683112
+        ],
+        "full_or_partial": [
+          59.985768500948765,
+          59.985768500948765
+        ],
+        "input": 128,
+        "output_includes_reasoning": 1447
+      }
+    },
+    "claude-fable-5-2": {
+      "independent": {
+        "full": [
+          20.777988614800762,
+          20.777988614800762
+        ],
+        "full_or_partial": [
+          60.93453510436433,
+          60.93453510436433
+        ],
+        "input": 1031,
+        "output_includes_reasoning": 2713.5
+      },
+      "single_call": {
+        "full": [
+          13.875711574952561,
+          13.875711574952561
+        ],
+        "full_or_partial": [
+          60.863377609108156,
+          60.863377609108156
+        ],
+        "input": 128,
+        "output_includes_reasoning": 1352
+      }
+    },
+    "deepseek-flash": {
+      "independent": {
+        "full": [
+          23.932637571157493,
+          23.932637571157493
+        ],
+        "full_or_partial": [
+          58.586337760910816,
+          58.586337760910816
+        ],
+        "input": 614,
+        "output_includes_reasoning": 1230
+      },
+      "single_call": {
+        "full": [
+          13.069259962049335,
+          13.069259962049335
+        ],
+        "full_or_partial": [
+          48.31593927893738,
+          48.31593927893738
+        ],
+        "input": 74,
+        "output_includes_reasoning": 705.5
+      }
+    }
+  },
+  "question_folds": [
+    0,
+    1
+  ],
+  "judge": "gpt-6.1-terra",
+  "visible_word_checkpoint": 300,
+  "reserved_questions_opened": false
+}
