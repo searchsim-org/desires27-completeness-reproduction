@@ -1,0 +1,13 @@
+Contribute a fully expressed position that addresses the question. Use the context supplied below to develop a neglected position or finish one that is only partly expressed. Preserve any condition or reason that changes its meaning. State the position directly in at most 110 words.
+
+Question
+{question}
+
+Perspective
+{role}
+
+Task
+{instruction}
+
+Available answers
+{context}

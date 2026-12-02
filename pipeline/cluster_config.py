@@ -27,8 +27,7 @@ def load_cluster(**overrides):
         path = Path(configured).expanduser()
         cluster = tomllib.loads(path.read_text())
     else:
-        path = local if local.exists() else ROOT.parent / ".completeness-cluster.local.toml"
-        cluster = tomllib.loads(path.read_text()) if path.exists() else {}
+        cluster = tomllib.loads(local.read_text()) if local.exists() else {}
     cluster.update({k: v for k, v in overrides.items() if v is not None})
     if not {"host", "archive"} <= cluster.keys():
         raise ValueError("Create config/cluster.local.toml from config/cluster.example.toml.")

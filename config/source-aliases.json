@@ -1,7 +1,7 @@
 {
-  "adaptive-exploration-20261124-v2/aggregate_repair.py": "adaptive-exploration-20261123/aggregate_repair.py",
+  "adaptive-exploration-20261124-v2/summarize_discussion.py": "adaptive-exploration-20261123/summarize_discussion.py",
   "adaptive-exploration-20261124-v2/generate.slurm": "adaptive-exploration-20261123/generate.slurm",
-  "adaptive-exploration-20261124-v2/prepare_repair.py": "adaptive-exploration-20261123/prepare_repair.py",
+  "adaptive-exploration-20261124-v2/prepare_comparison.py": "adaptive-exploration-20261123/prepare_comparison.py",
   "brainstorming-confirmation-20261130-v1/generate.py": "brainstorming-confirmation-20261130/generate.py",
   "brainstorming-confirmation-20261130-v1/hybrid.py": "paired-coverage-confirmation-20261130/hybrid.py",
   "brainstorming-confirmation-20261130-v1/paired.py": "paired-coverage-confirmation-20261130/paired.py",

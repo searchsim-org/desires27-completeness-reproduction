@@ -1,0 +1,193 @@
+{
+  "development_audit": {
+    "gemma-qwen": {
+      "track": "gemma-qwen",
+      "completed_scored_questions": 12,
+      "followup_token_ceiling": 11000,
+      "audit_counts": {
+        "sets": 147,
+        "same_full_status": 136,
+        "original_full": 13,
+        "confirmed_full": 5,
+        "added_full": 3,
+        "changed_case_contribution": 11,
+        "cases": 49
+      },
+      "audit_cases_pending": 0,
+      "adjudication_counts": {
+        "full": 5,
+        "partial": 3
+      },
+      "contrasts_selective_minus_control": {
+        "shared--gemma4-31b-it": {
+          "questions": 12,
+          "primary_difference_pp": -1.519,
+          "audited_decision_range_pp": [
+            -1.764,
+            0.0
+          ],
+          "primary_bootstrap_95_interval_pp": [
+            -2.994,
+            -0.245
+          ],
+          "decision_range_plus_bootstrap_pp": [
+            -3.282,
+            0.0
+          ],
+          "adjudication_difference_pp": -0.439
+        },
+        "shared--qwen38-27b": {
+          "questions": 12,
+          "primary_difference_pp": -0.877,
+          "audited_decision_range_pp": [
+            -1.123,
+            -0.439
+          ],
+          "primary_bootstrap_95_interval_pp": [
+            -1.704,
+            -0.194
+          ],
+          "decision_range_plus_bootstrap_pp": [
+            -2.051,
+            0.0
+          ],
+          "adjudication_difference_pp": -0.877
+        },
+        "shared--rotation": {
+          "questions": 12,
+          "primary_difference_pp": -0.163,
+          "audited_decision_range_pp": [
+            -0.408,
+            0.276
+          ],
+          "primary_bootstrap_95_interval_pp": [
+            -1.44,
+            1.072
+          ],
+          "decision_range_plus_bootstrap_pp": [
+            -2.052,
+            1.317
+          ],
+          "adjudication_difference_pp": -0.163
+        }
+      },
+      "interpretation": "Development sensitivity to reviewed decisions. Unreviewed decisions are fixed except explicit unclear labels. The decision range holds questions fixed. The bootstrap resamples whole discussions within communities."
+    },
+    "gemma-deepseek": {
+      "track": "gemma-deepseek",
+      "completed_scored_questions": 12,
+      "followup_token_ceiling": 11000,
+      "audit_counts": {
+        "sets": 168,
+        "same_full_status": 150,
+        "original_full": 20,
+        "confirmed_full": 15,
+        "added_full": 13,
+        "changed_case_contribution": 12,
+        "cases": 56
+      },
+      "audit_cases_pending": 0,
+      "adjudication_counts": {
+        "partial": 7,
+        "full": 6
+      },
+      "contrasts_selective_minus_control": {
+        "shared--deepseek-flash": {
+          "questions": 12,
+          "primary_difference_pp": -0.95,
+          "audited_decision_range_pp": [
+            -2.468,
+            -0.184
+          ],
+          "primary_bootstrap_95_interval_pp": [
+            -3.298,
+            1.282
+          ],
+          "decision_range_plus_bootstrap_pp": [
+            -4.648,
+            2.173
+          ],
+          "adjudication_difference_pp": -1.634
+        },
+        "shared--gemma4-31b-it": {
+          "questions": 12,
+          "primary_difference_pp": -1.669,
+          "audited_decision_range_pp": [
+            -2.942,
+            -0.709
+          ],
+          "primary_bootstrap_95_interval_pp": [
+            -3.979,
+            0.842
+          ],
+          "decision_range_plus_bootstrap_pp": [
+            -4.805,
+            2.047
+          ],
+          "adjudication_difference_pp": -1.914
+        },
+        "shared--rotation": {
+          "questions": 12,
+          "primary_difference_pp": -0.276,
+          "audited_decision_range_pp": [
+            -1.666,
+            0.49
+          ],
+          "primary_bootstrap_95_interval_pp": [
+            -1.512,
+            0.877
+          ],
+          "decision_range_plus_bootstrap_pp": [
+            -3.314,
+            1.316
+          ],
+          "adjudication_difference_pp": -0.194
+        }
+      },
+      "interpretation": "Development sensitivity to reviewed decisions. Unreviewed decisions are fixed except explicit unclear labels. The decision range holds questions fixed. The bootstrap resamples whole discussions within communities."
+    }
+  },
+  "speaker_use": [
+    {
+      "track": "gemma-qwen",
+      "followup_token_ceiling": 11000,
+      "communication": {
+        "selective": {
+          "questions": 12,
+          "mean_replies": 4.666666666666667,
+          "mean_distinct_speakers": 2.0833333333333335,
+          "mean_share_top_speaker": 0.7458333333333333,
+          "multiple_replies_one_speaker": 4
+        },
+        "rotation": {
+          "questions": 12,
+          "mean_replies": 4.75,
+          "mean_distinct_speakers": 4.75,
+          "mean_share_top_speaker": 0.21250000000000002,
+          "multiple_replies_one_speaker": 0
+        }
+      }
+    },
+    {
+      "track": "gemma-deepseek",
+      "followup_token_ceiling": 11000,
+      "communication": {
+        "selective": {
+          "questions": 12,
+          "mean_replies": 4.916666666666667,
+          "mean_distinct_speakers": 2.9166666666666665,
+          "mean_share_top_speaker": 0.5527777777777778,
+          "multiple_replies_one_speaker": 0
+        },
+        "rotation": {
+          "questions": 12,
+          "mean_replies": 4.833333333333333,
+          "mean_distinct_speakers": 4.833333333333333,
+          "mean_share_top_speaker": 0.20833333333333334,
+          "multiple_replies_one_speaker": 0
+        }
+      }
+    }
+  ],
+  "different_judge_model_completed": false
+}

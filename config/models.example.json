@@ -1,0 +1,5 @@
+{
+  "gemma4-31b-it": {"url_env": "GEMMA_API_URL", "key_env": "GEMMA_API_KEY", "options": {"chat_template_kwargs": {"enable_thinking": false}}},
+  "qwen38-27b": {"url_env": "QWEN_API_URL", "key_env": "QWEN_API_KEY", "options": {"chat_template_kwargs": {"enable_thinking": false}}},
+  "deepseek-flash": {"url_env": "DEEPSEEK_API_URL", "key_env": "DEEPSEEK_API_KEY", "options": {"thinking": {"type": "disabled"}}}
+}

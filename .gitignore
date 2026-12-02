@@ -6,3 +6,5 @@ __pycache__/
 /config/*.local.toml
 /.local/
 /annotation/packs/
+.DS_Store
+/config/models.local.json
