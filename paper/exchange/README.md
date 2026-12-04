@@ -6,6 +6,8 @@ Private revision reached 21.2% recall and sharing reached 17.0%. The methods als
 
 ## Larger comparisons
 
+In [one complete exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md), members discuss inflation. The [exchange records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/exchanges/study) show what each member could read. For 30 questions, the [initial interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) and [scores by turn](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/task_baselines/study) allow comparisons from the same starting answers.
+
 Eight members start from the same interviews, speak in the same order and share the first reply. Both societies can revisit their own contributions. Only one can read the four most recent replies from other members. This comparison isolates access to later replies under the stated stopping rule. Two single agents receive the same interviews.
 
 The sample contains 25 discussions per reference-size quartile in each of three communities. We exclude questions flagged for prior use or reserved for calibration. These discussions also occur in the broader study.

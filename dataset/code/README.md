@@ -1,5 +1,7 @@
 # Building the two editions
 
+The [public tables](https://huggingface.co/datasets/searchsim/agent-society-completeness) contain the numerical records and selected text. The [field guide](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) describes their contents.
+
 The [numerical analysis](../../paper/) runs from the released records. These exporters serve a different purpose. They require the original run archive, including private text, saved responses and study order.
 
 | File | Input and output |

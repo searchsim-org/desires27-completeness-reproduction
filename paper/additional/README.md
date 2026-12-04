@@ -6,6 +6,8 @@ Opus retained 72 additions from sharing and 62 from private revision. One discus
 
 ## Larger comparisons
 
+The [additional positions](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study) pair each proposal with a passage from an agent. The same position can appear under several methods or allowances. The [counts by question](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/additional_counts/study) include comparisons with no additions.
+
 A position can address the question without appearing in the sampled human responses. We count it separately if a reply expresses it in full and the interviews did not already contain it. Absence from this reference says nothing about whether someone elsewhere holds the position.
 
 ## From replies to distinct positions

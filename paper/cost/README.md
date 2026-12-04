@@ -6,6 +6,8 @@ Over 32 replies, sharing used 56,274 tokens per discussion and private revision 
 
 ## Larger comparisons
 
+The [turn counts and token use](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) show how many positions each method adds as expenditure increases. The [individual calls](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) separate input and output tokens.
+
 Reading another reply costs input tokens. At the same allowance, members who read more may have fewer opportunities to speak. We compare complete replies at several stopping points.
 
 | Comparison | Where counting stops |

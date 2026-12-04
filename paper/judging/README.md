@@ -6,15 +6,17 @@ Sol and Opus agreed on whether the passage expressed the full position in 45 of 
 
 ## Larger comparisons
 
+The [individual judgments](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_positions/study) link positions to replies. The [independent reviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/reviews/study) cover selected cases.
+
 Gemma and Qwen score each answer independently. Both also generated answers in parts of the study. We report the estimates separately. The independent checks below use two other models, Sol and Opus. All four sets of decisions are automated.
 
-[Worked example](example.md) · [Main prompt](../../prompts/paper/judging/match.txt) · [Independent prompt](../../prompts/paper/judging/independent.txt) · [Parser and batching](../scoring/match.py)
+[When two judges agree](example.md) · [Main prompt](../../prompts/paper/judging/match.txt) · [Independent prompt](../../prompts/paper/judging/independent.txt) · [Parser and batching](../scoring/match.py)
 
 ## What the judges see
 
 The main judge sees the question, numbered reference positions and numbered passages from answers. Method names are hidden. Full credit requires the position, including its essential reasons and conditions, within one answer. A partial match captures a substantive part. Agreement with the position is unnecessary. Each positive decision identifies a contiguous passage.
 
-Each batch has up to ten answers and twelve positions. A checked answer with an omitted position receives zero for that position. Invalid output triggers a retry and smaller batches. An unresolved pair stays unclear. The parser checks the cited range. The worked example shows why two judges can still agree on a questionable match.
+Each batch has up to ten answers and twelve positions. A checked answer with an omitted position receives zero for that position. Invalid output triggers a retry and smaller batches. An unresolved pair stays unclear. The parser checks the cited range. Two judges can still agree on a questionable match.
 
 ## Two independent checks
 

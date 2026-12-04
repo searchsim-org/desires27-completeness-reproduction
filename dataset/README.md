@@ -24,11 +24,22 @@ The [development supplement](../paper/development/) contains the twelve discussi
 
 A call can appear in several comparisons. A reused interview can appear in several records. The counts describe the released studies. They exclude development runs and do not measure unique API requests.
 
-## Two editions
+## Read the positions and replies
 
-[The numerical edition](records/) contains all six samples, the sequence of calls, role identifiers, usage, labels, passage boundaries and decisions on additional positions. It supports the [published comparisons](../paper/) without an API. The [worked example](../paper/judging/example.md) shows a reply where the judges agree and their decision is debatable.
+[Hugging Face](https://huggingface.co/datasets/searchsim/agent-society-completeness) includes the wording of 15,967 reference entries across 702 questions. The [inflation example](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md) follows one discussion from the interviews through sixteen replies.
 
-The [text edition](CARD.md) adds questions, reference text, prompts, replies, candidate positions and quoted evidence. It remains restricted. Participants sometimes discuss personal matters. Hashed identifiers allow linkage and do not guarantee anonymity. The [inventory](manifest.json) gives table sizes and checksums. Raw text is absent from this repository.
+| Question | Public tables |
+| --- | --- |
+| What did people express? | [Reference positions](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/perspectives/study) |
+| What did each member read and say? | [Exchanges](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/exchanges/study) |
+| Which positions did a method recover or miss? | [Judgments by position](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_positions/study) |
+| What did members add beyond the reference? | [Additional positions and supporting passages](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study) |
+
+The [records here](records/) cover all six samples, including entries whose text we withhold. A blank passage says nothing about whether the reply expressed the position. Use all reference entries when calculating recall. The [field guide](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) describes the tables. The [source terms](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/TERMS.md) explain which text we release. The [full archive description](CARD.md) and [inventory](manifest.json) document the restricted files.
+
+## Evaluate another society
+
+The [266 questions](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/task_questions/study) have complete [human references](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/task_references/study). Keep the references hidden from the agents. For 30 questions, the [eight interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) let you vary communication while holding the starting answers fixed. Compare with the controlled study in [scores by turn](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/task_baselines/study). The [evaluation guide](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/evaluation/README.md) includes the scorer and input format.
 
 ## Sources and sampling
 

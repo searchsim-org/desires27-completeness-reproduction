@@ -19,7 +19,7 @@ The reply goes on to discuss signature requirements, expenses and public visibil
 | Reference | `0` |
 | Both judgments | `[2,1,7]` |
 
-The [single-agent prompt](../../prompts/paper/generation/individual.txt) includes roles and earlier replies. The [matching prompt](../../prompts/paper/judging/match.txt) specifies which details must appear. In the text edition, the same identifiers join the answer, reference and evidence tables.
+The [single-agent prompt](../../prompts/paper/generation/individual.txt) includes roles and earlier replies. The [matching prompt](../../prompts/paper/judging/match.txt) specifies which details must appear. The [public tables](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) link replies, reference positions and cited passages by ID. Some text is withheld.
 
 `python3 paper/analysis/inspect_case.py --answer 015a444054f4b69510ee` prints the saved decisions. Omit the answer filter to compare all scored replies for the same position. Add `--additional` to inspect the separate candidate groups for this discussion.
 

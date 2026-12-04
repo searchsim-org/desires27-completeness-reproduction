@@ -6,6 +6,8 @@ Figure 1 compares six methods across the same twelve discussions. The full table
 
 ## Larger comparisons
 
+The [interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) give the roles, models and initial answers for 30 questions. The [call records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) and [answer order](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/sequences/study) cover the larger membership comparisons.
+
 Pooling answers tells us what different members contribute before anyone reads a peer's reply. It also gives the society more opportunities to cover a position. One agent therefore receives the same role descriptions and answers either in one reply or over several turns.
 
 ## Number of members

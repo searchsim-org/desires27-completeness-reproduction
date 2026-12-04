@@ -1,5 +1,7 @@
 # Completeness in agent societies
 
+The [scores by turn](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) and [counts beyond the reference](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/additional_counts/study) give the individual observations behind the comparisons.
+
 Ranges within estimates allow unresolved judgments to go either way. Confidence intervals also account for variation across discussions. All changes in reference coverage are in percentage points. Additional positions are counts per discussion.
 
 ## What does exchange add?

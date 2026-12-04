@@ -239,7 +239,7 @@ dataset_info:
 
 The collection follows 1,178 WildSCOPE discussions and 55 OvertonBench questions. Each reply links to the positions it addresses, the earlier replies the speaker could read and the passages the judges cited. Separate tables cover positions proposed beyond the human reference.
 
-**Access.** This edition includes participant text and model replies that may repeat personal information. Keep it restricted pending a review of redistribution rights and identifying details. The accompanying numerical edition omits this text and includes the original comparison definitions, sequences, eligibility lists, flags and scores. Use the two editions together.
+**Access.** The complete text archive is restricted. The [public dataset](https://huggingface.co/datasets/searchsim/agent-society-completeness) includes screened questions, reference positions, replies and passages alongside the numerical records. See the [release terms](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/TERMS.md).
 
 ## Follow a position
 

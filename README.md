@@ -1,6 +1,8 @@
 # Completeness experiments
 
-Code, results, and examples for *Measuring Completeness in Agent Societies*.
+Code and results for *Measuring Completeness in Agent Societies*.
+
+The [dataset on Hugging Face](https://huggingface.co/datasets/searchsim/agent-society-completeness) links human positions to agent replies and individual judgments. [Read a complete exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md) or [evaluate your own society](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/evaluation/README.md).
 
 [Figure 1 and the development results in the short paper](paper/development/) cover twelve discussions. The folders below also include the larger comparisons.
 
@@ -11,7 +13,7 @@ Code, results, and examples for *Measuring Completeness in Agent Societies*.
 | Is the gain simply due to generating more text? | [Tokens, words and turns](paper/cost/) |
 | Does exchanging information itself help? | [Access to peer replies](paper/exchange/) |
 | Are the findings specific to one model or dataset? | [Model families and collections](paper/transfer/) |
-| Can we trust the measurements? | [Independent checks and a worked example](paper/judging/) |
+| Can we trust the measurements? | [Judge agreement and independent checks](paper/judging/) |
 | What about relevant positions missing from the reference? | [Additional positions](paper/additional/) |
 
 [Reproduce the comparisons](paper/) · [Dataset and field definitions](dataset/) · [Results](paper/results/) · [Prompts](prompts/paper/)

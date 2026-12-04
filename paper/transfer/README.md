@@ -6,6 +6,8 @@ Figure 1 uses twelve WildSCOPE discussions. The wider comparison brings in a sec
 
 ## Larger comparisons
 
+The [question list](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/questions/study) identifies the collection and sample. The [scores by question](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) retain each method and judge separately.
+
 | Questions | Models | Comparison |
 | --- | --- | --- |
 | 1,178 WildSCOPE discussions | Gemma with Qwen, Gemma with DeepSeek | Selective consultation, rotation and one agent from each family |

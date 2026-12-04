@@ -1,6 +1,8 @@
 # Generation and judging
 
-[Saved comparisons](../) run without a model. The commands below generate fresh replies and can incur charges. The library question is fictional. [This worked example](../judging/example.md) comes from the study.
+[Saved comparisons](../) run without a model. The commands below generate fresh replies and can incur charges. The library question is fictional. The [third-party elections example](../judging/example.md) comes from the study.
+
+The [evaluation guide](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/evaluation/README.md) explains how to score new replies. The [inflation example](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md) includes the saved judgments, so you can reproduce recall at each turn without model calls.
 
 ## Inputs
 
