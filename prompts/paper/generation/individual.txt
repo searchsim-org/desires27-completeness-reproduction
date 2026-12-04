@@ -1,0 +1,10 @@
+Explore distinct, relevant positions on the question using the perspectives below. Express the conditions or reasons that materially change each position. {length} Earlier answers, when supplied, are your own. Add positions that those answers have barely explored.
+
+Question
+{question}
+
+Perspectives
+{roles}
+
+Earlier answers
+{previous}

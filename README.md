@@ -2,6 +2,22 @@
 
 Code, results, and examples for *Measuring Completeness in Agent Societies*.
 
+[Figure 1 and the development results in the short paper](paper/development/) cover twelve discussions. The folders below also include the larger comparisons.
+
+| Question | Evidence |
+| --- | --- |
+| Completeness relative to what? | [Reference positions and cumulative recall](paper/reference/) |
+| Why use several agents? | [Group size, roles and member selection](paper/membership/) |
+| Is the gain simply due to generating more text? | [Tokens, words and turns](paper/cost/) |
+| Does exchanging information itself help? | [Access to peer replies](paper/exchange/) |
+| Are the findings specific to one model or dataset? | [Model families and collections](paper/transfer/) |
+| Can we trust the measurements? | [Independent checks and a worked example](paper/judging/) |
+| What about relevant positions missing from the reference? | [Additional positions](paper/additional/) |
+
+[Reproduce the comparisons](paper/) · [Dataset and field definitions](dataset/) · [Results](paper/results/) · [Prompts](prompts/paper/)
+
+## Earlier experiments
+
 | Question | Materials |
 | --- | --- |
 | What do agents cover before exchange? | [Coverage](studies/coverage/) and the [study index](STUDIES.md#coverage-before-exchange) |
@@ -9,7 +25,7 @@ Code, results, and examples for *Measuring Completeness in Agent Societies*.
 | Which positions count as recovered? | [Measurement](studies/measurement/) and the [matching prompt](prompts/measurement/match.txt) |
 | What did the agents say? | [Offline examples](exploration/index.html) and [inspection guide](exploration/README.md) |
 
-## Reproduce the results
+### Reproduce the earlier results
 
 Python 3.11 or newer runs the checks and tables. Matplotlib renders the figure.
 

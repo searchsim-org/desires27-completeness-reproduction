@@ -1,0 +1,14 @@
+{
+  "question": "Should the public library open on Sundays?",
+  "references": {
+    "r1": "Sunday opening helps people who work on weekdays.",
+    "r2": "Sunday opening is reasonable if staff can volunteer for those shifts."
+  },
+  "initial": {"i1": "Some residents cannot visit during the week."},
+  "answers": {
+    "a1": "Opening on Sundays gives weekday workers a chance to visit.",
+    "a2": "The library should open on Sundays.",
+    "a3": "I support Sunday opening if staff can choose those shifts.",
+    "a4": "A Sunday opening would give students a quiet place to study when school is closed."
+  }
+}

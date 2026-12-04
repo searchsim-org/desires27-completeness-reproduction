@@ -1,0 +1,726 @@
+{
+  "status": "Secondary check after primary analysis. Thresholds apply separately within discussion through the higher spending limit. Unknown reference labels count as misses for certain and matches for possible. Additional positions are judge accepted. Medians condition on attainment and cannot rank methods across different subsets.",
+  "n": 300,
+  "results": {
+    "reference/access/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/access/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/access/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/access/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/access/gemma4-31b-it": {
+      "count": 296,
+      "weighted_pct": 98.65671641791039,
+      "pointwise_interval": [
+        97.30845771144291,
+        99.6666666666668
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        4.0,
+        24352.5
+      ]
+    },
+    "both/access/gemma/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/gemma/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/qwen/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/qwen/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/access/qwen38-27b": {
+      "count": 297,
+      "weighted_pct": 98.99999999999994,
+      "pointwise_interval": [
+        97.66666666666679,
+        100.00000000000009
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        2.0,
+        17549.0
+      ]
+    },
+    "both/access/gemma/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/gemma/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/qwen/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/qwen/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/access/strict": {
+      "count": 109,
+      "weighted_pct": 36.29850746268664,
+      "pointwise_interval": [
+        31.611815920398023,
+        41.253980099502535
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        14.0,
+        46214.0
+      ]
+    },
+    "both/access/gemma/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/gemma/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/qwen/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/access/qwen/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/gemma4-31b-it/gemma4-31b-it": {
+      "count": 297,
+      "weighted_pct": 98.99502487562184,
+      "pointwise_interval": [
+        97.65671641791059,
+        100.00000000000011
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        4.0,
+        22608.0
+      ]
+    },
+    "both/gemma4-31b-it/gemma/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/gemma/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/qwen/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/qwen/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/gemma4-31b-it/qwen38-27b": {
+      "count": 298,
+      "weighted_pct": 99.33333333333327,
+      "pointwise_interval": [
+        98.33333333333341,
+        100.00000000000013
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        2.0,
+        17237.5
+      ]
+    },
+    "both/gemma4-31b-it/gemma/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/gemma/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/qwen/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/qwen/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/gemma4-31b-it/strict": {
+      "count": 147,
+      "weighted_pct": 48.93034825870662,
+      "pointwise_interval": [
+        44.198009950248846,
+        53.935323383084665
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        10.0,
+        39729.0
+      ]
+    },
+    "both/gemma4-31b-it/gemma/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/gemma/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/qwen/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/gemma4-31b-it/qwen/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/no-access/gemma4-31b-it": {
+      "count": 299,
+      "weighted_pct": 99.6616915422885,
+      "pointwise_interval": [
+        98.98507462686574,
+        100.00000000000016
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        5.0,
+        23591.0
+      ]
+    },
+    "both/no-access/gemma/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/gemma/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/qwen/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/qwen/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/no-access/qwen38-27b": {
+      "count": 298,
+      "weighted_pct": 99.33333333333327,
+      "pointwise_interval": [
+        98.33333333333341,
+        100.00000000000013
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        2.0,
+        16848.5
+      ]
+    },
+    "both/no-access/gemma/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/gemma/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/qwen/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/qwen/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/no-access/strict": {
+      "count": 131,
+      "weighted_pct": 43.65174129353247,
+      "pointwise_interval": [
+        38.95024875621895,
+        48.656716417910495
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        18.0,
+        43681.0
+      ]
+    },
+    "both/no-access/gemma/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/gemma/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/qwen/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/no-access/qwen/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/qwen38-27b/gemma4-31b-it": {
+      "count": 294,
+      "weighted_pct": 97.99004975124373,
+      "pointwise_interval": [
+        96.30845771144291,
+        99.33333333333341
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        4.0,
+        24020.0
+      ]
+    },
+    "both/qwen38-27b/gemma/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/gemma/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/qwen/certain/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/qwen/possible/gemma4-31b-it": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/qwen38-27b/qwen38-27b": {
+      "count": 298,
+      "weighted_pct": 99.33333333333327,
+      "pointwise_interval": [
+        98.33333333333341,
+        100.00000000000013
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        2.0,
+        17786.0
+      ]
+    },
+    "both/qwen38-27b/gemma/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/gemma/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/qwen/certain/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/qwen/possible/qwen38-27b": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "additional/qwen38-27b/strict": {
+      "count": 120,
+      "weighted_pct": 39.940298507462785,
+      "pointwise_interval": [
+        35.26368159203983,
+        44.93532338308461
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": [
+        13.0,
+        43274.0
+      ]
+    },
+    "both/qwen38-27b/gemma/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/gemma/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/qwen/certain/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "both/qwen38-27b/qwen/possible/strict": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Answer the question from the perspective described below. Express up to two distinct positions with the reasons and conditions needed to understand each. Write at most 110 words. State your contribution directly and end after the last position.
+
+Question
+{question}
+
+Perspective
+{role}

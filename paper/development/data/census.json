@@ -1,0 +1,62 @@
+{
+  "source_decisions": {
+    "covered": 247,
+    "accept": 162,
+    "reject": 45,
+    "unclear": 2
+  },
+  "retained": {
+    "private": 62,
+    "recent": 72
+  },
+  "per_discussion": [
+    {
+      "private": 11,
+      "recent": 8
+    },
+    {
+      "private": 6,
+      "recent": 7
+    },
+    {
+      "private": 7,
+      "recent": 10
+    },
+    {
+      "private": 7,
+      "recent": 4
+    },
+    {
+      "private": 3,
+      "recent": 3
+    },
+    {
+      "private": 10,
+      "recent": 9
+    },
+    {
+      "private": 1,
+      "recent": 1
+    },
+    {
+      "private": 3,
+      "recent": 3
+    },
+    {
+      "private": 2,
+      "recent": 3
+    },
+    {
+      "private": 4,
+      "recent": 12
+    },
+    {
+      "private": 2,
+      "recent": 2
+    },
+    {
+      "private": 6,
+      "recent": 10
+    }
+  ]
+}

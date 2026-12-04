@@ -1,0 +1,44 @@
+{
+  "population": {
+    "size": 1232,
+    "counts": {
+      "tie/A": 431,
+      "B/tie": 116,
+      "A/tie": 321,
+      "tie/B": 227,
+      "A/A": 89,
+      "B/B": 27,
+      "B/A": 7,
+      "A/B": 10,
+      "B/unclear": 1,
+      "unclear/B": 1,
+      "A/unclear": 2
+    }
+  },
+  "questions": 46,
+  "order": [
+    "gemma",
+    "qwen",
+    "sol",
+    "opus"
+  ],
+  "A": "critique",
+  "B": "selective",
+  "counts": {
+    "tie/B/tie/tie": 6,
+    "A/tie/tie/tie": 8,
+    "A/tie/tie/B": 1,
+    "A/A/tie/tie": 3,
+    "tie/A/tie/tie": 15,
+    "B/tie/tie/tie": 2,
+    "A/tie/A/A": 1,
+    "B/tie/tie/B": 1,
+    "tie/B/unclear/tie": 1,
+    "A/B/tie/tie": 1,
+    "tie/A/unclear/tie": 3,
+    "B/B/B/B": 1,
+    "A/tie/unclear/A": 1,
+    "tie/B/tie/unclear": 3,
+    "B/B/unclear/B": 1
+  }
+}

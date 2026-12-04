@@ -1,0 +1,2198 @@
+[
+ [
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    7
+   ]
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [
+    12
+   ],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [
+    10
+   ],
+   "qwen38-27b": [
+    10
+   ]
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [
+    11
+   ],
+   "qwen38-27b": [
+    1
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [
+    12
+   ],
+   "qwen38-27b": [
+    12
+   ]
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": null,
+   "qwen38-27b": null
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    1
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [
+    3
+   ],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": null,
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    1
+   ]
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    26
+   ]
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    25
+   ]
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [
+    11
+   ],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": null,
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [
+    57
+   ],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    5
+   ]
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    24
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    1
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    32
+   ]
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    18
+   ]
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    3
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    4
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [
+    10
+   ],
+   "qwen38-27b": [
+    10
+   ]
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    5
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    8
+   ]
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [
+    4
+   ],
+   "qwen38-27b": [
+    4
+   ]
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    10
+   ]
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    8
+   ]
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ],
+ [
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [
+    6
+   ],
+   "qwen38-27b": [
+    6
+   ]
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": [
+    0
+   ]
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "several",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [
+    31
+   ],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "several",
+   "gemma4-31b-it": null,
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "one",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "one",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "one",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "several",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "several",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "one",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  },
+  {
+   "gemma4-31b-it0": "missing",
+   "qwen38-27b0": "missing",
+   "gemma4-31b-it1": "missing",
+   "qwen38-27b1": "missing",
+   "gemma4-31b-it": [],
+   "qwen38-27b": []
+  }
+ ]
+]

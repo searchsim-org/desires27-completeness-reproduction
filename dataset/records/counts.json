@@ -1,0 +1,56 @@
+{
+  "balanced": {
+    "records": 300,
+    "calls": 121800,
+    "scored_answers": 89773,
+    "pairs_per_judge": 2257671,
+    "review_rows": 22,
+    "reconciled": 3,
+    "audits": 300
+  },
+  "controlled": {
+    "records": 300,
+    "calls": 43669,
+    "scored_answers": 36469,
+    "pairs_per_judge": 937206,
+    "review_rows": 520,
+    "reconciled": 61,
+    "audits": 300
+  },
+  "deepseek-balanced": {
+    "records": 300,
+    "calls": 16713,
+    "scored_answers": 9196,
+    "pairs_per_judge": 231248,
+    "review_rows": 0,
+    "reconciled": 0,
+    "audits": 300
+  },
+  "deepseek-remainder": {
+    "records": 878,
+    "calls": 49021,
+    "scored_answers": 27022,
+    "pairs_per_judge": 541090,
+    "review_rows": 0,
+    "reconciled": 0,
+    "audits": 878
+  },
+  "gateway-supplement": {
+    "records": 878,
+    "calls": 70240,
+    "scored_answers": 39904,
+    "pairs_per_judge": 802441,
+    "review_rows": 74,
+    "reconciled": 0,
+    "audits": 878
+  },
+  "overton": {
+    "records": 55,
+    "calls": 4400,
+    "scored_answers": 2556,
+    "pairs_per_judge": 20101,
+    "review_rows": 0,
+    "reconciled": 0,
+    "audits": 0
+  }
+}

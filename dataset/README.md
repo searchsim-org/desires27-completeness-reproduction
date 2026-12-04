@@ -1,0 +1,89 @@
+# Which positions do agent societies recover?
+
+Each record follows one question through one study. It identifies the members, their replies, what they could read, the tokens each call used and the judgments on each scored answer. The same question can occur in several studies.
+
+Three questions motivate the collection.
+
+- Which human positions does each method recover, and when?
+- When one member expresses only part of a position, does a later reply express it in full?
+- Which additional positions do the methods contribute beyond the human reference?
+
+The [development supplement](../paper/development/) contains the twelve discussions behind Figure 1 and the separate checks of judge agreement. The counts below cover the larger studies only.
+
+## Contents
+
+| Unit | Count |
+| --- | ---: |
+| Distinct questions | 1,233 |
+| Reference entries across distinct questions | 25,643 |
+| Question and study combinations | 2,711 |
+| Generation call records, including reused interviews | 305,843 |
+| Answer–reference pairs with two main judgments | 4,789,757 |
+| Passages cited by the main judges | 626,414 |
+| Independent review decisions on individual pairs | 12,790 |
+
+A call can appear in several comparisons. A reused interview can appear in several records. The counts describe the released studies. They exclude development runs and do not measure unique API requests.
+
+## Two editions
+
+[The numerical edition](records/) contains all six samples, the sequence of calls, role identifiers, usage, labels, passage boundaries and decisions on additional positions. It supports the [published comparisons](../paper/) without an API. The [worked example](../paper/judging/example.md) shows a reply where the judges agree and their decision is debatable.
+
+The [text edition](CARD.md) adds questions, reference text, prompts, replies, candidate positions and quoted evidence. It remains restricted. Participants sometimes discuss personal matters. Hashed identifiers allow linkage and do not guarantee anonymity. The [inventory](manifest.json) gives table sizes and checksums. Raw text is absent from this repository.
+
+## Sources and sampling
+
+[WildSCOPE](https://github.com/GaganVM/ACL26-PluralEval) supplies 25,210 positions across 1,178 discussions in three communities. Positions come from the discussion. Their frequency carries no weight in recall. See [PluralEval](https://aclanthology.org/2026.acl-long.1957/).
+
+[OvertonBench](https://huggingface.co/datasets/elinorpd/overtonbench) supplies 55 questions. We use one representative participant response per voting cluster, giving 433 references. Within each cluster we order participants by a seeded hash and reserve roughly two thirds for choosing the representative. The response most central to that subset under the study's text similarity measure represents the cluster. A response may contain several positions. Treat the resulting recall separately.
+
+| Folder in records | Questions | What varies |
+| --- | ---: | --- |
+| balanced | 300 | Group size, roles, selection, exchange, one agent |
+| gateway-supplement | 878 | Remaining Gemma–Qwen comparisons |
+| deepseek-balanced | 300 | Gemma–DeepSeek on the balanced questions |
+| deepseek-remainder | 878 | Gemma–DeepSeek on the remaining questions |
+| controlled | 300 | Access to later replies on a second sample drawn from the same collection |
+| overton | 55 | Gemma–Qwen with voting-cluster representatives |
+
+The balanced sample has 100 questions per community. The controlled sample has 25 per community and reference-size quartile. Both contain questions in the broader study. Keep every occurrence of a question in the same split when developing a new method. The collection has no independent test split for methods tuned on these results.
+
+## Read one record
+
+Each gzip file contains one JSON object per line. Python's standard library suffices.
+
+```python
+import gzip, json
+from pathlib import Path
+
+path = next(Path("dataset/records/controlled").glob("*.jsonl.gz"))
+with gzip.open(path, "rt", encoding="utf8") as stream:
+    row = json.loads(next(stream))
+method = row["methods"]["followups"]["access"]
+for key in method["prefixes"]["fixed16"]:
+    call = row["calls"][key]
+    print(key, row["judgments"]["gemma"][call["answer"]])
+```
+
+[Trace one exchange](../paper/analysis/trace.py) counts each position once. [Sample counts](records/counts.json) include the number of scored answers and reconciled decisions.
+
+## Record fields
+
+| Field | Meaning |
+| --- | --- |
+| track, id, order | Sample, SHA-256 of the source question ID, order used for resampling. Join on track and id. |
+| community, models, prior_use, quartile, weight | Source, generator families, recorded prior exposure, size stratum and sampling weight where applicable. Null means unavailable. |
+| references | Position IDs within this question. All enter the denominator. |
+| methods | Ordered call IDs for independent answers, profiles and follow-ups. Initial answers count toward coverage. Setup includes all interviews charged. Only published answers earn credit after the start. Prefixes give complete replies through each controlled stopping point. |
+| calls | Call ID to answer ID, requested model, cap, stop reason, input and output tokens, words and, where recorded, speaker and visible calls. Interview IDs end in the zero-based [role index](../prompts/paper/generation/roles.json). |
+| judgments | Judge → answer ID → reference ID → decision. Within a scored answer, omitted positions are absent. A missing answer is unscored. 1 means partial and 2 full, followed by inclusive one-based passage bounds. A null grade is unresolved. |
+| reviews | Independent decisions by packet, judge and reference. Full, unclear and other partition the answers reviewed. Other includes partial and absent. |
+| additional | Extracted candidate IDs, source replies, groups, decisions and supporting ranges by judge. Membership lists identify eligible replies by allowance in the broader study. The controlled study uses prefixes. Null means no audit. |
+| reconciled | Differences between a cached grade and the analyzed grade. Each entry identifies the analyzed pair and any compatible positive spans retrieved from the original responses. |
+
+For the main judgments, [segments](../paper/scoring/match.py) retain punctuation and whitespace. For additional positions, [segments](../paper/scoring/audit.py) split at sentence boundaries and newlines. The two numbering schemes apply within a reply. In the broader study, identical answer text shares an answer ID within the question. The controlled study uses call IDs as answer IDs.
+
+## Interpretation and reuse
+
+The reference bounds what recall can measure. The judges may miss paraphrases, credit weak matches or disagree about the starting answers. Keep their decisions separate. Additional positions have automated assessments of relevance, distinctness and expression. They have no independent guarantee of factual accuracy or human endorsement.
+
+Credit the original collections and *Measuring Completeness in Agent Societies*. Source terms continue to apply. Redistribution of text requires a separate check of permissions, attribution and identifying details. Avoid attempts to identify participants.

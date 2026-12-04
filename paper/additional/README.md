@@ -1,0 +1,28 @@
+# Which relevant positions fall outside the reference?
+
+**In the short paper** · [Which additions survived independent review](../development/#what-falls-outside-the-reference)
+
+Opus retained 72 additions from sharing and 62 from private revision. One discussion accounted for eight of the ten positions separating them.
+
+## Larger comparisons
+
+A position can address the question without appearing in the sampled human responses. We count it separately if a reply expresses it in full and the interviews did not already contain it. Absence from this reference says nothing about whether someone elsewhere holds the position.
+
+## From replies to distinct positions
+
+1. Pool the eligible replies and hide method names. Two judges [extract positions](../../prompts/paper/additional/extract.txt) independently.
+2. Each judge [groups paraphrases](../../prompts/paper/additional/group.txt) in the combined pool and [checks each group](../../prompts/paper/additional/screen.txt) against the question, the reference and the interviews.
+3. Each judge [identifies passages](../../prompts/paper/additional/evidence.txt) that express the position in full. A method gets credit once if an eligible reply contains the evidence. Several methods may receive credit for the same position.
+4. At the lower allowance, only passages already available count. Repeated mentions add nothing.
+
+For example, an agent attributed low third-party support to overlap between voters' preferences and the major parties' policies. One judge treated this as additional and cited two replies. Those citations support at most one distinct position per method. The judgment concerns relevance and expression. It does not verify the explanation or estimate how many people share it.
+
+## Agreement changes the count
+
+In the broader study the strict count requires both judges to accept the same group, choose the same representative and cite overlapping passages in the same reply. At 11,000 follow-up tokens, selective consultation and rotation contribute 1.63 and 1.24 additional positions per question with Gemma and DeepSeek. With Gemma and Qwen the means are 1.05 and 1.08. This audit includes the two single agents. It excludes critique and OvertonBench.
+
+In the controlled study both judges must accept the same group and cite the same reply. They may choose different representatives or passages. At 84,000 tokens the means are 2.13 with access to later peer replies and 2.52 without. Different grouping can exclude genuine additions. Judge-specific counts are much larger. Keep these comparisons separate.
+
+[Pooling code](../scoring/pooled.py) · [Broader study](../analysis/archive.py) · [Controlled counts](../results/study-additional-summary.json) · [Alternative grouping](../results/study-additional-overlap.json) · [Individual decisions](../../dataset/records/)
+
+`python3 paper/analysis/additional.py` checks both allowances, each judge and their intersection in the controlled study. `python3 paper/analysis/archive.py` checks [the broader study](../results/comparisons.csv), where `metric=additional-count`. Counts per 100 reference positions express scale. They never enter recall.

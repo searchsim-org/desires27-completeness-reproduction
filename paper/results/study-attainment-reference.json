@@ -1,0 +1,150 @@
+{
+  "status": "Secondary check after primary analysis. Thresholds apply separately within discussion through the higher spending limit. Unknown reference labels count as misses for certain and matches for possible. Additional positions are judge accepted. Medians condition on attainment and cannot rank methods across different subsets.",
+  "n": 300,
+  "results": {
+    "reference/access/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/access/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/access/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/access/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/gemma4-31b-it/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/no-access/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/gemma/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/gemma/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/qwen/certain": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    },
+    "reference/qwen38-27b/qwen/possible": {
+      "count": 0,
+      "weighted_pct": 0.0,
+      "pointwise_interval": [
+        0.0,
+        0.0
+      ],
+      "unweighted_median_turn_and_total_tokens_among_hits": null
+    }
+  }
+}

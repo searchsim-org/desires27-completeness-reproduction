@@ -1,0 +1,13 @@
+{
+  "default": "Add a position the available answers have barely explored.",
+  "aspects": ["who is affected", "circumstances that change the answer", "alternative courses of action", "costs and trade-offs", "reasons for disagreement"],
+  "aspect": "Clarify a neglected consideration about {aspect}.",
+  "facilitator": "Ask one clarification question. Do not answer it.",
+  "critique": "Critique the lead's answer. Identify one missing position or material condition.",
+  "revision": "Revise your contribution using this peer feedback: ",
+  "memory": "\nPositions already raised in later answers:\n",
+  "solo": "One agent exploring the question from multiple perspectives",
+  "controlled_solo": "One agent considering the question from multiple perspectives.",
+  "one_reply": "Give up to 24 positions, each in one or two sentences.",
+  "across_turns": "Give one or two positions in at most 110 words."
+}

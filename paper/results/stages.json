@@ -1,0 +1,36 @@
+{
+  "sol": {
+    "FFF": 17,
+    "FFN": 4,
+    "NNN": 5,
+    "FNU": 2,
+    "UNN": 3,
+    "FFU": 5,
+    "FUU": 1,
+    "NFN": 1,
+    "NNU": 1,
+    "FNN": 1,
+    "UUN": 1,
+    "FNF": 2,
+    "UFU": 1,
+    "NNF": 1,
+    "UFN": 1,
+    "UNF": 2
+  },
+  "opus": {
+    "FFF": 8,
+    "FFN": 8,
+    "FUN": 1,
+    "FNN": 5,
+    "NNF": 4,
+    "FFU": 2,
+    "FNF": 2,
+    "NNN": 11,
+    "UNN": 1,
+    "NFN": 2,
+    "UFF": 1,
+    "NUN": 1,
+    "UNF": 1,
+    "UUN": 1
+  }
+}

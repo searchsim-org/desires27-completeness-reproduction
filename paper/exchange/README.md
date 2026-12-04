@@ -1,0 +1,30 @@
+# Does reading peers' replies help?
+
+**In the short paper** · [Private revision and sharing recent replies in Figure 1](../development/#what-the-comparison-holds-fixed)
+
+Private revision reached 21.2% recall and sharing reached 17.0%. The methods also differed in how much of their own history members could read.
+
+## Larger comparisons
+
+Eight members start from the same interviews, speak in the same order and share the first reply. Both societies can revisit their own contributions. Only one can read the four most recent replies from other members. This comparison isolates access to later replies under the stated stopping rule. Two single agents receive the same interviews.
+
+The sample contains 25 discussions per reference-size quartile in each of three communities. We exclude questions flagged for prior use or reserved for calibration. These discussions also occur in the broader study.
+
+At 84,000 tokens the 95% intervals for the difference in new full matches span −1.17 to 0.26 percentage points with Gemma judging and −2.84 to 0.60 with Qwen. Both include zero. The [fixed-turn comparison](../cost/) gives each method sixteen replies.
+
+## Other ways to exchange information
+
+| Comparison | What varies |
+| --- | --- |
+| Ordinary discussion and private revision | Access to the other members' interviews |
+| Facilitated and ordinary discussion | A facilitator asks for clarification and members see recent replies |
+| Recent replies and private revision | Recent replies replace the private reply history |
+| Gap-directed moderation and fixed order | Which aspect receives attention next |
+| Selective consultation and rotation | Who speaks next, given the same running memory |
+| Peer critique and selective consultation | Another member comments before the speaker revises |
+
+The selective rule uses words in the interviews and recent context to choose a speaker. It can return to the same member. The gap rule uses a fixed list of aspects. Neither consults reference positions. The [exact rules](../../dataset/code/messages.py) show the text available on each turn. The methods above cover different subsets. [Sample sizes](../results/comparisons.csv) accompany each comparison.
+
+[Controlled prompt](../../prompts/paper/generation/controlled.txt) · [Exchange prompt](../../prompts/paper/generation/exchange.txt) · [Speaker instructions](../../prompts/paper/generation/instructions.json) · [Gemma estimates](../results/study-gemma-summary.json) · [Qwen estimates](../results/study-qwen-summary.json) · [Speaker counts](../results/exploratory-speakers.csv)
+
+`python3 paper/analysis/controlled.py` checks all controlled comparisons. `python3 paper/analysis/trace.py --method access` follows one exchange. The same command with `--method no-access` follows its paired continuation.

@@ -1,0 +1,2253 @@
+[
+  {
+    "cases": 7,
+    "community": "AskEconomics",
+    "counts": {
+      "0/0": 4346,
+      "0/1": 60,
+      "0/2": 1,
+      "1/0": 36,
+      "1/1": 97,
+      "1/2": 12,
+      "2/1": 5,
+      "2/2": 6
+    },
+    "disputed_candidates": 93,
+    "n": 13,
+    "replies": 351,
+    "totals": {
+      "consultation": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "critique": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "facilitated": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          1
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          0,
+          1
+        ],
+        "qwen": [
+          0,
+          1
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          0,
+          1
+        ],
+        "qwen": [
+          0,
+          1
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          1
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "ordinary": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          0,
+          1
+        ],
+        "qwen": [
+          0,
+          1
+        ]
+      },
+      "private": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          0,
+          1
+        ],
+        "qwen": [
+          0,
+          2
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          0,
+          1
+        ],
+        "qwen": [
+          0,
+          1
+        ]
+      },
+      "recent": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          1
+        ]
+      },
+      "running-list": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "PoliticalDiscussion",
+    "counts": {
+      "0/0": 2824,
+      "0/1": 88,
+      "1/0": 192,
+      "1/1": 342,
+      "1/2": 30,
+      "2/0": 2,
+      "2/1": 26,
+      "2/2": 16
+    },
+    "disputed_candidates": 91,
+    "n": 11,
+    "replies": 320,
+    "totals": {
+      "consultation": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "critique": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "facilitated": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          3
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          3
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          2,
+          3
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "ordinary": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "private": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "recent": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "running-list": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "PoliticalDiscussion",
+    "counts": {
+      "0/0": 17776,
+      "0/1": 350,
+      "0/2": 3,
+      "1/0": 436,
+      "1/1": 694,
+      "1/2": 71,
+      "2/0": 10,
+      "2/1": 26,
+      "2/2": 32
+    },
+    "disputed_candidates": 77,
+    "n": 61,
+    "replies": 318,
+    "totals": {
+      "consultation": {
+        "both": [
+          3,
+          4
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          5
+        ]
+      },
+      "critique": {
+        "both": [
+          3,
+          5
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          8
+        ]
+      },
+      "facilitated": {
+        "both": [
+          3,
+          4
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          3,
+          4
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          5
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          3,
+          6
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "ordinary": {
+        "both": [
+          3,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          3,
+          7
+        ]
+      },
+      "private": {
+        "both": [
+          3,
+          4
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          5
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          3,
+          5
+        ]
+      },
+      "recent": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "running-list": {
+        "both": [
+          3,
+          4
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          3,
+          6
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "AmItheAsshole",
+    "counts": {
+      "0/0": 9534,
+      "0/1": 333,
+      "0/2": 23,
+      "1/0": 514,
+      "1/1": 500,
+      "1/2": 126,
+      "2/0": 64,
+      "2/1": 76,
+      "2/2": 288
+    },
+    "disputed_candidates": 99,
+    "n": 34,
+    "replies": 337,
+    "totals": {
+      "consultation": {
+        "both": [
+          3,
+          4
+        ],
+        "gemma": [
+          7,
+          9
+        ],
+        "qwen": [
+          5,
+          8
+        ]
+      },
+      "critique": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          8
+        ],
+        "qwen": [
+          5,
+          6
+        ]
+      },
+      "facilitated": {
+        "both": [
+          3,
+          5
+        ],
+        "gemma": [
+          7,
+          10
+        ],
+        "qwen": [
+          5,
+          8
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          3,
+          5
+        ],
+        "gemma": [
+          7,
+          10
+        ],
+        "qwen": [
+          5,
+          8
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          10
+        ],
+        "qwen": [
+          5,
+          8
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          3,
+          5
+        ],
+        "gemma": [
+          7,
+          7
+        ],
+        "qwen": [
+          5,
+          7
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          7
+        ],
+        "qwen": [
+          5,
+          6
+        ]
+      },
+      "ordinary": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          10
+        ],
+        "qwen": [
+          5,
+          7
+        ]
+      },
+      "private": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          9
+        ],
+        "qwen": [
+          5,
+          7
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          7
+        ],
+        "qwen": [
+          5,
+          7
+        ]
+      },
+      "recent": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          10
+        ],
+        "qwen": [
+          5,
+          11
+        ]
+      },
+      "running-list": {
+        "both": [
+          3,
+          3
+        ],
+        "gemma": [
+          7,
+          10
+        ],
+        "qwen": [
+          5,
+          6
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "AmItheAsshole",
+    "counts": {
+      "0/0": 2854,
+      "0/1": 173,
+      "0/2": 13,
+      "1/0": 245,
+      "1/1": 276,
+      "1/2": 223,
+      "2/0": 25,
+      "2/1": 90,
+      "2/2": 349
+    },
+    "disputed_candidates": 150,
+    "n": 12,
+    "replies": 354,
+    "totals": {
+      "consultation": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      },
+      "critique": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          7
+        ]
+      },
+      "facilitated": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          7
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          7
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      },
+      "ordinary": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      },
+      "private": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          7
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      },
+      "recent": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      },
+      "running-list": {
+        "both": [
+          6,
+          6
+        ],
+        "gemma": [
+          6,
+          6
+        ],
+        "qwen": [
+          6,
+          6
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "AskEconomics",
+    "counts": {
+      "0/0": 2647,
+      "0/1": 48,
+      "0/2": 4,
+      "1/0": 125,
+      "1/1": 185,
+      "1/2": 34,
+      "2/0": 15,
+      "2/1": 81,
+      "2/2": 81
+    },
+    "disputed_candidates": 88,
+    "n": 10,
+    "replies": 322,
+    "totals": {
+      "consultation": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "critique": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "facilitated": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "ordinary": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "private": {
+        "both": [
+          4,
+          5
+        ],
+        "gemma": [
+          4,
+          5
+        ],
+        "qwen": [
+          4,
+          6
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      },
+      "recent": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          5
+        ]
+      },
+      "running-list": {
+        "both": [
+          4,
+          4
+        ],
+        "gemma": [
+          4,
+          4
+        ],
+        "qwen": [
+          4,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "AskEconomics",
+    "counts": {
+      "0/0": 3666,
+      "0/1": 95,
+      "0/2": 4,
+      "1/0": 145,
+      "1/1": 102,
+      "1/2": 12,
+      "2/1": 5,
+      "2/2": 1
+    },
+    "disputed_candidates": 102,
+    "n": 13,
+    "replies": 310,
+    "totals": {
+      "consultation": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "critique": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          2
+        ]
+      },
+      "facilitated": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          0,
+          2
+        ],
+        "qwen": [
+          0,
+          2
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          2
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          3
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "ordinary": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "private": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          2
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          0
+        ]
+      },
+      "recent": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          2
+        ]
+      },
+      "running-list": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          0,
+          0
+        ],
+        "qwen": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "AmItheAsshole",
+    "counts": {
+      "0/0": 4626,
+      "0/1": 324,
+      "0/2": 177,
+      "1/0": 190,
+      "1/1": 261,
+      "1/2": 334,
+      "2/0": 5,
+      "2/1": 52,
+      "2/2": 339
+    },
+    "disputed_candidates": 88,
+    "n": 19,
+    "replies": 332,
+    "totals": {
+      "consultation": {
+        "both": [
+          2,
+          6
+        ],
+        "gemma": [
+          3,
+          6
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      },
+      "critique": {
+        "both": [
+          2,
+          5
+        ],
+        "gemma": [
+          3,
+          5
+        ],
+        "qwen": [
+          8,
+          10
+        ]
+      },
+      "facilitated": {
+        "both": [
+          2,
+          4
+        ],
+        "gemma": [
+          3,
+          4
+        ],
+        "qwen": [
+          8,
+          10
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          2,
+          5
+        ],
+        "gemma": [
+          3,
+          5
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          2,
+          7
+        ],
+        "gemma": [
+          3,
+          7
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          2,
+          5
+        ],
+        "gemma": [
+          3,
+          6
+        ],
+        "qwen": [
+          8,
+          11
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          4
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      },
+      "ordinary": {
+        "both": [
+          2,
+          7
+        ],
+        "gemma": [
+          3,
+          7
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      },
+      "private": {
+        "both": [
+          2,
+          9
+        ],
+        "gemma": [
+          3,
+          9
+        ],
+        "qwen": [
+          8,
+          11
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          2,
+          6
+        ],
+        "gemma": [
+          3,
+          6
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      },
+      "recent": {
+        "both": [
+          2,
+          7
+        ],
+        "gemma": [
+          3,
+          7
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      },
+      "running-list": {
+        "both": [
+          2,
+          4
+        ],
+        "gemma": [
+          3,
+          5
+        ],
+        "qwen": [
+          8,
+          9
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "AmItheAsshole",
+    "counts": {
+      "0/0": 2178,
+      "0/1": 16,
+      "0/2": 1,
+      "1/0": 253,
+      "1/1": 209,
+      "1/2": 31,
+      "2/0": 119,
+      "2/1": 136,
+      "2/2": 307
+    },
+    "disputed_candidates": 159,
+    "n": 10,
+    "replies": 325,
+    "totals": {
+      "consultation": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "critique": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      },
+      "facilitated": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          2,
+          4
+        ],
+        "gemma": [
+          3,
+          4
+        ],
+        "qwen": [
+          2,
+          5
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          2,
+          2
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          2,
+          4
+        ],
+        "gemma": [
+          3,
+          5
+        ],
+        "qwen": [
+          2,
+          5
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "ordinary": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      },
+      "private": {
+        "both": [
+          2,
+          4
+        ],
+        "gemma": [
+          3,
+          4
+        ],
+        "qwen": [
+          2,
+          5
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      },
+      "recent": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "running-list": {
+        "both": [
+          2,
+          3
+        ],
+        "gemma": [
+          3,
+          3
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "PoliticalDiscussion",
+    "counts": {
+      "0/0": 5450,
+      "0/1": 258,
+      "0/2": 7,
+      "1/0": 437,
+      "1/1": 308,
+      "1/2": 18,
+      "2/0": 5,
+      "2/1": 18,
+      "2/2": 9
+    },
+    "disputed_candidates": 68,
+    "n": 21,
+    "replies": 310,
+    "totals": {
+      "consultation": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          1,
+          2
+        ]
+      },
+      "critique": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          1,
+          2
+        ]
+      },
+      "facilitated": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          1,
+          2
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          0,
+          2
+        ],
+        "gemma": [
+          2,
+          6
+        ],
+        "qwen": [
+          1,
+          3
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          3
+        ],
+        "qwen": [
+          1,
+          2
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          3
+        ],
+        "qwen": [
+          1,
+          1
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          1,
+          1
+        ]
+      },
+      "ordinary": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          3
+        ],
+        "qwen": [
+          1,
+          1
+        ]
+      },
+      "private": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          2,
+          5
+        ],
+        "qwen": [
+          1,
+          3
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          1,
+          1
+        ]
+      },
+      "recent": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          1,
+          3
+        ]
+      },
+      "running-list": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          1,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "AskEconomics",
+    "counts": {
+      "0/0": 4183,
+      "0/1": 295,
+      "0/2": 16,
+      "1/0": 172,
+      "1/1": 256,
+      "1/2": 37,
+      "2/1": 16,
+      "2/2": 17
+    },
+    "disputed_candidates": 96,
+    "n": 16,
+    "replies": 312,
+    "totals": {
+      "consultation": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          1,
+          1
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "critique": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          1,
+          2
+        ],
+        "qwen": [
+          2,
+          2
+        ]
+      },
+      "facilitated": {
+        "both": [
+          0,
+          3
+        ],
+        "gemma": [
+          1,
+          3
+        ],
+        "qwen": [
+          2,
+          5
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          1,
+          1
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          0,
+          2
+        ],
+        "gemma": [
+          1,
+          3
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          1,
+          1
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          1,
+          2
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "ordinary": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          1,
+          1
+        ],
+        "qwen": [
+          2,
+          3
+        ]
+      },
+      "private": {
+        "both": [
+          0,
+          3
+        ],
+        "gemma": [
+          1,
+          3
+        ],
+        "qwen": [
+          2,
+          6
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          1,
+          1
+        ],
+        "qwen": [
+          2,
+          2
+        ]
+      },
+      "recent": {
+        "both": [
+          0,
+          1
+        ],
+        "gemma": [
+          1,
+          1
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      },
+      "running-list": {
+        "both": [
+          0,
+          0
+        ],
+        "gemma": [
+          1,
+          2
+        ],
+        "qwen": [
+          2,
+          4
+        ]
+      }
+    }
+  },
+  {
+    "cases": 7,
+    "community": "PoliticalDiscussion",
+    "counts": {
+      "0/0": 13705,
+      "0/1": 181,
+      "0/2": 5,
+      "1/0": 261,
+      "1/1": 483,
+      "1/2": 88,
+      "2/1": 25,
+      "2/2": 44
+    },
+    "disputed_candidates": 66,
+    "n": 43,
+    "replies": 344,
+    "totals": {
+      "consultation": {
+        "both": [
+          1,
+          4
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "critique": {
+        "both": [
+          1,
+          4
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "facilitated": {
+        "both": [
+          1,
+          1
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "fixed-aspects": {
+        "both": [
+          1,
+          1
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "fixed-peer": {
+        "both": [
+          1,
+          1
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "gap-directed": {
+        "both": [
+          1,
+          4
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          3,
+          5
+        ]
+      },
+      "gemma4-31b-it": {
+        "both": [
+          1,
+          1
+        ],
+        "gemma": [
+          2,
+          2
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "ordinary": {
+        "both": [
+          1,
+          3
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          3,
+          4
+        ]
+      },
+      "private": {
+        "both": [
+          1,
+          1
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "qwen38-27b": {
+        "both": [
+          1,
+          2
+        ],
+        "gemma": [
+          2,
+          3
+        ],
+        "qwen": [
+          3,
+          3
+        ]
+      },
+      "recent": {
+        "both": [
+          1,
+          2
+        ],
+        "gemma": [
+          2,
+          5
+        ],
+        "qwen": [
+          3,
+          6
+        ]
+      },
+      "running-list": {
+        "both": [
+          1,
+          2
+        ],
+        "gemma": [
+          2,
+          4
+        ],
+        "qwen": [
+          3,
+          5
+        ]
+      }
+    }
+  }
+]
