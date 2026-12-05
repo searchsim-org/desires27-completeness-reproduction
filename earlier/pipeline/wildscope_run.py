@@ -19,7 +19,7 @@ AUDIT_FILES = ("audit.py", "score.py", "live.py", "paired.py", "hybrid.py", "ver
 
 def source_file(group, name):
     key = f"{group}/{name}"
-    aliases = json.loads((ROOT / "config" / "source-aliases.json").read_text())
+    aliases = json.loads((ROOT.parent / "config" / "source-aliases.json").read_text())
     return ROOT / "pipeline" / aliases.get(key, f"archive/{key}")
 
 

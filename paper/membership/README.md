@@ -1,10 +1,6 @@
 # Why use several agents?
 
-**In the short paper** · [The twelve methods with the same starting interviews](../development/#what-the-comparison-holds-fixed)
-
-Figure 1 compares six methods across the same twelve discussions. The full table includes both single agents and all twelve methods.
-
-## Larger comparisons
+[Figure 1](../figures/) compares independent answers with one agent at comparable token use. See the [recall curves and paired intervals](../results/#how-much-does-pooling-add).
 
 The [interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) give the roles, models and initial answers for 30 questions. The [call records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) and [answer order](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/sequences/study) cover the larger membership comparisons.
 
@@ -27,3 +23,5 @@ The vocabulary rule selected different wording yet recovered fewer reference pos
 [All role briefs](../../prompts/paper/generation/roles.json) · [Interview](../../prompts/paper/generation/interview.txt) · [One agent](../../prompts/paper/generation/individual.txt) · [Instructions](../../prompts/paper/generation/instructions.json) · [Prompt construction](../../dataset/code/messages.py) · [Length and cost](../cost/)
 
 `python3 paper/analysis/archive.py` reproduces [the comparisons](../results/comparisons.csv). Filter on `scope=balanced` and `limit=size`, `profiles`, `selection`, `words` or `tokens`. The [records](../../dataset/records/balanced/) preserve the actual member IDs and answer order.
+
+[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)

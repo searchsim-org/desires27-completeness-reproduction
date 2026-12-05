@@ -6,6 +6,6 @@
 
 `summarize.py` counts new full positions after the starting answers. It reports discoveries and partial-to-full matches separately. It applies the allowance to input and output tokens for later replies.
 
-[Run commands](../../STUDIES.md#communication)
+[Run commands](../../README.md#communication)
 
 `--nominate` asks the first model to choose an unfinished position when the input has no target. The request includes the question and eight starting answers. The result records the nomination cost.

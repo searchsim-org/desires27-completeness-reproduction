@@ -1,10 +1,6 @@
 # Do the findings carry over?
 
-**In the short paper** · [Which findings come from the twelve development discussions](../development/#what-the-comparison-holds-fixed)
-
-Figure 1 uses twelve WildSCOPE discussions. The wider comparison brings in a second collection and another model family.
-
-## Larger comparisons
+The [consultation results](../results/#whom-should-a-society-consult) compare two model pairings on WildSCOPE and repeat the Gemma–Qwen comparison on OvertonBench.
 
 The [question list](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/questions/study) identifies the collection and sample. The [scores by question](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) retain each method and judge separately.
 
@@ -22,3 +18,5 @@ On WildSCOPE neither judge finds a clear advantage for selective consultation ov
 The [source notes](../../dataset/) explain the choice of representatives. The [same-question comparison](../results/same-questions.csv), [expenditure](../results/exposure.csv), [family differences](../results/exploratory-family-difference.csv) and [OvertonBench judgments](../results/overton-labels.csv) separate these checks. Absence of a prior-use flag means no recorded use.
 
 `python3 paper/analysis/archive.py` reproduces [the estimates](../results/comparisons.csv). Select the family and compare `all` with `previously-unexamined` where available. [Model instructions](../../prompts/paper/generation/) and [individual records](../../dataset/records/) identify the conditions actually run.
+
+[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)

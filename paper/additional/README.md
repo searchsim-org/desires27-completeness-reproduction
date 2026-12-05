@@ -1,10 +1,6 @@
 # Which relevant positions fall outside the reference?
 
-**In the short paper** · [Which additions survived independent review](../development/#what-falls-outside-the-reference)
-
-Opus retained 72 additions from sharing and 62 from private revision. One discussion accounted for eight of the ten positions separating them.
-
-## Larger comparisons
+[Table 1](../results/#counting-additional-positions) gives two counts because judges can agree on a proposal and disagree about which other proposals say the same thing.
 
 The [additional positions](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study) pair each proposal with a passage from an agent. The same position can appear under several methods or allowances. The [counts by question](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/additional_counts/study) include comparisons with no additions.
 
@@ -23,8 +19,10 @@ For example, an agent attributed low third-party support to overlap between vote
 
 In the broader study the strict count requires both judges to accept the same group, choose the same representative and cite overlapping passages in the same reply. At 11,000 follow-up tokens, selective consultation and rotation contribute 1.63 and 1.24 additional positions per question with Gemma and DeepSeek. With Gemma and Qwen the means are 1.05 and 1.08. This audit includes the two single agents. It excludes critique and OvertonBench.
 
-In the controlled study both judges must accept the same group and cite the same reply. They may choose different representatives or passages. At 84,000 tokens the means are 2.13 with access to later peer replies and 2.52 without. Different grouping can exclude genuine additions. Judge-specific counts are much larger. Keep these comparisons separate.
+In the controlled study the judges must cite the same reply. For the common-proposal count we pair as many accepted groups as possible across judges, using each group once. A pair must share at least one proposal. For the stricter count the groups must contain exactly the same proposals. The judges may choose different representatives or passages. At 84,000 tokens the stricter means are 2.13 with access to later peer replies and 2.52 without. Different grouping can exclude genuine additions. Judge-specific counts are much larger. Keep these comparisons separate.
 
 [Pooling code](../scoring/pooled.py) · [Broader study](../analysis/archive.py) · [Controlled counts](../results/study-additional-summary.json) · [Alternative grouping](../results/study-additional-overlap.json) · [Individual decisions](../../dataset/records/)
 
-`python3 paper/analysis/additional.py` checks both allowances, each judge and their intersection in the controlled study. `python3 paper/analysis/archive.py` checks [the broader study](../results/comparisons.csv), where `metric=additional-count`. Counts per 100 reference positions express scale. They never enter recall.
+`python3 paper/analysis/additional.py` checks both allowances, each judge and both agreement rules in the controlled study. `python3 paper/analysis/archive.py` checks [the broader study](../results/comparisons.csv), where `metric=additional-count`. Counts per 100 reference positions express scale. They never enter recall.
+
+[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)

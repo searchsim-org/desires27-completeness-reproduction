@@ -1,36 +1,43 @@
-# Measuring Completeness in Agent Societies
+# Reproduce the paper
 
-[Figure 1 and the development results in the short paper](development/) cover twelve discussions. The folders below also include the larger comparisons.
+[Reported numbers](results/) · [Figures](figures/) · [Prompts](../prompts/paper/) · [Record fields](../dataset/) · [Run new experiments](scoring/)
 
-| Question | Evidence |
-| --- | --- |
-| Completeness relative to what? | [Reference positions and cumulative recall](reference/) |
-| Why use several agents? | [Group size, roles and member selection](membership/) |
-| Is the gain simply due to generating more text? | [Tokens, words and turns](cost/) |
-| Does exchanging information itself help? | [Access to peer replies](exchange/) |
-| Are the findings specific to one model or dataset? | [Model families and collections](transfer/) |
-| Can we trust the measurements? | [Judge agreement and independent checks](judging/) |
-| What about relevant positions missing from the reference? | [Additional positions](additional/) |
+The repository includes the scored records. Run the commands below from the repository root with Python 3.11 or later. No model key or separate data download is needed. For readable replies and cited passages, use the [Hugging Face tables](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md).
 
-[Results](results/) · [Individual records](../dataset/) · [Prompts](../prompts/paper/) · [Generation and scoring](scoring/)
+## Check the inflation example
 
-The [public dataset](https://huggingface.co/datasets/searchsim/agent-society-completeness) includes [human positions](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/perspectives/study), [agent exchanges](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/exchanges/study) and [positions beyond the reference](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study). The [evaluation code](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/evaluation/README.md) scores new replies.
-
-## Reproduce the comparisons
-
-Python 3.11 or later and NumPy suffice. Paths start at the repository root. The checks use the saved judgments and make no model calls.
+Open [reply 2 in the inflation exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md). The member explains how real pay can fall while nominal wages stay fixed. Does that establish that nominal wage cuts are rare?
 
 ```sh
-python3 -m pip install numpy
-python3 run.py verify
-python3 paper/analysis/trace.py
-python3 paper/analysis/archive.py
-python3 paper/analysis/controlled.py
-python3 paper/analysis/additional.py
-python3 paper/analysis/review.py
+python3 paper/analysis/inspect_case.py --track controlled --id e837b19ee97b --position 28 --answer access-0002
 ```
 
-`build/paper/` contains the regenerated comparison table and controlled estimates. The scripts compare them with the saved values. The additional and review commands print their checks. Supplementary tables in [results](results/) also include descriptive summaries outside these numerical checks.
+Gemma gives full credit (`[2, 1, 1]`). Qwen gives partial credit (`[1, 4, 5]`). The first number is the grade. The other two identify the first and last cited segments. Compare the [matching instructions](../prompts/paper/judging/match.txt) with [a case where both judges give full credit](judging/example.md).
+
+## Follow the same discussion
+
+```sh
+python3 paper/analysis/trace.py --id e837b19ee97b --judge gemma
+python3 paper/analysis/trace.py --id e837b19ee97b --judge qwen
+```
+
+Row zero gives the interviews. At turn two, Gemma adds position 28 and reaches six full matches. Qwen stays at two. Add `--method no-access` for private revision or `--limit high` for the 84,000-token allowance in Table 1. See [how recall is counted](reference/) and [which replies each member sees](exchange/).
+
+## Check the estimates
+
+Install NumPy with `python3 -m pip install numpy`. Each command reads the local records and checks estimates against saved results.
+
+| Result | Run | Where to look |
+| --- | --- | --- |
+| Figure 1 and member selection | `python3 paper/analysis/archive.py` | [Pool sizes and gains over one agent](results/#how-much-does-pooling-add), [roles and selection](membership/) |
+| Table 1, replies and recall | `python3 paper/analysis/controlled.py` | [Means](results/#what-does-exchange-add), [paired intervals](results/#paired-differences), [other stopping rules](cost/) |
+| Repeating each exchange | `python3 paper/exchange/repeats/reconstruct.py` | [Second attempts](exchange/repeats/) |
+| Table 1, both counts of additional positions | `python3 paper/analysis/additional.py` | [Common proposals and identical groups](results/#counting-additional-positions) |
+| Figure 2 | [Figure commands](figures/) | [Which replies qualify](exchange/) and [how additions are grouped](additional/) |
+| Independent judgments | `python3 paper/analysis/review.py` | [Samples and agreement counts](judging/#two-independent-checks) |
+| Consultation across models and collections | Same `archive.py` command as Figure 1 | [Samples](transfer/), [recall](results/#whom-should-a-society-consult) and [additions](results/#positions-beyond-the-reference) |
+
+The archive and controlled scripts write regenerated estimates to `build/paper/`. The other two analysis scripts print their checks. Some supplementary summaries have no automatic comparison. The [pilot](development/) has separate data and checks.
 
 ## Read the estimates
 

@@ -1,11 +1,5 @@
 # Completeness relative to what?
 
-**In the short paper** · [How merging equivalent summaries and checking the original comments changes recall](../development/#which-positions-count)
-
-The eight interviews recovered 12.9% of the reference. Merging five pairs of equivalent positions raised this to 13.3%.
-
-## Larger comparisons
-
 The [reference positions](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/perspectives/study) include examples of replies and both judgments. The [comparison by position](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_positions/study) shows which methods recovered each position and when.
 
 Each question has its own reference. A position counts once, on the first turn where a single reply expresses it in full. Dividing the number of such positions by the reference size gives cumulative recall. A later omission leaves that count unchanged.
@@ -27,3 +21,5 @@ The broader measure credits partial or full expression. Two partial passages in 
 ## Constructing the OvertonBench reference
 
 [overton.py](overton.py) reads JSON Lines from standard input. Each source row supplies `question`, `user`, `cluster_kmeans` and `freeresponse`. Restrict the input to the study questions before fitting the vocabulary. The output contains one response per cluster. The script ranks candidates by summed cosine similarity to the other responses in the training subset, using TF–IDF weights. The seeded order of participant IDs determines the training subset. Response hashes break similarity ties.
+
+[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)

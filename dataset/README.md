@@ -8,7 +8,7 @@ Three questions motivate the collection.
 - When one member expresses only part of a position, does a later reply express it in full?
 - Which additional positions do the methods contribute beyond the human reference?
 
-The [development supplement](../paper/development/) contains the twelve discussions behind Figure 1 and the separate checks of judge agreement. The counts below cover the larger studies only.
+The [development supplement](../paper/development/) covers a separate twelve-discussion pilot and its checks of judge agreement. The counts below exclude that pilot.
 
 ## Contents
 

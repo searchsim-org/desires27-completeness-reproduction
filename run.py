@@ -10,7 +10,8 @@ import sys
 import tomllib
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT / "pipeline"))
+EARLIER = ROOT / "earlier"
+sys.path.insert(0, str(EARLIER / "pipeline"))
 
 from cluster_config import load_cluster
 from publication.tables import build
@@ -84,7 +85,7 @@ def replay(names, base, output, cluster=None):
         except (OSError, subprocess.CalledProcessError, json.JSONDecodeError) as error:
             failures.append(f"{name}: {error}")
             continue
-        baseline = json.loads((ROOT / "results" / spec["result"]).read_text())
+        baseline = json.loads((EARLIER / "results" / spec["result"]).read_text())
         if baseline != result:
             failures.append(f"{name}: archive result differs from packaged aggregate")
             continue
@@ -99,8 +100,8 @@ def replay(names, base, output, cluster=None):
 def main():
     parser = argparse.ArgumentParser(description="Reproduce the completeness experiments.")
     subs = parser.add_subparsers(dest="command", required=True)
-    materials = subs.add_parser("materials", help="Rebuild paper tables and the accumulation figure.")
-    materials.add_argument("--results", type=Path, default=ROOT / "results")
+    materials = subs.add_parser("materials", help="Rebuild the earlier experiments’ tables and accumulation figure.")
+    materials.add_argument("--results", type=Path, default=EARLIER / "results")
     materials.add_argument("--output", type=Path, default=ROOT / "build")
     materials.add_argument("--tables-only", action="store_true")
     subs.add_parser("verify", help="Check the packaged inputs and source files.")

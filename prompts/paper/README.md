@@ -1,7 +1,17 @@
-# Instructions used in the comparisons
+# What the agents and judges saw
 
-[Generation](generation/) contains the roles, system message, templates and short instructions. [Prompt construction](../../dataset/code/messages.py) fills the fields from the question, earlier replies and speaker choice. The [exchange records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/exchanges/study) identify the earlier replies available to each speaker. The tables display Harper’s role as Employee. The prompt files preserve the original wording.
+Each agent receives the [system message](generation/system.txt). The [prompt builder](../../dataset/code/messages.py) inserts the question, role and visible replies. The [exchange records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/exchanges/study) identify the replies available on each turn.
 
-[Matching](judging/match.txt) assigns full, partial, absent or unclear to each answer and reference position. [Independent review](judging/independent.txt) checks full expression on two samples. Its other category combines absence and partial expression.
+| Task | Exact wording |
+| --- | --- |
+| Give an independent answer (Figure 1) | [Roles and profiles](generation/roles.json), [interview](generation/interview.txt) |
+| Ask one agent to consider all roles | [Single agent](generation/individual.txt) |
+| Continue the same interviews (Table 1 and Figure 2) | [Controlled exchange](generation/controlled.txt), [speaker instructions](generation/instructions.json) |
+| Choose whom to consult | [Exchange template](generation/exchange.txt), [speaker instructions](generation/instructions.json) |
+| Score a reply against the human reference | [Full, partial, absent or unclear](judging/match.txt) |
+| Check whether a reply expresses the whole position | [Independent review](judging/independent.txt) |
+| Find positions outside the reference | [Extract](additional/extract.txt), [group](additional/group.txt), [screen](additional/screen.txt), [locate evidence](additional/evidence.txt) |
 
-[Additional positions](additional/) uses four steps. Extraction identifies claims. Grouping joins paraphrases. Screening compares each group with the question, references and interviews. Evidence identifies which replies express the position. [Scoring code](../../paper/scoring/) supplies the numbered inputs.
+The public tables display Harper’s role as Employee. The prompt files retain the wording used during generation.
+
+[Worked judgment](../../paper/judging/example.md) · [Generation and scoring code](../../paper/scoring/) · [Separate pilot prompts](development/)

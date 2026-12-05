@@ -1,6 +1,6 @@
-# The twelve discussions in Figure 1
+# Pilot with twelve discussions
 
-The short paper reports a development comparison. The [larger studies](../) use different questions, stopping rules and, in some comparisons, different instructions. This folder contains the data behind the paper's numerical examples.
+This pilot compares twelve methods over 32 replies. The [paper](../) uses different samples and stopping rules. See the [paper figures](../figures/) for the membership and exchange comparisons.
 
 ![Positions recovered over 32 replies](positions.png)
 

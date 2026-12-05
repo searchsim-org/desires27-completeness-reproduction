@@ -1,10 +1,8 @@
 # Does reading peers' replies help?
 
-**In the short paper** · [Private revision and sharing recent replies in Figure 1](../development/#what-the-comparison-holds-fixed)
+[Repeating each exchange](repeats/) separates the gain from trying again from the gain of changing how members communicate. [Which positions overlap?](../figures/#do-the-societies-cover-the-same-positions)
 
-Private revision reached 21.2% recall and sharing reached 17.0%. The methods also differed in how much of their own history members could read.
-
-## Larger comparisons
+[Table 1](../results/#what-does-exchange-add) compares four ways to continue the same interviews. [Figure 2](../figures/) follows the first matches in ten discussions. The table averages all 300.
 
 In [one complete exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md), members discuss inflation. The [exchange records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/exchanges/study) show what each member could read. For 30 questions, the [initial interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) and [scores by turn](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/task_baselines/study) allow comparisons from the same starting answers.
 
@@ -30,3 +28,5 @@ The selective rule uses words in the interviews and recent context to choose a s
 [Controlled prompt](../../prompts/paper/generation/controlled.txt) · [Exchange prompt](../../prompts/paper/generation/exchange.txt) · [Speaker instructions](../../prompts/paper/generation/instructions.json) · [Gemma estimates](../results/study-gemma-summary.json) · [Qwen estimates](../results/study-qwen-summary.json) · [Speaker counts](../results/exploratory-speakers.csv)
 
 `python3 paper/analysis/controlled.py` checks all controlled comparisons. `python3 paper/analysis/trace.py --method access` follows one exchange. The same command with `--method no-access` follows its paired continuation.
+
+[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)

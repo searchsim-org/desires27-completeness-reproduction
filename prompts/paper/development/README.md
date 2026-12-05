@@ -1,4 +1,4 @@
-# Instructions for the short paper
+# Instructions for the twelve-discussion pilot
 
 The twelve-discussion comparison uses the [same roles](../generation/roles.json) and [exchange template](../generation/exchange.txt) throughout. The [turn rules](../../../paper/development/generate.py) give the exact text and visible replies for each method. They differ from the larger study.
 

@@ -1,10 +1,6 @@
 # How much of the gain comes from generating more text?
 
-**In the short paper** · [Expenditure over 32 replies](../development/#what-the-comparison-holds-fixed)
-
-Over 32 replies, sharing used 56,274 tokens per discussion and private revision used 44,037. The larger study also compares methods at common allowances.
-
-## Larger comparisons
+At 84,000 tokens, members who read peer replies contribute about eight fewer replies. The [paired estimates](../results/#paired-differences) also compare the first sixteen replies from each society.
 
 The [turn counts and token use](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) show how many positions each method adds as expenditure increases. The [individual calls](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) separate input and output tokens.
 
@@ -25,3 +21,5 @@ At 84,000 tokens, members with access to later peer replies contributed 29.6 rep
 [Recorded expenditure](../results/study-checked.json) · [Paired estimates](../results/#paired-differences) · [Earlier stopping rules](../analysis/comparisons.py) · [Controlled stopping rules](../analysis/controlled.py)
 
 `python3 paper/analysis/trace.py --limit high` shows cumulative expenditure for one discussion. Compare `--method no-access`. The [controlled records](../../dataset/records/controlled/) give each call's input and output counts. The lists under `prefixes` identify the replies credited at each allowance.
+
+[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)

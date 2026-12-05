@@ -1,10 +1,6 @@
 # How reliable are the judgments?
 
-**In the short paper** · [The 60 passages and the two complete-exchange samples](../development/#how-much-do-judgments-matter)
-
-Sol and Opus agreed on whether the passage expressed the full position in 45 of 60 cases. Across the 36 separate discussions they gave different rankings.
-
-## Larger comparisons
+In the [inflation exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md), a member explains why employers might avoid nominal wage cuts. Gemma credits the position that such cuts are rare. Qwen withholds full credit. The reply leaves the frequency implicit.
 
 The [individual judgments](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_positions/study) link positions to replies. The [independent reviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/reviews/study) cover selected cases.
 
@@ -34,3 +30,5 @@ The second sample comes from 1,232 question–position pairs where either main j
 For each question we vary unclear decisions over their possible values. The resulting range describes ambiguity in the labels. Resampling whole questions adds uncertainty across discussions. Neither accounts for errors shared by the judges.
 
 The export found 64 decisions where a cached label differed from the score used in the analysis. The records retain the analyzed label and flag each case under `reconciled`. For positive labels the [recovery code](../../dataset/code/recover.py) retrieves compatible spans from saved responses. Several spans can support the same label. Their order carries no preference.
+
+[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)
