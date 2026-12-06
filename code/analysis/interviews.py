@@ -44,7 +44,6 @@ def measure(row):
             ranked=recall[MASKS == ranked].item(),
             gain=chosen - recall.mean(),
             length_gain=chosen - recall[similar].mean(),
-            literal=100 * np.mean(decisions["literal"]),
         )
         shown = np.array(row["shown"], dtype=bool)
         gain = 100 * (np.array(decisions["half"]) - np.array(decisions["closed"]))
@@ -53,10 +52,6 @@ def measure(row):
         values["difference_in_gains"] = (
             values["supplied_gain"] - values["withheld_gain"]
         )
-        for group, mask in [("one", support == 1), ("several", support > 1)]:
-            values["literal_" + group] = (
-                100 * np.array(decisions["literal"])[mask].mean()
-            )
         for method in ("private", "sharing"):
             full = np.array(decisions[method])
             one = support == 1

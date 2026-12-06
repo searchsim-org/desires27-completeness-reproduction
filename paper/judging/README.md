@@ -16,13 +16,7 @@ Both people also found that two passages expressed the proposed additions in ful
 
 [Instructions and sampling](../../prompts/judging/human.md) · [Recalculate agreement](../../code/analysis/agreement.py)
 
-[Pairwise counts](../../dataset/checks/agreement.json) give the decisions for each pair of judges. A and B denote the two people. The revised judges considered three passages together and cited evidence before grading.
-
-## Verbatim matches
-
-We inserted the reference texts as answers and checked each against itself. Mean recall was 79.23% for Gemma and 86.93% for Qwen. For positions with one supporting excerpt, the figures were 74.05% and 83.39%. With several excerpts they were 84.07% and 89.98%. The original procedure can miss literal matches, particularly in the first group. A constant correction would assume the same error rate for paraphrases.
-
-[Recalculate](../../code/analysis/interviews.py) · [Reference groups](../reference/#which-positions-do-members-miss)
+[Pairwise counts](../../dataset/checks/agreement.json) give the decisions for each pair of judges. A and B denote the two people. The judges labeled `revised` considered three passages together and cited evidence before grading.
 
 ## What the judges see
 

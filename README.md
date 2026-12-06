@@ -15,7 +15,7 @@ How much of the range of human perspectives can a society recover? We compare th
 | [Does reading peer replies help?](paper/exchange/) | Members recover different positions. [Repeating private revision](paper/exchange/repeats/) also uncovers overlooked positions. |
 | [How much does the allowance matter?](paper/cost/) | Reading peer replies leaves room for fewer replies at the same cost. |
 | [Do the findings carry over?](paper/transfer/) | The consultation comparison spans three model families and two collections. |
-| [How reliable are the judgments?](paper/judging/) | Two people and independent models checked selected passages. Even verbatim matches can go unrecognized. |
+| [How reliable are the judgments?](paper/judging/) | Two people and independent models checked selected passages. |
 | [Can societies help extend the reference?](paper/additional/) | Members suggest relevant positions missing from the discussion summaries. |
 
 ## Reproduction

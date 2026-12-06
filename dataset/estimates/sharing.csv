@@ -1,0 +1,9 @@
+judge,measure,mean,low,high
+gemma,gain_added,-0.384678,-0.93813,0.161748
+gemma,gain_peer_recall,5.27642,4.352978,6.194903
+gemma,gain_peer_new_recall,1.23606,0.754545,1.734971
+gemma,gain_peer_repeat_recall,4.04036,3.26184,4.839718
+qwen,gain_added,-0.56579,-1.209203,0.1151
+qwen,gain_peer_recall,4.620187,3.495473,5.766351
+qwen,gain_peer_new_recall,0.945063,0.364007,1.53438
+qwen,gain_peer_repeat_recall,3.675124,2.743103,4.627996

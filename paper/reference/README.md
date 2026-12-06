@@ -14,6 +14,8 @@ The broader measure credits partial or full expression. Two partial passages in 
 
 ## Which positions do members miss?
 
+In the [inflation discussion](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md), both societies explain why deflation can deepen a recession (position 2). Neither judge finds the suggestion to counter deflation through fiscal measures such as tax cuts (position 17) in either society at 84,000 tokens. Neither society receives credit for the participant’s historical explanation of why monetary policy came to target deflation (position 15). Each of these last two positions draws on one excerpt.
+
 An excerpt is a passage from the original discussion used to construct a reference position. Of 7,625 positions, 3,568 have one excerpt and 4,056 have several. One has no usable excerpt. Several excerpts can come from the same participant.
 
 For each discussion we compute recall separately for the two groups. We then average the discussion scores with the same weights as in the controlled comparison. Only full matches count.
@@ -25,7 +27,7 @@ For each discussion we compute recall separately for the two groups. We then ave
 | Private revision | Qwen | 6.77% | 17.99% | 11.22 [9.41, 13.02] |
 | Sharing | Qwen | 6.18% | 16.39% | 10.22 [8.46, 11.97] |
 
-The [verbatim check](../judging/#verbatim-matches) shows that judges also miss more positions in the first group. These counts alone cannot tell us whether members lacked the information.
+Several excerpts can come from one participant. The comparison describes how much of the discussion supports a position. It cannot establish how many people share it or whether a model knows it.
 
 ## Does seeing the opinions help?
 

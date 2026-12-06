@@ -29,7 +29,7 @@ Install NumPy with `python3 -m pip install numpy`. The commands below use the sa
 
 | Result | Run | Where to look |
 | --- | --- | --- |
-| Missing positions, complementary interviews and verbatim checks | `python3 code/analysis/interviews.py` | [Positions](reference/), [selection](membership/), [judgments](judging/) |
+| Missing positions and complementary interviews | `python3 code/analysis/interviews.py` | [Positions](reference/), [selection](membership/), [judgments](judging/) |
 | Figure 1 and member selection | `python3 code/analysis/archive.py` | [Pool sizes and gains over one agent](results#how-much-does-pooling-add), [roles and selection](membership) |
 | Table 1, replies and recall | `python3 code/analysis/controlled.py` | [Means](results#what-does-exchange-add), [paired intervals](results#paired-differences), [other stopping rules](cost) |
 | Repeating each exchange | `python3 code/analysis/repeats.py` | [Second attempts](exchange/repeats) |

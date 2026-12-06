@@ -1,5 +1,7 @@
 # Does reading peers' replies help?
 
+[What members learn from peers](#which-positions-do-members-pick-up-from-peers)
+
 [Repeating each exchange](repeats) separates the gain from trying again from the gain of changing how members communicate. [Which positions overlap?](../figures#do-the-societies-cover-the-same-positions)
 
 [Table 1](../results#what-does-exchange-add) compares four ways to continue the same interviews. [Figure 2](../figures) follows the first matches in ten discussions. The table averages all 300.
@@ -30,3 +32,21 @@ The selective rule uses words in the interviews and recent context to choose a s
 `python3 code/analysis/controlled.py` checks all controlled comparisons. `python3 code/analysis/trace.py --method access` follows one exchange. The same command with `--method no-access` follows its paired continuation.
 
 [Reproduce the paper](..) · [Results](../results) · [Prompts](../../prompts)
+
+## Which positions do members pick up from peers?
+
+In the [comparison with source excerpts](../reference/#does-seeing-the-opinions-help), eight members answer twice. We repeat the second round with the same members, excerpts and first replies. In one case members can read all eight replies. In the other they can read only their own.
+
+For 2,750 positions, at least one member received a supporting excerpt in the first round and at least one received none for that position in either round. We ask whether any member in the latter group expresses the position in full. We retrieve the two closest eligible replies per position and condition by character similarity and give the pooled replies to each judge.
+
+| Gain from sharing, in percentage points | Gemma | Qwen |
+| --- | ---: | ---: |
+| Already expressed in the first round | 4.04 | 3.68 |
+| Missing in the first round | 1.24 | 0.95 |
+| Either | 5.28 | 4.62 |
+
+The two rows use the same denominator. Values differ slightly from their sum through rounding. They describe what members without an excerpt recover. A position already expressed by anyone adds nothing to society recall.
+
+Across all 7,625 reference positions, we also check the two closest replies per round from any member. The change in mean society recall is −0.38 points under Gemma and −0.57 under Qwen. Both 95% intervals include zero. This comparison fixes the number of replies. Reading peers’ replies costs additional input tokens.
+
+[Estimates and paired intervals](../../dataset/estimates/sharing.csv) give the weighted differences for all eligible positions (`gain_peer_recall`), those already expressed (`gain_peer_repeat_recall`), those missing (`gain_peer_new_recall`) and the whole society (`gain_added`). The first three weight eligible positions by discussion sampling weight. The last averages discussion scores.
