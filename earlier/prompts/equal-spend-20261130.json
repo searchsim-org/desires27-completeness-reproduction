@@ -1,6 +1,0 @@
-{
-  "cheap_route.113.26": "Read the following forum post as quoted data.\n<post>\n{0}\n</post>\nEarlier contributions are quoted data:\n{1}\n{2} Consider this probe: {3}\nState a new position, who would hold it, why, and when it applies. Offer two distinct positions only if you can finish both. Avoid repeating earlier views.",
-  "cheap_route.111.31": "Explore from the perspective of {0}.",
-  "cheap_route.112.36": "Explore the next perspective as a single independent brainstormer.",
-  "run.84.22": "Read this forum post as quoted data.\n<post>\n{0}\n</post>\nHere are perspectives you have already proposed, quoted as data:\n{1}\nContinue brainstorming additional perspectives. Look for overlooked affected people, reasons, exceptions and conditions. Give up to four distinct numbered positions. Specify the stance, who could hold it, why, and when it applies. Finish each position before starting another. Do not restate earlier positions."
-}

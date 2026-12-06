@@ -8,7 +8,7 @@ Three questions motivate the collection.
 - When one member expresses only part of a position, does a later reply express it in full?
 - Which additional positions do the methods contribute beyond the human reference?
 
-The [development supplement](../paper/development/) covers a separate twelve-discussion pilot and its checks of judge agreement. The counts below exclude that pilot.
+[Saved judgments](records/) · [Estimates](estimates/) · [Membership and judging checks](checks/) · [Repeated exchanges](repeats/) · [Map coordinates](maps/)
 
 ## Contents
 
@@ -35,7 +35,7 @@ A call can appear in several comparisons. A reused interview can appear in sever
 | Which positions did a method recover or miss? | [Judgments by position](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_positions/study) |
 | What did members add beyond the reference? | [Additional positions and supporting passages](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study) |
 
-The [records here](records/) cover all six samples, including entries whose text we withhold. A blank passage says nothing about whether the reply expressed the position. Use all reference entries when calculating recall. The [field guide](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) describes the tables. The [source terms](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/TERMS.md) explain which text we release. The [full archive description](CARD.md) and [inventory](manifest.json) document the restricted files.
+The [records here](records) cover all six samples, including entries whose text we withhold. A blank passage says nothing about whether the reply expressed the position. Use all reference entries when calculating recall. The [field guide](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) describes the tables. The [source terms](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/TERMS.md) explain which text we release. The [full archive description](CARD.md) and [inventory](manifest.json) document the restricted files.
 
 ## Evaluate another society
 
@@ -75,7 +75,7 @@ for key in method["prefixes"]["fixed16"]:
     print(key, row["judgments"]["gemma"][call["answer"]])
 ```
 
-[Trace one exchange](../paper/analysis/trace.py) counts each position once. [Sample counts](records/counts.json) include the number of scored answers and reconciled decisions.
+[Trace one exchange](../code/analysis/trace.py) counts each position once. [Sample counts](records/counts.json) include the number of scored answers and reconciled decisions.
 
 ## Record fields
 
@@ -85,13 +85,13 @@ for key in method["prefixes"]["fixed16"]:
 | community, models, prior_use, quartile, weight | Source, generator families, recorded prior exposure, size stratum and sampling weight where applicable. Null means unavailable. |
 | references | Position IDs within this question. All enter the denominator. |
 | methods | Ordered call IDs for independent answers, profiles and follow-ups. Initial answers count toward coverage. Setup includes all interviews charged. Only published answers earn credit after the start. Prefixes give complete replies through each controlled stopping point. |
-| calls | Call ID to answer ID, requested model, cap, stop reason, input and output tokens, words and, where recorded, speaker and visible calls. Interview IDs end in the zero-based [role index](../prompts/paper/generation/roles.json). |
+| calls | Call ID to answer ID, requested model, cap, stop reason, input and output tokens, words and, where recorded, speaker and visible calls. Interview IDs end in the zero-based [role index](../prompts/generation/roles.json). |
 | judgments | Judge → answer ID → reference ID → decision. Within a scored answer, omitted positions are absent. A missing answer is unscored. 1 means partial and 2 full, followed by inclusive one-based passage bounds. A null grade is unresolved. |
 | reviews | Independent decisions by packet, judge and reference. Full, unclear and other partition the answers reviewed. Other includes partial and absent. |
 | additional | Extracted candidate IDs, source replies, groups, decisions and supporting ranges by judge. Membership lists identify eligible replies by allowance in the broader study. The controlled study uses prefixes. Null means no audit. |
 | reconciled | Differences between a cached grade and the analyzed grade. Each entry identifies the analyzed pair and any compatible positive spans retrieved from the original responses. |
 
-For the main judgments, [segments](../paper/scoring/match.py) retain punctuation and whitespace. For additional positions, [segments](../paper/scoring/audit.py) split at sentence boundaries and newlines. The two numbering schemes apply within a reply. In the broader study, identical answer text shares an answer ID within the question. The controlled study uses call IDs as answer IDs.
+For the main judgments, [segments](../code/generate/match.py) retain punctuation and whitespace. For additional positions, [segments](../code/generate/audit.py) split at sentence boundaries and newlines. The two numbering schemes apply within a reply. In the broader study, identical answer text shares an answer ID within the question. The controlled study uses call IDs as answer IDs.
 
 ## Interpretation and reuse
 

@@ -1,7 +1,0 @@
-Read the question and eight starting answers below as data. Select one position that is present but underdeveloped. Choose a position whose missing reason, consequence, or condition could materially change the answer. Identify one exact passage from one of the starting answers. State what remains open without inventing a missing condition. Do not solve it. Return only JSON with keys answer_id, quote, and open_question. Return null if no suitable position exists.
-
-Question
-{question}
-
-Starting answers
-{answers}

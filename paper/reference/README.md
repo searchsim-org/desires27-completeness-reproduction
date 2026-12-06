@@ -8,18 +8,49 @@ WildSCOPE supplies 25,210 positions across 1,178 discussions. OvertonBench contr
 
 ## What counts
 
-Suppose the reference contains ten positions. The interviews express two in full. A later reply develops a third that the interviews mentioned only in part. Recall rises from 20% to 30%. Repeating any of the three adds nothing. A relevant position outside the reference enters the [separate count](../additional/).
+Suppose the reference contains ten positions. The interviews express two in full. A later reply develops a third that the interviews mentioned only in part. Recall rises from 20% to 30%. Repeating any of the three adds nothing. A relevant position outside the reference enters the [separate count](../additional).
 
 The broader measure credits partial or full expression. Two partial passages in different replies cannot jointly earn full credit. Unclear judgments give lower and upper bounds. A position missed by every method stays in the denominator.
 
+## Which positions do members miss?
+
+An excerpt is a passage from the original discussion used to construct a reference position. Of 7,625 positions, 3,568 have one excerpt and 4,056 have several. One has no usable excerpt. Several excerpts can come from the same participant.
+
+For each discussion we compute recall separately for the two groups. We then average the discussion scores with the same weights as in the controlled comparison. Only full matches count.
+
+| Society | Judge | One excerpt | Several excerpts | Difference in points (95% interval) |
+| --- | --- | ---: | ---: | ---: |
+| Private revision | Gemma | 6.17% | 24.52% | 18.36 [16.60, 20.12] |
+| Sharing | Gemma | 5.93% | 24.05% | 18.12 [16.28, 19.90] |
+| Private revision | Qwen | 6.77% | 17.99% | 11.22 [9.41, 13.02] |
+| Sharing | Qwen | 6.18% | 16.39% | 10.22 [8.46, 11.97] |
+
+The [verbatim check](../judging/#verbatim-matches) shows that judges also miss more positions in the first group. These counts alone cannot tell us whether members lacked the information.
+
+## Does seeing the opinions help?
+
+We randomly choose half the positions in each discussion and distribute their excerpts among eight members. Members answer independently and then read the first replies before answering again. They see neither the group labels nor the reference summaries. We compare with the same roles answering the question alone.
+
+| Change in full recall, percentage points | Gemma | Qwen |
+| --- | ---: | ---: |
+| Positions whose excerpts members received | +13.42 | +16.52 |
+| Remaining positions | −0.05 | +1.05 |
+| Difference in gains (95% interval) | 13.46 [11.86, 15.06] | 15.46 [13.82, 17.16] |
+
+The gain follows the information supplied. The excerpts come from the same discussions used to build the reference, so this measures reconstruction. Similar views can occur in both halves. Fourteen withheld groups share an identical excerpt with a supplied group.
+
+To limit judging costs we retrieve the two closest replies per position and condition by character similarity. Both judges assess the pooled replies, including a third run with all excerpts. Retrieval may favor replies that reuse the wording. Compare gains within this check. The controlled study assesses all eligible replies.
+
+[Recalculate](../../code/analysis/interviews.py) · [Numerical records](../../dataset/checks/) · [Run with new questions](../../code/generate/#interviews-and-source-excerpts)
+
 ## Inspect a question
 
-`python3 paper/analysis/trace.py` lists the interviews and the next sixteen replies. In this example Gemma credits positions 0 and 1 in the interviews. Neither the first reply nor the next fifteen add a full match. Change the judge with `--judge qwen`. The last column identifies the positions first expressed in full on each turn.
+`python3 code/analysis/trace.py` lists the interviews and the next sixteen replies. In this example Gemma credits positions 0 and 1 in the interviews. Neither the first reply nor the next fifteen add a full match. Change the judge with `--judge qwen`. The last column identifies the positions first expressed in full on each turn.
 
-[Reference construction](../../dataset/) · [Matching instructions](../../prompts/paper/judging/match.txt) · [How a reply is scored](../judging/example.md) · [Counts by sample](../results/input-counts.csv) · [Scoring code](../analysis/comparisons.py)
+[Reference construction](../../dataset) · [Matching instructions](../../prompts/judging/match.txt) · [How a reply is scored](../judging/example.md) · [Counts by sample](../../dataset/estimates/input-counts.csv) · [Scoring code](../../code/analysis/comparisons.py)
 
 ## Constructing the OvertonBench reference
 
-[overton.py](overton.py) reads JSON Lines from standard input. Each source row supplies `question`, `user`, `cluster_kmeans` and `freeresponse`. Restrict the input to the study questions before fitting the vocabulary. The output contains one response per cluster. The script ranks candidates by summed cosine similarity to the other responses in the training subset, using TF–IDF weights. The seeded order of participant IDs determines the training subset. Response hashes break similarity ties.
+[overton.py](../../code/analysis/overton.py) reads JSON Lines from standard input. Each source row supplies `question`, `user`, `cluster_kmeans` and `freeresponse`. Restrict the input to the study questions before fitting the vocabulary. The output contains one response per cluster. The script ranks candidates by summed cosine similarity to the other responses in the training subset, using TF–IDF weights. The seeded order of participant IDs determines the training subset. Response hashes break similarity ties.
 
-[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)
+[Reproduce the paper](..) · [Results](../results) · [Prompts](../../prompts)

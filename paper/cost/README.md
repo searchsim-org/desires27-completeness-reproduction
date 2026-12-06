@@ -1,6 +1,6 @@
 # How much of the gain comes from generating more text?
 
-At 84,000 tokens, members who read peer replies contribute about eight fewer replies. The [paired estimates](../results/#paired-differences) also compare the first sixteen replies from each society.
+At 84,000 tokens, members who read peer replies contribute about eight fewer replies. The [paired estimates](../results#paired-differences) also compare the first sixteen replies from each society.
 
 The [turn counts and token use](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) show how many positions each method adds as expenditure increases. The [individual calls](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) separate input and output tokens.
 
@@ -18,8 +18,8 @@ A reply that crosses the allowance stays in the generation record. It earns no c
 
 At 84,000 tokens, members with access to later peer replies contributed 29.6 replies on average. Private continuation yielded 37.2. The fixed-turn comparison removes this difference in opportunities and allows expenditure to vary.
 
-[Recorded expenditure](../results/study-checked.json) · [Paired estimates](../results/#paired-differences) · [Earlier stopping rules](../analysis/comparisons.py) · [Controlled stopping rules](../analysis/controlled.py)
+[Recorded expenditure](../../dataset/estimates/study-checked.json) · [Paired estimates](../results#paired-differences) · [Earlier stopping rules](../../code/analysis/comparisons.py) · [Controlled stopping rules](../../code/analysis/controlled.py)
 
-`python3 paper/analysis/trace.py --limit high` shows cumulative expenditure for one discussion. Compare `--method no-access`. The [controlled records](../../dataset/records/controlled/) give each call's input and output counts. The lists under `prefixes` identify the replies credited at each allowance.
+`python3 code/analysis/trace.py --limit high` shows cumulative expenditure for one discussion. Compare `--method no-access`. The [controlled records](../../dataset/records/controlled) give each call's input and output counts. The lists under `prefixes` identify the replies credited at each allowance.
 
-[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)
+[Reproduce the paper](..) · [Results](../results) · [Prompts](../../prompts)

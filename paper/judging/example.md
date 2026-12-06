@@ -12,16 +12,16 @@ The reply goes on to discuss signature requirements, expenses and public visibil
 
 | Field | Value |
 | --- | --- |
-| Sample | [Balanced WildSCOPE](../../dataset/records/balanced/) |
+| Sample | [Balanced WildSCOPE](../../dataset/records/balanced) |
 | Question ID | `6a4221038f76d3d8503eebcfd6805ca1ba4b60d319475ec1fc8d81b19a41ecf0` |
 | Call | `explore-qwen38-27b-0-5` |
 | Answer | `015a444054f4b69510ee` |
 | Reference | `0` |
 | Both judgments | `[2,1,7]` |
 
-The [single-agent prompt](../../prompts/paper/generation/individual.txt) includes roles and earlier replies. The [matching prompt](../../prompts/paper/judging/match.txt) specifies which details must appear. The [public tables](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) link replies, reference positions and cited passages by ID. Some text is withheld.
+The [single-agent prompt](../../prompts/generation/individual.txt) includes roles and earlier replies. The [matching prompt](../../prompts/judging/match.txt) specifies which details must appear. The [public tables](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) link replies, reference positions and cited passages by ID. Some text is withheld.
 
-`python3 paper/analysis/inspect_case.py --answer 015a444054f4b69510ee` prints the saved decisions. Omit the answer filter to compare all scored replies for the same position. Add `--additional` to inspect the separate candidate groups for this discussion.
+`python3 code/analysis/inspect_case.py --answer 015a444054f4b69510ee` prints the saved decisions. Omit the answer filter to compare all scored replies for the same position. Add `--additional` to inspect the separate candidate groups for this discussion.
 
 ## The same question under two ways of choosing speakers
 

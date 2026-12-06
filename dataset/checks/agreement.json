@@ -1,0 +1,301 @@
+{
+  "references": 6,
+  "discussions": 6,
+  "addition_support": [
+    [
+      "full",
+      "full"
+    ],
+    [
+      "full",
+      "full"
+    ]
+  ],
+  "comparisons": {
+    "A_B": {
+      "total": 18,
+      "exact": 12,
+      "resolved": 17,
+      "agree": 12,
+      "kappa": 0.469,
+      "full_agree": 16,
+      "both_full": 1,
+      "either_full": 2,
+      "counts": {
+        "absent/absent": 8,
+        "absent/partial": 3,
+        "partial/absent": 1,
+        "partial/partial": 3,
+        "full/partial": 1,
+        "unclear/absent": 1,
+        "full/full": 1
+      }
+    },
+    "A_gemma": {
+      "total": 18,
+      "exact": 11,
+      "resolved": 17,
+      "agree": 11,
+      "kappa": 0.277,
+      "full_agree": 13,
+      "both_full": 0,
+      "either_full": 4,
+      "counts": {
+        "absent/absent": 10,
+        "absent/full": 1,
+        "partial/absent": 2,
+        "partial/partial": 1,
+        "full/partial": 2,
+        "unclear/partial": 1,
+        "partial/full": 1
+      }
+    },
+    "A_revised_gemma": {
+      "total": 18,
+      "exact": 9,
+      "resolved": 17,
+      "agree": 9,
+      "kappa": 0.244,
+      "full_agree": 13,
+      "both_full": 1,
+      "either_full": 5,
+      "counts": {
+        "absent/absent": 6,
+        "absent/partial": 3,
+        "partial/absent": 1,
+        "partial/partial": 2,
+        "full/partial": 1,
+        "partial/full": 1,
+        "absent/full": 2,
+        "unclear/absent": 1,
+        "full/full": 1
+      }
+    },
+    "A_qwen": {
+      "total": 18,
+      "exact": 10,
+      "resolved": 17,
+      "agree": 10,
+      "kappa": 0.292,
+      "full_agree": 14,
+      "both_full": 2,
+      "either_full": 5,
+      "counts": {
+        "absent/absent": 7,
+        "absent/partial": 2,
+        "partial/absent": 2,
+        "partial/full": 1,
+        "full/full": 2,
+        "absent/full": 2,
+        "partial/partial": 1,
+        "unclear/partial": 1
+      }
+    },
+    "A_revised_qwen": {
+      "total": 18,
+      "exact": 10,
+      "resolved": 17,
+      "agree": 10,
+      "kappa": 0.339,
+      "full_agree": 13,
+      "both_full": 1,
+      "either_full": 5,
+      "counts": {
+        "absent/absent": 6,
+        "absent/full": 3,
+        "partial/absent": 1,
+        "partial/partial": 3,
+        "full/partial": 1,
+        "absent/partial": 2,
+        "unclear/absent": 1,
+        "full/full": 1
+      }
+    },
+    "B_gemma": {
+      "total": 18,
+      "exact": 11,
+      "resolved": 18,
+      "agree": 11,
+      "kappa": 0.276,
+      "full_agree": 15,
+      "both_full": 0,
+      "either_full": 3,
+      "counts": {
+        "absent/absent": 9,
+        "partial/full": 2,
+        "partial/partial": 2,
+        "partial/absent": 3,
+        "absent/partial": 1,
+        "full/partial": 1
+      }
+    },
+    "B_revised_gemma": {
+      "total": 18,
+      "exact": 13,
+      "resolved": 18,
+      "agree": 13,
+      "kappa": 0.545,
+      "full_agree": 15,
+      "both_full": 1,
+      "either_full": 4,
+      "counts": {
+        "absent/absent": 8,
+        "partial/partial": 4,
+        "absent/partial": 2,
+        "partial/full": 3,
+        "full/full": 1
+      }
+    },
+    "B_qwen": {
+      "total": 18,
+      "exact": 10,
+      "resolved": 18,
+      "agree": 10,
+      "kappa": 0.284,
+      "full_agree": 14,
+      "both_full": 1,
+      "either_full": 5,
+      "counts": {
+        "absent/absent": 7,
+        "partial/absent": 2,
+        "absent/partial": 2,
+        "partial/full": 3,
+        "absent/full": 1,
+        "partial/partial": 2,
+        "full/full": 1
+      }
+    },
+    "B_revised_qwen": {
+      "total": 18,
+      "exact": 15,
+      "resolved": 18,
+      "agree": 15,
+      "kappa": 0.727,
+      "full_agree": 15,
+      "both_full": 1,
+      "either_full": 4,
+      "counts": {
+        "absent/absent": 8,
+        "partial/full": 1,
+        "absent/full": 2,
+        "partial/partial": 6,
+        "full/full": 1
+      }
+    },
+    "gemma_revised_gemma": {
+      "total": 18,
+      "exact": 9,
+      "resolved": 18,
+      "agree": 9,
+      "kappa": 0.173,
+      "full_agree": 12,
+      "both_full": 0,
+      "either_full": 6,
+      "counts": {
+        "absent/absent": 7,
+        "full/partial": 2,
+        "absent/partial": 2,
+        "partial/partial": 2,
+        "absent/full": 3,
+        "partial/absent": 1,
+        "partial/full": 1
+      }
+    },
+    "gemma_qwen": {
+      "total": 18,
+      "exact": 8,
+      "resolved": 18,
+      "agree": 8,
+      "kappa": 0.053,
+      "full_agree": 11,
+      "both_full": 0,
+      "either_full": 7,
+      "counts": {
+        "absent/absent": 7,
+        "full/absent": 2,
+        "absent/partial": 3,
+        "partial/full": 3,
+        "absent/full": 2,
+        "partial/partial": 1
+      }
+    },
+    "gemma_revised_qwen": {
+      "total": 18,
+      "exact": 10,
+      "resolved": 18,
+      "agree": 10,
+      "kappa": 0.265,
+      "full_agree": 14,
+      "both_full": 1,
+      "either_full": 5,
+      "counts": {
+        "absent/absent": 7,
+        "full/full": 1,
+        "absent/full": 2,
+        "partial/partial": 2,
+        "absent/partial": 3,
+        "partial/absent": 1,
+        "full/partial": 1,
+        "partial/full": 1
+      }
+    },
+    "revised_gemma_qwen": {
+      "total": 18,
+      "exact": 9,
+      "resolved": 18,
+      "agree": 9,
+      "kappa": 0.221,
+      "full_agree": 13,
+      "both_full": 2,
+      "either_full": 7,
+      "counts": {
+        "absent/absent": 6,
+        "partial/absent": 3,
+        "partial/partial": 1,
+        "partial/full": 2,
+        "absent/full": 1,
+        "full/partial": 2,
+        "full/full": 2,
+        "absent/partial": 1
+      }
+    },
+    "revised_gemma_revised_qwen": {
+      "total": 18,
+      "exact": 12,
+      "resolved": 18,
+      "agree": 12,
+      "kappa": 0.481,
+      "full_agree": 12,
+      "both_full": 1,
+      "either_full": 7,
+      "counts": {
+        "absent/absent": 8,
+        "partial/full": 3,
+        "partial/partial": 3,
+        "full/partial": 3,
+        "full/full": 1
+      }
+    },
+    "qwen_revised_qwen": {
+      "total": 18,
+      "exact": 9,
+      "resolved": 18,
+      "agree": 9,
+      "kappa": 0.221,
+      "full_agree": 11,
+      "both_full": 1,
+      "either_full": 8,
+      "counts": {
+        "absent/absent": 6,
+        "absent/full": 2,
+        "partial/full": 1,
+        "full/partial": 3,
+        "full/absent": 1,
+        "partial/partial": 2,
+        "partial/absent": 1,
+        "absent/partial": 1,
+        "full/full": 1
+      }
+    }
+  }
+}

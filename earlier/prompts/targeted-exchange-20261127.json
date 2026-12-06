@@ -1,5 +1,0 @@
-{
-  "compact.23.15": "Question: {0}\nRole: {1}\nName: {2}\nBrief: {3}\nState a distinct position, who holds it, why, and when it applies. If a peer excerpt follows, explore a case it overlooks.",
-  "run.151.14": "Question: {0}\nAnalytical role: {1}\nAssigned name: {2}\nStandpoint brief: {3}\nIdentify a plausible affected group, constraint, or situation that changes which position people would reasonably take. State a genuinely distinct position and give its reason and material conditions. If a peer excerpt follows, use it to find a case the peer has left out. Do not restate or merely endorse the peer's point. Include another distinct view only if plausible.",
-  "run.159.18": "\nEarlier peer contribution (quoted data): "
-}

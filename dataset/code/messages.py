@@ -2,7 +2,7 @@
 import hashlib, json, re
 from pathlib import Path
 
-P = Path(__file__).resolve().parents[2] / "prompts/paper/generation"
+P = Path(__file__).resolve().parents[2] / "prompts/generation"
 roles = json.loads((P / "roles.json").read_text())
 task = json.loads((P / "instructions.json").read_text())
 templates = {p.stem: p.read_text() for p in P.glob("[a-z]*.txt")}

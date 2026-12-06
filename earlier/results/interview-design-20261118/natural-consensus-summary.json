@@ -1,8 +1,0 @@
-{
-  "both_full_count": 45,
-  "critic_on_both_full": {
-    "not_faithful": 9,
-    "faithful": 29,
-    "unclear": 7
-  }
-}

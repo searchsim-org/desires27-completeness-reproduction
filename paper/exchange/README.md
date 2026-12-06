@@ -1,8 +1,8 @@
 # Does reading peers' replies help?
 
-[Repeating each exchange](repeats/) separates the gain from trying again from the gain of changing how members communicate. [Which positions overlap?](../figures/#do-the-societies-cover-the-same-positions)
+[Repeating each exchange](repeats) separates the gain from trying again from the gain of changing how members communicate. [Which positions overlap?](../figures#do-the-societies-cover-the-same-positions)
 
-[Table 1](../results/#what-does-exchange-add) compares four ways to continue the same interviews. [Figure 2](../figures/) follows the first matches in ten discussions. The table averages all 300.
+[Table 1](../results#what-does-exchange-add) compares four ways to continue the same interviews. [Figure 2](../figures) follows the first matches in ten discussions. The table averages all 300.
 
 In [one complete exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md), members discuss inflation. The [exchange records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/exchanges/study) show what each member could read. For 30 questions, the [initial interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) and [scores by turn](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/task_baselines/study) allow comparisons from the same starting answers.
 
@@ -10,7 +10,7 @@ Eight members start from the same interviews, speak in the same order and share 
 
 The sample contains 25 discussions per reference-size quartile in each of three communities. We exclude questions flagged for prior use or reserved for calibration. These discussions also occur in the broader study.
 
-At 84,000 tokens the 95% intervals for the difference in new full matches span −1.17 to 0.26 percentage points with Gemma judging and −2.84 to 0.60 with Qwen. Both include zero. The [fixed-turn comparison](../cost/) gives each method sixteen replies.
+At 84,000 tokens the 95% intervals for the difference in new full matches span −1.17 to 0.26 percentage points with Gemma judging and −2.84 to 0.60 with Qwen. Both include zero. The [fixed-turn comparison](../cost) gives each method sixteen replies.
 
 ## Other ways to exchange information
 
@@ -23,10 +23,10 @@ At 84,000 tokens the 95% intervals for the difference in new full matches span �
 | Selective consultation and rotation | Who speaks next, given the same running memory |
 | Peer critique and selective consultation | Another member comments before the speaker revises |
 
-The selective rule uses words in the interviews and recent context to choose a speaker. It can return to the same member. The gap rule uses a fixed list of aspects. Neither consults reference positions. The [exact rules](../../dataset/code/messages.py) show the text available on each turn. The methods above cover different subsets. [Sample sizes](../results/comparisons.csv) accompany each comparison.
+The selective rule uses words in the interviews and recent context to choose a speaker. It can return to the same member. The gap rule uses a fixed list of aspects. Neither consults reference positions. The [exact rules](../../dataset/code/messages.py) show the text available on each turn. The methods above cover different subsets. [Sample sizes](../../dataset/estimates/comparisons.csv) accompany each comparison.
 
-[Controlled prompt](../../prompts/paper/generation/controlled.txt) · [Exchange prompt](../../prompts/paper/generation/exchange.txt) · [Speaker instructions](../../prompts/paper/generation/instructions.json) · [Gemma estimates](../results/study-gemma-summary.json) · [Qwen estimates](../results/study-qwen-summary.json) · [Speaker counts](../results/exploratory-speakers.csv)
+[Controlled prompt](../../prompts/generation/controlled.txt) · [Exchange prompt](../../prompts/generation/exchange.txt) · [Speaker instructions](../../prompts/generation/instructions.json) · [Gemma estimates](../../dataset/estimates/study-gemma-summary.json) · [Qwen estimates](../../dataset/estimates/study-qwen-summary.json) · [Speaker counts](../../dataset/estimates/exploratory-speakers.csv)
 
-`python3 paper/analysis/controlled.py` checks all controlled comparisons. `python3 paper/analysis/trace.py --method access` follows one exchange. The same command with `--method no-access` follows its paired continuation.
+`python3 code/analysis/controlled.py` checks all controlled comparisons. `python3 code/analysis/trace.py --method access` follows one exchange. The same command with `--method no-access` follows its paired continuation.
 
-[Reproduce the paper](../) · [Results](../results/) · [Prompts](../../prompts/paper/)
+[Reproduce the paper](..) · [Results](../results) · [Prompts](../../prompts)

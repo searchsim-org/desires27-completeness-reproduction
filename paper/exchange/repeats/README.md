@@ -9,7 +9,7 @@ After private revision, we can ask the same members to answer again privately or
 | Sharing | Private | 1.71 | 2.75–2.91 |
 | Sharing | Sharing | 1.42 | 2.06–2.23 |
 
-[How members exchange replies](../) · [Judging instructions](../../../prompts/paper/judging/match.txt) · [Counts by discussion](fixed16.csv.gz)
+[How members exchange replies](..) · [Judging instructions](../../../prompts/judging/match.txt) · [Counts by discussion](../../../dataset/repeats/fixed16.csv.gz)
 
 Eight members receive the same interviews and take turns in the same order. With private revision, members can consult their own replies. With sharing, they can also read the four most recent replies from other members.
 
@@ -35,11 +35,11 @@ At 84,000 tokens per exchange, both judges favor a private second attempt. Entri
 | Sharing | Gemma | 0.79–0.82 | 0.33–1.31 |
 | Sharing | Qwen | 1.26–1.73 | 0.65–2.37 |
 
-[Counts at 84,000 tokens](high.csv.gz). The two attempts use about 148,000 tokens together when we count the common start once. In the code, the private-first rows reverse the sign of `PS_minus_PP`. The sharing-first rows use `SP_minus_SS` directly.
+[Counts at 84,000 tokens](../../../dataset/repeats/high.csv.gz). The two attempts use about 148,000 tokens together when we count the common start once. In the code, the private-first rows reverse the sign of `PS_minus_PP`. The sharing-first rows use `SP_minus_SS` directly.
 
 ## Reproduce the estimates
 
-`python3 reconstruct.py` prints recall, paired differences, confidence intervals and mean token use. NumPy is the only dependency. The compressed CSV files contain counts for each discussion. No model access is needed.
+`python3 code/analysis/repeats.py` prints recall, paired differences, confidence intervals and mean token use. NumPy is the only dependency. The compressed CSV files contain counts for each discussion. No model access is needed.
 
 - `fixed16` allows 16 replies in each exchange, including the common first reply.
 - `matched` retains complete replies up to the lowest expenditure across the four 16-reply exchanges in a discussion.
