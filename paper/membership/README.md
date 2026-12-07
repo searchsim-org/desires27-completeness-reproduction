@@ -1,5 +1,7 @@
 # Why use several agents?
 
+[Does choosing complementary members help?](../selection/) compares both groups before and after exchange.
+
 [Figure 1](../figures) shows how recall changes as we pool more independent answers. [Recall by group size and comparison with one agent](../results#how-much-does-pooling-add).
 
 The [interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) give the roles, models and initial answers for 30 questions. The [call records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) and [answer order](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/sequences/study) cover the larger membership comparisons.

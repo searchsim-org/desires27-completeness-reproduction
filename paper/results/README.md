@@ -38,7 +38,7 @@ On the questions in Figure 1, one agent receives all 16 roles. It sees no interv
 
 ## What does exchange add?
 
-Table 1 uses a second sample of 300 WildSCOPE discussions. All methods start from the same eight interviews, drawn at random with four members per model family. The 84,000 tokens include all 32 interviews. In discussion, members can read the four latest peer replies. Under private revision, they can revisit only their own later replies.
+Table 1 uses a second sample of 300 WildSCOPE discussions. The rows below compare methods starting from the same eight randomly drawn interviews. The [selection comparison](../selection/) gives the other rows of Table 1 and tests whether choosing members changes what discussion adds. The 84,000 tokens include all 32 interviews. In discussion, members can read the four latest peer replies. Under private revision, they can revisit only their own later replies.
 
 Mean full recall (%) includes the interviews and all subsequent replies within the allowance.
 

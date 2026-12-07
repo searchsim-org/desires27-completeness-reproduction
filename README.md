@@ -14,6 +14,7 @@ How much of the range of human perspectives can a society recover? We measure re
 | [Which perspectives do members miss?](paper/reference/) | Perspectives represented by a single excerpt are particularly easy to miss. |
 | [Why use several agents?](paper/membership/) | Independent answers cover more than one agent considering the same roles over successive turns. Gains diminish with group size. |
 | [Can we choose complementary members?](paper/membership/#choosing-eight-members) | Choosing complementary interviews yields little gain over random groups of similar answer length. |
+| [Does choosing complementary members help?](paper/selection/) | Selection changes recall by less than half a percentage point before and after discussion. |
 | [Does reading peer replies help?](paper/exchange/) | Members recover different perspectives. [Repeating private revision](paper/exchange/repeats/) also uncovers overlooked perspectives. |
 | [How much does the allowance matter?](paper/cost/) | Reading peer replies leaves room for fewer replies at the same cost. |
 | [Do the findings carry over?](paper/transfer/) | The consultation comparison spans three model families and two collections. |

@@ -1,5 +1,7 @@
 # Does reading peers' replies help?
 
+[Does choosing complementary members help?](../selection/) compares both groups before and after exchange.
+
 [What members learn from peers](#which-positions-do-members-pick-up-from-peers)
 
 [Repeating each exchange](repeats) separates the gain from trying again from the gain of changing how members communicate. [Which perspectives overlap?](../figures#do-the-societies-cover-the-same-positions)

@@ -10,19 +10,22 @@
 
 Each human perspective stays in the same place across panels. A circle marks the first full match. A diamond marks the first partial match if no later reply expresses the whole perspective. Orange triangles mark additional perspectives that both judges group alike and trace to the same reply. Turn zero covers the interviews.
 
-[Qwen judgments](../../dataset/maps/map.csv) · [Gemma judgments](../../dataset/maps/map-gemma.csv) · [Full comparison](../exchange)
+[Figure 2 counts](../selection/) · [Both judges and all four panels](../../dataset/selection/map.csv)
 
-The map shows 337 human perspectives and 53 candidate additions across ten discussions. For each community with complete public evidence, we take the first five eligible discussion IDs. The map illustrates individual matches. Table 1 covers all 300 discussions.
-
-In the CSVs, `r` identifies a human perspective and `a` an addition. The ID belongs to the question. For additions it identifies Gemma's representative. The symbols `o`, `D` and `^` denote full, partial and additional perspectives. A blank symbol leaves the perspective unmarked.
+The maps show 337 reference perspectives from ten discussions. Each group starts from its own interviews. The [full comparison](../selection/) covers 300 discussions.
 
 ## Reproduce
 
-The [plotting code](../../code/plots/plot.py) reads the saved estimates and coordinates. NumPy and Matplotlib suffice. The output goes to the ignored build directory.
+Run these commands from the repository root with NumPy, Matplotlib and LaTeX installed.
 
 ```sh
 python3 code/plots/plot.py
+python3 code/plots/selected_exchange.py
 ```
+
+The first command draws Figure 1 and the comparison with single agents. The second draws Figure 2 for each judge and writes the counts to `build/selection/`. The paper uses Qwen.
+
+## Comparison with single agents
 
 The [map reconstruction](../../code/plots/positions.py) takes the directory of [public Parquet tables](https://huggingface.co/datasets/searchsim/agent-society-completeness/tree/main/data) as its argument. It also uses DuckDB and scikit-learn.
 
