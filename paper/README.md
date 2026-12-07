@@ -42,6 +42,8 @@ The archive and controlled scripts write regenerated estimates to `build/`. The 
 
 ## Read the estimates
 
+[Recall](../dataset/estimates/recall.csv) and [additional perspectives](../dataset/estimates/additional.csv) give one estimate per method and the paired difference with its 95% confidence interval. `python3 code/analysis/tables.py` reproduces both files in `build/`.
+
 [comparisons.csv](../dataset/estimates/comparisons.csv) gives the first method minus the second. For recall, differences are percentage points. For additional perspectives they are counts per question. The tables use confirmed matches. Subtract `b_total_low` from `a_total_low` for the difference in recall. The two limits on the difference allow unclear judgments to count either way. The confidence interval also accounts for variation across questions. Empty fields do not apply. Check the paired count before comparing rows.
 
 WildSCOPE gives each community equal weight. The broader analysis averages repeats within question and resamples questions within the original groups 2,000 times. Its 95% intervals apply to individual comparisons. The controlled analysis weights the four reference size groups within each community and uses 10,000 paired resamples. Its main intervals account for the three comparisons with access to later replies within each judge. Agents and turns from the same question stay together.

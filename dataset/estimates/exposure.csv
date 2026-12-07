@@ -1,4 +1,4 @@
-family,scope,a,b,limit,questions,strata,a_tokens,a_words,a_replies,a_trace_ended,b_tokens,b_words,b_replies,b_trace_ended,both_published,relative_token_difference
+family,scope,a,b,limit,questions,sampling_groups,a_tokens,a_words,a_replies,a_trace_ended,b_tokens,b_words,b_replies,b_trace_ended,both_published,relative_token_difference
 Gemma-DeepSeek,shared,shared--selective,shared--deepseek-flash,11000,1178,3,24855.266218254965,478.38572486240326,4.936698516469701,0,24847.517629145364,478.0291048529042,4.9370128237364845,0,1,0.015700585636865202
 Gemma-DeepSeek,shared,shared--selective,shared--deepseek-flash,4000,1178,3,18209.360950465176,184.41571676026038,1.9038638839996647,0,18196.76777582209,184.88992261056632,1.918503618025871,0,1,0.0045626843131074575
 Gemma-DeepSeek,shared,shared--selective,shared--deepseek-flash,all-recorded,1178,3,27463.27647165647,575.9645321710949,5.936698516469701,1,27480.636856368565,575.8922834073702,5.9370128237364845,1,1,0.015960399353951542

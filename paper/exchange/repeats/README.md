@@ -28,7 +28,7 @@ Each pair receives credit once for every human reference perspective expressed a
 
 Each exchange has 84,000 tokens. The difference gives the gain in full recall from choosing private revision over discussion for the second exchange. The 95% confidence intervals account for unclear matches and variation across discussions.
 
-| First exchange | Judge | Difference (points) | 95% CI |
+| First exchange | Judge | Difference (percentage points) | 95% CI |
 | --- | --- | ---: | ---: |
 | Private revision | Gemma | 0.5 | [0.1, 0.9] |
 | Private revision | Qwen | 1.1 | [0.4, 2.0] |

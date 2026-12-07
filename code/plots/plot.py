@@ -68,20 +68,18 @@ def estimates(model, judge):
 
 
 def membership():
-    fig, ax = plt.subplots(figsize=(3.27, 1.75))
-    fig.subplots_adjust(left=0.15, right=0.98, bottom=0.23, top=0.97)
+    fig, ax = plt.subplots(figsize=(4.05, 2.03))
+    fig.subplots_adjust(left=0.13, right=0.985, bottom=0.20, top=0.97)
     x = np.array([1, 2, 4, 8, 16])
-    ax.set(xlim=(0.4, 20.9), ylim=(0, 17), xticks=x, yticks=[0, 4, 8, 12, 16])
+    ax.set(xlim=(0.4, 16.35), ylim=(0, 17), xticks=x, yticks=[0, 4, 8, 12, 16])
     ax.spines["bottom"].set_bounds(0.4, 16)
     ax.spines["left"].set_bounds(0, 16)
     ax.tick_params(length=2.2, pad=2, labelsize=8)
     for y in [4, 8, 12, 16]:
         ax.hlines(y, 0.4, 16, color="#dbe2e4", lw=0.45, zorder=0)
     for judge, color in [("gemma", teal), ("qwen", orange)]:
-        curves = []
         for model, marker in [("qwen38-27b", "s"), ("gemma4-31b-it", "o")]:
             lo, hi = estimates(model, judge)
-            curves.append(lo[-1])
             ax.fill_between(x, lo, hi, color=color, alpha=0.13, lw=0)
             ax.plot(
                 x,
@@ -96,14 +94,18 @@ def membership():
                 mfc="white" if marker == "s" else color,
             )
         ax.text(
-            16.65,
-            np.mean(curves),
-            judge.title(),
+            6.0 if judge == "gemma" else 8.1,
+            15.1 if judge == "gemma" else 5.2,
+            judge.title() + " judge",
+            ha="center",
             color=color,
             va="center",
-            fontsize=8.8,
+            fontsize=10,
         )
-    ax.set_ylabel(r"Full recall (%)", labelpad=4)
+    ax.set_ylabel(
+        r"Full recall (\%)" if mpl.rcParams["text.usetex"] else "Full recall (%)",
+        labelpad=4,
+    )
     ax.set_xlabel("Number of members", labelpad=3)
     ax.legend(
         [
@@ -112,9 +114,9 @@ def membership():
         ],
         ["Gemma answers", "Qwen answers"],
         loc="lower right",
-        bbox_to_anchor=(0.99, 0.015),
+        bbox_to_anchor=(0.995, 0.012),
         frameon=False,
-        fontsize=8,
+        fontsize=9.3,
         handlelength=1.9,
         handletextpad=0.5,
         labelspacing=0.28,

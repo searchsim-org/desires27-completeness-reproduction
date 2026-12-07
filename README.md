@@ -4,11 +4,13 @@ How much of the range of human perspectives can a society recover? We measure re
 
 [Read one discussion](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md) · [Browse the dataset](https://huggingface.co/datasets/searchsim/agent-society-completeness) · [Evaluate your own agents](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/evaluation/README.md)
 
+[Recall and paired differences](dataset/estimates/recall.csv) · [Additional perspectives](dataset/estimates/additional.csv) · [How to read the tables](dataset/estimates/)
+
 ## Findings
 
 | Question | Evidence |
 | --- | --- |
-| [How much do societies recover?](paper/results/#what-does-exchange-add) | Across 300 discussions, the judges credit eight-member societies with about 12–16% of the human reference in full. |
+| [How much do societies recover?](paper/results/#what-does-exchange-add) | Across 300 discussions, mean recall after discussion is 15.8% under Gemma and 11.7% under Qwen. |
 | [Which perspectives do members miss?](paper/reference/) | Perspectives represented by a single excerpt are particularly easy to miss. |
 | [Why use several agents?](paper/membership/) | Independent answers cover more than one agent considering the same roles over successive turns. Gains diminish with group size. |
 | [Can we choose complementary members?](paper/membership/#choosing-eight-members) | Choosing complementary interviews yields little gain over random groups of similar answer length. |

@@ -30,7 +30,7 @@ def measure(row):
     for judge in ("gemma", "qwen"):
         decisions = row[judge]
         hits = np.array(decisions["grades"]) == "full"
-        # A group covers a position if at least one of its members expressed it.
+        # A group covers a perspective if at least one of its members expressed it.
         positions = hits.astype(int) @ (1 << np.arange(16))
         covered = (MASKS[:, None] & positions) != 0
         retains &= (covered == hits.any(axis=1)).all(axis=1)
@@ -74,11 +74,11 @@ def measure(row):
 
 def weights(rows):
     rng = np.random.default_rng(761)
-    strata = {}
+    sampling_groups = {}
     for i, row in enumerate(rows):
-        strata.setdefault((row["community"], row["quartile"]), []).append(i)
+        sampling_groups.setdefault((row["community"], row["quartile"]), []).append(i)
     draws = np.ones((5001, len(rows)))
-    for ids in strata.values():
+    for ids in sampling_groups.values():
         draws[1:, ids] = rng.multinomial(len(ids), [1 / len(ids)] * len(ids), size=5000)
     draws *= np.array([r["weight"] for r in rows])
     for community in sorted({r["community"] for r in rows}):

@@ -43,12 +43,12 @@ For 2,750 perspectives, at least one member received a supporting excerpt in the
 
 | Gain from sharing, in percentage points | Gemma | Qwen |
 | --- | ---: | ---: |
-| Already expressed in the first round | 4.04 | 3.68 |
-| Missing in the first round | 1.24 | 0.95 |
-| Either | 5.28 | 4.62 |
+| Already expressed in the first round | 4.0 | 3.7 |
+| Missing in the first round | 1.2 | 0.9 |
+| Either | 5.3 | 4.6 |
 
-The two rows use the same denominator. Values differ slightly from their sum through rounding. They describe what members without an excerpt recover. A perspective already expressed by anyone adds nothing to society recall.
+Both rows use all 2,750 perspectives as the denominator. We round after adding the two gains. They describe what members without an excerpt recover. A perspective already expressed by anyone adds nothing to society recall.
 
-Across all 7,625 reference perspectives, we also check the two closest replies per round from any member. The change in mean society recall is −0.38 points under Gemma and −0.57 under Qwen. Both 95% intervals include zero. This comparison fixes the number of replies. Reading peers’ replies costs additional input tokens.
+Across all 7,625 reference perspectives, we also check the two closest replies per round from any member. The change in mean society recall is −0.4 percentage points under Gemma (95% CI [−0.9, 0.2]) and −0.6 under Qwen (95% CI [−1.2, 0.1]). This comparison fixes the number of replies. Reading peers’ replies costs additional input tokens.
 
 [Estimates and paired intervals](../../dataset/estimates/sharing.csv) give the weighted differences for all eligible perspectives (`gain_peer_recall`), those already expressed (`gain_peer_repeat_recall`), those missing (`gain_peer_new_recall`) and the whole society (`gain_added`). The first three weight eligible perspectives by discussion sampling weight. The last averages discussion scores.

@@ -235,7 +235,9 @@ dataset_info:
   - name: passage
     dtype: string
 ---
-# Measuring Completeness in Agent Societies
+# Restricted text archive
+
+This inventory describes the restricted files. The [public tables](https://huggingface.co/datasets/searchsim/agent-society-completeness) include [recall](estimates/recall.csv) and [additional perspectives](estimates/additional.csv).
 
 The collection follows 1,178 WildSCOPE discussions and 55 OvertonBench questions. Each reply links to the perspectives it addresses, the earlier replies the speaker could read and the passages the judges cited. Separate tables cover perspectives proposed beyond the human reference.
 

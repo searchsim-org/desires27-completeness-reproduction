@@ -22,7 +22,7 @@ An excerpt is a passage from the original discussion used to construct a referen
 
 For each discussion we compute recall separately for the two groups. We then average the discussion scores with the same weights as in the controlled comparison. Only full matches count.
 
-| Method | Judge | One excerpt (%) | Several excerpts (%) | Difference (points) | 95% CI |
+| Method | Judge | One excerpt (%) | Several excerpts (%) | Difference (percentage points) | 95% CI |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Private revision | Gemma | 6.2 | 24.5 | 18.4 | [16.6, 20.1] |
 | Discussion | Gemma | 5.9 | 24.0 | 18.1 | [16.3, 19.9] |
@@ -35,7 +35,7 @@ Several excerpts can come from one participant. The comparison describes how muc
 
 We randomly choose half the perspectives in each discussion and distribute their excerpts among eight members. Members answer independently and then read the first replies before answering again. They see neither the group labels nor the reference summaries. We compare with the same roles answering the question alone.
 
-| Judge | Gain with excerpts (points) | Gain for remaining perspectives (points) | Difference (points) | 95% CI |
+| Judge | Gain with excerpts (percentage points) | Gain for remaining perspectives (percentage points) | Difference (percentage points) | 95% CI |
 | --- | ---: | ---: | ---: | ---: |
 | Gemma | 13.4 | 0.0 | 13.5 | [11.9, 15.1] |
 | Qwen | 16.5 | 1.1 | 15.5 | [13.8, 17.2] |

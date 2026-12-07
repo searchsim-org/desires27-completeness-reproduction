@@ -6,6 +6,8 @@
 
 We calculate differences in recall in **percentage points** before rounding. The 95% confidence intervals (CI) for recall account for variation across questions and allow unclear matches to count either way.
 
+[Download recall](../../dataset/estimates/recall.csv) · [Download additional counts](../../dataset/estimates/additional.csv) · [Column definitions](../../dataset/estimates/)
+
 ## How much does pooling add?
 
 Figure 1 shows mean recall (%) as we pool more independent answers across 300 WildSCOPE discussions. The columns give the number of members.
@@ -21,9 +23,9 @@ Figure 1 shows mean recall (%) as we pool more independent answers across 300 Wi
 
 ### Could one agent cover as much?
 
-One agent receives all 16 roles. At comparable token use, a single long reply costs about as much as three independent answers. Answering across turns costs about as much as sixteen. Positive differences favor pooling.
+On the questions in Figure 1, one agent receives all 16 roles. It sees no interviews. The single agents in Table 1 start from eight interviews on a second sample. At comparable token use, a single long reply costs about as much as three independent answers. Answering across turns costs about as much as sixteen. Positive differences favor pooling.
 
-| Model | Judge | One agent | Pooled recall (%) | One agent (%) | Difference (points) | 95% CI |
+| Model | Judge | One agent | Pooled recall (%) | One agent (%) | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Gemma | Gemma | Several replies | 15.3 | 7.3 | 8.0 | [7.0, 8.9] |
 | Gemma | Qwen | Several replies | 10.6 | 4.1 | 6.4 | [4.7, 9.1] |
@@ -40,7 +42,7 @@ Table 1 uses a second sample of 300 WildSCOPE discussions. All methods start fro
 
 Mean full recall (%) includes the interviews and all subsequent replies within the allowance.
 
-| Method | Gemma judge | Qwen judge |
+| Method | Gemma recall (%) | Qwen recall (%) |
 | --- | ---: | ---: |
 | Interviews only | 12.7 | 6.6 |
 | Private revision | 16.3 | 12.8 |
@@ -51,7 +53,7 @@ Mean full recall (%) includes the interviews and all subsequent replies within t
 <details>
 <summary>Replies, gain since the interviews and recall including partial matches</summary>
 
-| Method | Judge | Mean replies | Gain (points) | Full or partial recall (%) |
+| Method | Judge | Mean replies | Gain (percentage points) | Full or partial recall (%) |
 | --- | --- | ---: | ---: | ---: |
 | Private revision | Gemma | 37.2 | 3.6 | 21.3 |
 | Private revision | Qwen | 37.2 | 6.2 | 39.1 |
@@ -70,7 +72,7 @@ Mean full recall (%) includes the interviews and all subsequent replies within t
 
 How much does discussion add over private revision or one agent? Positive values favor discussion. At 84,000 tokens, private revision allows more replies. The last comparison gives both societies two replies per member.
 
-| Allowance | Discussion compared with | Judge | Difference (points) | 95% CI |
+| Allowance | Discussion compared with | Judge | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: |
 | 84,000 tokens | Private revision | Gemma | −0.5 | [−1.2, 0.3] |
 | 84,000 tokens | Private revision | Qwen | −1.1 | [−2.8, 0.6] |
@@ -109,7 +111,7 @@ These comparisons use the 300 discussions in Figure 1. We vary the role descript
 <details>
 <summary>Roles and model families</summary>
 
-| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (points) | 95% CI |
+| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Gemma roles and names | Gemma roles | Gemma | 13.7 | 13.4 | 0.3 | [−0.4, 1.0] |
 | Gemma roles and names | Gemma roles | Qwen | 8.5 | 8.1 | 0.4 | [−1.3, 2.0] |
@@ -133,7 +135,7 @@ These comparisons use the 300 discussions in Figure 1. We vary the role descript
 <details>
 <summary>Choosing members from interviews</summary>
 
-| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (points) | 95% CI |
+| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Most new words | Largest vocabulary | Gemma | 10.5 | 12.0 | −1.5 | [−2.0, −1.0] |
 | Most new words | Largest vocabulary | Qwen | 5.6 | 6.6 | −1.0 | [−1.8, −0.2] |
@@ -147,7 +149,7 @@ These comparisons use the 300 discussions in Figure 1. We vary the role descript
 <details>
 <summary>Discussion, facilitation and moderation</summary>
 
-| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (points) | 95% CI |
+| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Ordinary discussion (most new words) | Private revision (most new words) | Gemma | 13.0 | 14.1 | −1.1 | [−1.7, −0.5] |
 | Ordinary discussion (most new words) | Private revision (most new words) | Qwen | 9.4 | 10.4 | −1.1 | [−2.6, 0.8] |
@@ -171,7 +173,7 @@ We compare methods at 11,000 further tokens. Both WildSCOPE comparisons cover 1,
 <details>
 <summary>WildSCOPE, Gemma and Qwen</summary>
 
-| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (points) | 95% CI |
+| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Peer critique | Selective consultation | Gemma | 12.5 | 11.5 | 1.0 | [0.7, 1.3] |
 | Peer critique | Selective consultation | Qwen | 8.1 | 6.9 | 1.1 | [0.5, 1.7] |
@@ -187,7 +189,7 @@ We compare methods at 11,000 further tokens. Both WildSCOPE comparisons cover 1,
 <details>
 <summary>WildSCOPE, Gemma and DeepSeek</summary>
 
-| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (points) | 95% CI |
+| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Selective consultation | One DeepSeek agent | Gemma | 11.2 | 11.5 | −0.3 | [−0.5, −0.1] |
 | Selective consultation | One DeepSeek agent | Qwen | 7.3 | 8.1 | −0.9 | [−1.4, −0.3] |
@@ -201,7 +203,7 @@ We compare methods at 11,000 further tokens. Both WildSCOPE comparisons cover 1,
 <details>
 <summary>OvertonBench, Gemma and Qwen</summary>
 
-| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (points) | 95% CI |
+| First method | Second method | Judge | First recall (%) | Second recall (%) | Difference (percentage points) | 95% CI |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
 | Peer critique | Selective consultation | Gemma | 26.8 | 24.8 | 2.0 | [−0.8, 5.4] |
 | Peer critique | Selective consultation | Qwen | 5.1 | 4.6 | 0.5 | [−2.4, 3.0] |
@@ -237,6 +239,6 @@ The difference between model pairings emerged during analysis. Across the 1,032 
 
 [Commands and data](..) · [Unrounded estimates](../../dataset/estimates/comparisons.csv) · [Scores by turn](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study)
 
-In the CSV, use `a_total_low` and `b_total_low` for confirmed recall. Subtract the second from the first before rounding. The corresponding `_high` columns include unresolved matches. `difference_low` and `difference_high` give the extremes across possible judgments. The 95% confidence limits are `ci_low` and `ci_high`.
+In the unrounded archive, use `a_total_low` and `b_total_low` for confirmed recall. Subtract the second from the first before rounding. The corresponding `_high` columns include unresolved matches. `difference_low` and `difference_high` give the extremes across possible judgments. The 95% confidence limits are `ci_low` and `ci_high`.
 
 For Table 1, use the first value of `bounds.cumulative_full` in each method’s record. For example, the Gemma judge credits discussion with 15.8% and private revision with 16.3%. The paired difference is −0.5 percentage points (95% CI [−1.2, 0.3]).

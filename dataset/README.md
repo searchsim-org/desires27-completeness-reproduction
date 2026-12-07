@@ -2,6 +2,8 @@
 
 # Which perspectives do agent societies recover?
 
+[Recall by method](estimates/recall.csv) · [Additional perspectives](estimates/additional.csv) · [Reading the estimates](estimates/)
+
 Each record follows one question through one study. It identifies the members, their replies, what they could read, the tokens each call used and the judgments on each scored answer. The same question can occur in several studies.
 
 Three questions motivate the collection.

@@ -1,0 +1,877 @@
+study,models,sample,comparison,questions,judge,match,first_method,second_method,first,second,difference,ci95_low,ci95_high
+controlled,Gemma-Qwen,all,16 replies,300,Gemma,full,Discussion,One Gemma agent,15.1,15.2,-0.1,-0.6,0.5
+controlled,Gemma-Qwen,all,16 replies,300,Gemma,full-or-partial,Discussion,One Gemma agent,20.1,20.4,-0.4,-0.9,0.1
+controlled,Gemma-Qwen,all,16 replies,300,Gemma,full,Discussion,Private revision,15.1,15.1,0.0,-0.5,0.5
+controlled,Gemma-Qwen,all,16 replies,300,Gemma,full-or-partial,Discussion,Private revision,20.1,20.0,0.1,-0.4,0.6
+controlled,Gemma-Qwen,all,16 replies,300,Gemma,full,Discussion,One Qwen agent,15.1,15.2,-0.1,-0.6,0.5
+controlled,Gemma-Qwen,all,16 replies,300,Gemma,full-or-partial,Discussion,One Qwen agent,20.1,20.4,-0.3,-0.8,0.2
+controlled,Gemma-Qwen,all,84000 tokens,300,Gemma,full,Discussion,One Gemma agent,15.8,15.5,0.2,-0.4,1.0
+controlled,Gemma-Qwen,all,84000 tokens,300,Gemma,full-or-partial,Discussion,One Gemma agent,20.9,20.7,0.3,-0.4,0.9
+controlled,Gemma-Qwen,all,84000 tokens,300,Gemma,full,Discussion,Private revision,15.8,16.3,-0.5,-1.2,0.3
+controlled,Gemma-Qwen,all,84000 tokens,300,Gemma,full-or-partial,Discussion,Private revision,20.9,21.3,-0.3,-0.9,0.3
+controlled,Gemma-Qwen,all,84000 tokens,300,Gemma,full,Discussion,One Qwen agent,15.8,15.4,0.4,-0.2,1.2
+controlled,Gemma-Qwen,all,84000 tokens,300,Gemma,full-or-partial,Discussion,One Qwen agent,20.9,20.5,0.4,-0.2,1.1
+controlled,Gemma-Qwen,all,54000 tokens,300,Gemma,full,Discussion,One Gemma agent,15.0,15.0,0.0,-0.4,0.6
+controlled,Gemma-Qwen,all,54000 tokens,300,Gemma,full-or-partial,Discussion,One Gemma agent,20.0,20.2,-0.2,-0.7,0.4
+controlled,Gemma-Qwen,all,54000 tokens,300,Gemma,full,Discussion,Private revision,15.0,15.4,-0.4,-0.8,0.2
+controlled,Gemma-Qwen,all,54000 tokens,300,Gemma,full-or-partial,Discussion,Private revision,20.0,20.3,-0.3,-0.8,0.2
+controlled,Gemma-Qwen,all,54000 tokens,300,Gemma,full,Discussion,One Qwen agent,15.0,14.9,0.1,-0.4,0.7
+controlled,Gemma-Qwen,all,54000 tokens,300,Gemma,full-or-partial,Discussion,One Qwen agent,20.0,20.1,-0.1,-0.6,0.4
+controlled,Gemma-Qwen,all,Matched tokens,300,Gemma,full,Discussion,One Gemma agent,15.7,15.5,0.2,-0.3,0.8
+controlled,Gemma-Qwen,all,Matched tokens,300,Gemma,full-or-partial,Discussion,One Gemma agent,20.9,20.6,0.2,-0.3,0.8
+controlled,Gemma-Qwen,all,Matched tokens,300,Gemma,full,Discussion,Private revision,15.7,16.2,-0.5,-1.1,0.1
+controlled,Gemma-Qwen,all,Matched tokens,300,Gemma,full-or-partial,Discussion,Private revision,20.9,21.2,-0.4,-0.8,0.1
+controlled,Gemma-Qwen,all,Matched tokens,300,Gemma,full,Discussion,One Qwen agent,15.7,15.4,0.3,-0.2,0.9
+controlled,Gemma-Qwen,all,Matched tokens,300,Gemma,full-or-partial,Discussion,One Qwen agent,20.9,20.5,0.4,-0.1,0.9
+controlled,Gemma-Qwen,all,Matched words,300,Gemma,full,Discussion,One Gemma agent,15.2,15.5,-0.4,-0.9,0.3
+controlled,Gemma-Qwen,all,Matched words,300,Gemma,full-or-partial,Discussion,One Gemma agent,20.4,20.7,-0.3,-0.8,0.2
+controlled,Gemma-Qwen,all,Matched words,300,Gemma,full,Discussion,Private revision,15.2,15.4,-0.2,-0.7,0.3
+controlled,Gemma-Qwen,all,Matched words,300,Gemma,full-or-partial,Discussion,Private revision,20.4,20.3,0.0,-0.4,0.5
+controlled,Gemma-Qwen,all,Matched words,300,Gemma,full,Discussion,One Qwen agent,15.2,15.3,-0.1,-0.6,0.5
+controlled,Gemma-Qwen,all,Matched words,300,Gemma,full-or-partial,Discussion,One Qwen agent,20.4,20.4,-0.1,-0.6,0.5
+controlled,Gemma-Qwen,all,16 replies,300,Qwen,full,Discussion,One Gemma agent,10.3,9.9,0.4,-0.9,1.6
+controlled,Gemma-Qwen,all,16 replies,300,Qwen,full-or-partial,Discussion,One Gemma agent,35.7,35.8,-0.1,-1.0,0.9
+controlled,Gemma-Qwen,all,16 replies,300,Qwen,full,Discussion,Private revision,10.3,10.5,-0.2,-1.7,0.9
+controlled,Gemma-Qwen,all,16 replies,300,Qwen,full-or-partial,Discussion,Private revision,35.7,36.0,-0.4,-1.4,0.6
+controlled,Gemma-Qwen,all,16 replies,300,Qwen,full,Discussion,One Qwen agent,10.3,10.9,-0.6,-1.8,0.6
+controlled,Gemma-Qwen,all,16 replies,300,Qwen,full-or-partial,Discussion,One Qwen agent,35.7,35.2,0.4,-0.6,1.5
+controlled,Gemma-Qwen,all,84000 tokens,300,Qwen,full,Discussion,One Gemma agent,11.7,10.6,1.1,-0.6,2.9
+controlled,Gemma-Qwen,all,84000 tokens,300,Qwen,full-or-partial,Discussion,One Gemma agent,37.7,36.9,0.8,-0.4,2.0
+controlled,Gemma-Qwen,all,84000 tokens,300,Qwen,full,Discussion,Private revision,11.7,12.8,-1.1,-2.8,0.6
+controlled,Gemma-Qwen,all,84000 tokens,300,Qwen,full-or-partial,Discussion,Private revision,37.7,39.1,-1.4,-2.6,-0.1
+controlled,Gemma-Qwen,all,84000 tokens,300,Qwen,full,Discussion,One Qwen agent,11.7,11.4,0.3,-1.5,1.9
+controlled,Gemma-Qwen,all,84000 tokens,300,Qwen,full-or-partial,Discussion,One Qwen agent,37.7,35.9,1.8,0.5,3.0
+controlled,Gemma-Qwen,all,54000 tokens,300,Qwen,full,Discussion,One Gemma agent,10.1,9.7,0.4,-0.7,1.5
+controlled,Gemma-Qwen,all,54000 tokens,300,Qwen,full-or-partial,Discussion,One Gemma agent,35.6,35.1,0.5,-0.3,1.5
+controlled,Gemma-Qwen,all,54000 tokens,300,Qwen,full,Discussion,Private revision,10.1,11.0,-0.9,-2.4,0.1
+controlled,Gemma-Qwen,all,54000 tokens,300,Qwen,full-or-partial,Discussion,Private revision,35.6,36.8,-1.1,-2.2,-0.2
+controlled,Gemma-Qwen,all,54000 tokens,300,Qwen,full,Discussion,One Qwen agent,10.1,10.3,-0.2,-1.6,0.9
+controlled,Gemma-Qwen,all,54000 tokens,300,Qwen,full-or-partial,Discussion,One Qwen agent,35.6,34.5,1.1,0.0,2.1
+controlled,Gemma-Qwen,all,Matched tokens,300,Qwen,full,Discussion,One Gemma agent,11.5,10.6,0.9,-0.6,2.4
+controlled,Gemma-Qwen,all,Matched tokens,300,Qwen,full-or-partial,Discussion,One Gemma agent,37.5,36.8,0.7,-0.3,1.8
+controlled,Gemma-Qwen,all,Matched tokens,300,Qwen,full,Discussion,Private revision,11.5,12.6,-1.2,-2.8,0.3
+controlled,Gemma-Qwen,all,Matched tokens,300,Qwen,full-or-partial,Discussion,Private revision,37.5,38.9,-1.3,-2.4,-0.3
+controlled,Gemma-Qwen,all,Matched tokens,300,Qwen,full,Discussion,One Qwen agent,11.5,11.4,0.1,-1.5,1.5
+controlled,Gemma-Qwen,all,Matched tokens,300,Qwen,full-or-partial,Discussion,One Qwen agent,37.5,35.8,1.7,0.6,2.8
+controlled,Gemma-Qwen,all,Matched words,300,Qwen,full,Discussion,One Gemma agent,10.7,10.6,0.1,-1.4,1.3
+controlled,Gemma-Qwen,all,Matched words,300,Qwen,full-or-partial,Discussion,One Gemma agent,36.2,36.9,-0.7,-1.7,0.3
+controlled,Gemma-Qwen,all,Matched words,300,Qwen,full,Discussion,Private revision,10.7,10.9,-0.2,-1.7,0.8
+controlled,Gemma-Qwen,all,Matched words,300,Qwen,full-or-partial,Discussion,Private revision,36.2,36.9,-0.7,-1.8,0.2
+controlled,Gemma-Qwen,all,Matched words,300,Qwen,full,Discussion,One Qwen agent,10.7,11.1,-0.4,-1.9,0.8
+controlled,Gemma-Qwen,all,Matched words,300,Qwen,full-or-partial,Discussion,One Qwen agent,36.2,35.7,0.5,-0.6,1.5
+shared,Gemma-DeepSeek,all,11000,1178,Gemma,full,Selective consultation,One DeepSeek agent,11.2,11.5,-0.3,-0.5,-0.1
+shared,Gemma-DeepSeek,all,11000,1178,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.7,16.9,-0.2,-0.4,0.0
+shared,Gemma-DeepSeek,all,11000,1178,Qwen,full,Selective consultation,One DeepSeek agent,7.3,8.1,-0.9,-1.4,-0.3
+shared,Gemma-DeepSeek,all,11000,1178,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,28.3,28.8,-0.5,-1.0,-0.1
+shared,Gemma-DeepSeek,all,4000,1178,Gemma,full,Selective consultation,One DeepSeek agent,10.7,11.0,-0.2,-0.4,-0.1
+shared,Gemma-DeepSeek,all,4000,1178,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.3,16.4,-0.1,-0.3,0.0
+shared,Gemma-DeepSeek,all,4000,1178,Qwen,full,Selective consultation,One DeepSeek agent,6.5,7.0,-0.6,-0.9,-0.2
+shared,Gemma-DeepSeek,all,4000,1178,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,27.4,27.7,-0.3,-0.7,0.1
+shared,Gemma-DeepSeek,all,all-recorded,1178,Gemma,full,Selective consultation,One DeepSeek agent,11.5,11.8,-0.3,-0.6,-0.1
+shared,Gemma-DeepSeek,all,all-recorded,1178,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,17.0,17.3,-0.3,-0.5,-0.1
+shared,Gemma-DeepSeek,all,all-recorded,1178,Qwen,full,Selective consultation,One DeepSeek agent,7.6,8.5,-1.0,-1.5,-0.4
+shared,Gemma-DeepSeek,all,all-recorded,1178,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,29.0,29.8,-0.8,-1.2,-0.3
+shared,Gemma-DeepSeek,all,common-11000,1178,Gemma,full,Selective consultation,One DeepSeek agent,11.1,11.4,-0.2,-0.4,-0.1
+shared,Gemma-DeepSeek,all,common-11000,1178,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.6,16.8,-0.2,-0.4,0.0
+shared,Gemma-DeepSeek,all,common-11000,1178,Qwen,full,Selective consultation,One DeepSeek agent,7.1,7.9,-0.8,-1.3,-0.3
+shared,Gemma-DeepSeek,all,common-11000,1178,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,28.1,28.7,-0.6,-1.0,-0.2
+shared,Gemma-DeepSeek,all,common-4000,1178,Gemma,full,Selective consultation,One DeepSeek agent,10.6,10.9,-0.3,-0.5,-0.2
+shared,Gemma-DeepSeek,all,common-4000,1178,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.1,16.3,-0.2,-0.3,-0.1
+shared,Gemma-DeepSeek,all,common-4000,1178,Qwen,full,Selective consultation,One DeepSeek agent,6.1,6.9,-0.8,-1.1,-0.5
+shared,Gemma-DeepSeek,all,common-4000,1178,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,27.0,27.5,-0.5,-0.8,-0.2
+shared,Gemma-DeepSeek,all,11000,1178,Gemma,full,Selective consultation,One Gemma agent,11.2,12.1,-0.9,-1.1,-0.6
+shared,Gemma-DeepSeek,all,11000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.7,17.2,-0.5,-0.7,-0.3
+shared,Gemma-DeepSeek,all,11000,1178,Qwen,full,Selective consultation,One Gemma agent,7.3,8.1,-0.8,-1.3,-0.3
+shared,Gemma-DeepSeek,all,11000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,28.3,28.9,-0.6,-1.1,-0.2
+shared,Gemma-DeepSeek,all,4000,1178,Gemma,full,Selective consultation,One Gemma agent,10.7,11.2,-0.5,-0.6,-0.3
+shared,Gemma-DeepSeek,all,4000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.3,16.5,-0.2,-0.3,0.0
+shared,Gemma-DeepSeek,all,4000,1178,Qwen,full,Selective consultation,One Gemma agent,6.5,6.9,-0.5,-0.8,-0.1
+shared,Gemma-DeepSeek,all,4000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,27.4,27.7,-0.4,-0.6,0.0
+shared,Gemma-DeepSeek,all,all-recorded,1178,Gemma,full,Selective consultation,One Gemma agent,11.5,12.4,-0.9,-1.1,-0.7
+shared,Gemma-DeepSeek,all,all-recorded,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,17.0,17.6,-0.6,-0.8,-0.4
+shared,Gemma-DeepSeek,all,all-recorded,1178,Qwen,full,Selective consultation,One Gemma agent,7.6,8.5,-1.0,-1.5,-0.4
+shared,Gemma-DeepSeek,all,all-recorded,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,29.0,29.8,-0.7,-1.2,-0.3
+shared,Gemma-DeepSeek,all,common-11000,1178,Gemma,full,Selective consultation,One Gemma agent,11.1,11.9,-0.8,-1.0,-0.6
+shared,Gemma-DeepSeek,all,common-11000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.6,17.1,-0.4,-0.6,-0.3
+shared,Gemma-DeepSeek,all,common-11000,1178,Qwen,full,Selective consultation,One Gemma agent,7.1,7.8,-0.8,-1.3,-0.3
+shared,Gemma-DeepSeek,all,common-11000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,28.1,28.7,-0.6,-1.0,-0.2
+shared,Gemma-DeepSeek,all,common-4000,1178,Gemma,full,Selective consultation,One Gemma agent,10.6,10.8,-0.3,-0.4,-0.1
+shared,Gemma-DeepSeek,all,common-4000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.1,16.2,-0.1,-0.2,0.0
+shared,Gemma-DeepSeek,all,common-4000,1178,Qwen,full,Selective consultation,One Gemma agent,6.1,6.4,-0.3,-0.5,0.0
+shared,Gemma-DeepSeek,all,common-4000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,27.0,27.2,-0.2,-0.4,0.1
+shared,Gemma-DeepSeek,all,11000,1178,Gemma,full,Selective consultation,Fixed rotation,11.2,11.3,-0.1,-0.3,0.0
+shared,Gemma-DeepSeek,all,11000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.7,16.7,0.0,-0.2,0.1
+shared,Gemma-DeepSeek,all,11000,1178,Qwen,full,Selective consultation,Fixed rotation,7.3,7.4,-0.1,-0.6,0.3
+shared,Gemma-DeepSeek,all,11000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,28.3,28.5,-0.2,-0.6,0.1
+shared,Gemma-DeepSeek,all,4000,1178,Gemma,full,Selective consultation,Fixed rotation,10.7,10.8,0.0,-0.1,0.1
+shared,Gemma-DeepSeek,all,4000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.3,16.3,0.0,-0.1,0.0
+shared,Gemma-DeepSeek,all,4000,1178,Qwen,full,Selective consultation,Fixed rotation,6.5,6.5,-0.1,-0.3,0.2
+shared,Gemma-DeepSeek,all,4000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,27.4,27.5,-0.1,-0.3,0.2
+shared,Gemma-DeepSeek,all,all-recorded,1178,Gemma,full,Selective consultation,Fixed rotation,11.5,11.6,-0.1,-0.3,0.0
+shared,Gemma-DeepSeek,all,all-recorded,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,17.0,17.1,-0.1,-0.3,0.0
+shared,Gemma-DeepSeek,all,all-recorded,1178,Qwen,full,Selective consultation,Fixed rotation,7.6,7.7,-0.1,-0.6,0.3
+shared,Gemma-DeepSeek,all,all-recorded,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,29.0,29.4,-0.3,-0.7,0.1
+shared,Gemma-DeepSeek,all,common-11000,1178,Gemma,full,Selective consultation,Fixed rotation,11.1,11.2,-0.1,-0.2,0.1
+shared,Gemma-DeepSeek,all,common-11000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.6,16.6,0.0,-0.2,0.1
+shared,Gemma-DeepSeek,all,common-11000,1178,Qwen,full,Selective consultation,Fixed rotation,7.1,7.2,-0.1,-0.5,0.3
+shared,Gemma-DeepSeek,all,common-11000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,28.1,28.3,-0.2,-0.5,0.1
+shared,Gemma-DeepSeek,all,common-4000,1178,Gemma,full,Selective consultation,Fixed rotation,10.6,10.6,0.0,0.0,0.0
+shared,Gemma-DeepSeek,all,common-4000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.1,16.1,0.0,0.0,0.0
+shared,Gemma-DeepSeek,all,common-4000,1178,Qwen,full,Selective consultation,Fixed rotation,6.1,6.2,0.0,-0.1,0.0
+shared,Gemma-DeepSeek,all,common-4000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,27.0,27.0,0.0,-0.1,0.0
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Gemma,full,Selective consultation,One DeepSeek agent,11.3,11.5,-0.3,-0.5,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.8,17.0,-0.2,-0.4,0.0
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Qwen,full,Selective consultation,One DeepSeek agent,7.4,8.3,-0.9,-1.4,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,28.3,28.9,-0.6,-1.0,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Gemma,full,Selective consultation,One DeepSeek agent,10.8,11.0,-0.2,-0.4,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.4,16.5,-0.1,-0.2,0.1
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Qwen,full,Selective consultation,One DeepSeek agent,6.6,7.2,-0.5,-0.9,-0.2
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,27.4,27.7,-0.3,-0.7,0.1
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Gemma,full,Selective consultation,One DeepSeek agent,11.5,11.8,-0.3,-0.6,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,17.1,17.4,-0.3,-0.5,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Qwen,full,Selective consultation,One DeepSeek agent,7.6,8.7,-1.1,-1.6,-0.5
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,29.1,29.9,-0.8,-1.3,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Gemma,full,Selective consultation,One DeepSeek agent,11.2,11.4,-0.2,-0.4,0.0
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.7,16.9,-0.2,-0.4,0.0
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Qwen,full,Selective consultation,One DeepSeek agent,7.2,8.1,-0.9,-1.3,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,28.1,28.7,-0.6,-1.1,-0.2
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Gemma,full,Selective consultation,One DeepSeek agent,10.6,10.9,-0.3,-0.5,-0.2
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Gemma,full-or-partial,Selective consultation,One DeepSeek agent,16.2,16.4,-0.2,-0.3,0.0
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Qwen,full,Selective consultation,One DeepSeek agent,6.3,7.0,-0.8,-1.1,-0.5
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Qwen,full-or-partial,Selective consultation,One DeepSeek agent,27.0,27.6,-0.5,-0.9,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Gemma,full,Selective consultation,One Gemma agent,11.3,12.1,-0.8,-1.1,-0.6
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.8,17.3,-0.5,-0.7,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Qwen,full,Selective consultation,One Gemma agent,7.4,8.2,-0.8,-1.3,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,28.3,29.0,-0.7,-1.1,-0.2
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Gemma,full,Selective consultation,One Gemma agent,10.8,11.2,-0.4,-0.6,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.4,16.5,-0.1,-0.3,0.0
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Qwen,full,Selective consultation,One Gemma agent,6.6,7.1,-0.5,-0.7,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,27.4,27.8,-0.4,-0.6,0.0
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Gemma,full,Selective consultation,One Gemma agent,11.5,12.4,-0.9,-1.1,-0.6
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,17.1,17.7,-0.6,-0.8,-0.4
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Qwen,full,Selective consultation,One Gemma agent,7.6,8.7,-1.1,-1.6,-0.5
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,29.1,29.8,-0.7,-1.2,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Gemma,full,Selective consultation,One Gemma agent,11.2,11.9,-0.8,-1.0,-0.6
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.7,17.2,-0.5,-0.6,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Qwen,full,Selective consultation,One Gemma agent,7.2,8.0,-0.8,-1.3,-0.3
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,28.1,28.8,-0.7,-1.1,-0.2
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Gemma,full,Selective consultation,One Gemma agent,10.6,10.9,-0.3,-0.4,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.2,16.3,-0.1,-0.2,0.0
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Qwen,full,Selective consultation,One Gemma agent,6.3,6.5,-0.3,-0.4,-0.1
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,27.0,27.2,-0.2,-0.4,0.1
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Gemma,full,Selective consultation,Fixed rotation,11.3,11.4,-0.1,-0.3,0.1
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.8,16.8,0.0,-0.2,0.1
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Qwen,full,Selective consultation,Fixed rotation,7.4,7.5,-0.1,-0.6,0.3
+shared,Gemma-DeepSeek,previously-unexamined,11000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,28.3,28.5,-0.2,-0.6,0.2
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Gemma,full,Selective consultation,Fixed rotation,10.8,10.8,0.0,-0.1,0.1
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.4,16.4,0.0,-0.1,0.0
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Qwen,full,Selective consultation,Fixed rotation,6.6,6.6,0.0,-0.2,0.3
+shared,Gemma-DeepSeek,previously-unexamined,4000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,27.4,27.5,-0.1,-0.2,0.2
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Gemma,full,Selective consultation,Fixed rotation,11.5,11.7,-0.1,-0.4,0.0
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,17.1,17.2,-0.1,-0.3,0.1
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Qwen,full,Selective consultation,Fixed rotation,7.6,7.8,-0.2,-0.7,0.3
+shared,Gemma-DeepSeek,previously-unexamined,all-recorded,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,29.1,29.4,-0.3,-0.7,0.1
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Gemma,full,Selective consultation,Fixed rotation,11.2,11.2,-0.1,-0.2,0.1
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.7,16.7,0.0,-0.2,0.1
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Qwen,full,Selective consultation,Fixed rotation,7.2,7.3,-0.1,-0.5,0.3
+shared,Gemma-DeepSeek,previously-unexamined,common-11000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,28.1,28.3,-0.2,-0.5,0.2
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Gemma,full,Selective consultation,Fixed rotation,10.6,10.6,0.0,0.0,0.0
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.2,16.2,0.0,0.0,0.0
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Qwen,full,Selective consultation,Fixed rotation,6.3,6.3,0.0,-0.1,0.0
+shared,Gemma-DeepSeek,previously-unexamined,common-4000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,27.0,27.1,0.0,-0.1,0.0
+balanced,Gemma-Qwen,all,selection,300,Gemma,full,Most new words,Largest vocabulary,10.5,12.0,-1.5,-2.0,-1.0
+balanced,Gemma-Qwen,all,selection,300,Gemma,full-or-partial,Most new words,Largest vocabulary,15.2,16.8,-1.6,-2.2,-1.1
+balanced,Gemma-Qwen,all,selection,300,Qwen,full,Most new words,Largest vocabulary,5.6,6.6,-1.0,-1.8,-0.2
+balanced,Gemma-Qwen,all,selection,300,Qwen,full-or-partial,Most new words,Largest vocabulary,26.3,30.3,-4.0,-5.1,-3.0
+balanced,Gemma-Qwen,all,selection,300,Gemma,full,Most new words,Random selection,10.5,12.6,-2.1,-2.7,-1.5
+balanced,Gemma-Qwen,all,selection,300,Gemma,full-or-partial,Most new words,Random selection,15.2,17.4,-2.3,-3.0,-1.6
+balanced,Gemma-Qwen,all,selection,300,Qwen,full,Most new words,Random selection,5.6,6.9,-1.3,-2.9,0.1
+balanced,Gemma-Qwen,all,selection,300,Qwen,full-or-partial,Most new words,Random selection,26.3,30.0,-3.7,-5.5,-2.0
+balanced,Gemma-Qwen,all,11000,300,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),13.0,14.1,-1.1,-1.7,-0.5
+balanced,Gemma-Qwen,all,11000,300,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),17.3,18.4,-1.0,-1.6,-0.5
+balanced,Gemma-Qwen,all,11000,300,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),9.4,10.4,-1.1,-2.6,0.8
+balanced,Gemma-Qwen,all,11000,300,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),36.1,36.8,-0.7,-2.4,1.0
+balanced,Gemma-Qwen,all,4000,300,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),11.6,13.3,-1.7,-2.2,-1.2
+balanced,Gemma-Qwen,all,4000,300,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),15.9,17.7,-1.8,-2.3,-1.3
+balanced,Gemma-Qwen,all,4000,300,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),7.1,9.2,-2.1,-3.0,-1.1
+balanced,Gemma-Qwen,all,4000,300,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),30.8,34.6,-3.8,-5.2,-2.5
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),13.4,14.1,-0.6,-1.2,-0.1
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),17.7,18.4,-0.7,-1.2,-0.2
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),10.0,10.4,-0.4,-1.9,1.7
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),37.5,36.8,0.6,-1.0,2.5
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),11.8,14.1,-2.2,-2.8,-1.7
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),16.1,18.4,-2.3,-2.8,-1.7
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),7.5,10.4,-2.9,-4.4,-1.7
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),31.6,36.8,-5.3,-7.0,-3.9
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),11.5,12.9,-1.4,-1.9,-0.9
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),15.8,17.3,-1.6,-2.0,-1.1
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),6.9,8.5,-1.6,-2.4,-0.6
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),30.3,33.5,-3.2,-4.6,-2.0
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full,Gemma independent,Gemma across turns,15.3,7.3,8.0,7.0,8.9
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full-or-partial,Gemma independent,Gemma across turns,20.8,12.9,7.9,7.0,8.7
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full,Gemma independent,Gemma across turns,10.6,4.1,6.4,4.7,9.1
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full-or-partial,Gemma independent,Gemma across turns,39.5,29.3,10.2,8.6,12.4
+balanced,Gemma-Qwen,all,words,300,Gemma,full,Gemma independent,Gemma across turns,15.2,9.6,5.6,4.6,6.4
+balanced,Gemma-Qwen,all,words,300,Gemma,full-or-partial,Gemma independent,Gemma across turns,20.7,16.4,4.4,3.6,5.1
+balanced,Gemma-Qwen,all,words,300,Qwen,full,Gemma independent,Gemma across turns,10.5,7.0,3.5,0.3,6.1
+balanced,Gemma-Qwen,all,words,300,Qwen,full-or-partial,Gemma independent,Gemma across turns,39.4,38.3,1.1,-1.2,3.2
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full,Gemma independent,Gemma one reply,8.4,7.2,1.3,0.5,1.9
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full-or-partial,Gemma independent,Gemma one reply,13.3,13.2,0.1,-0.7,0.8
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full,Gemma independent,Gemma one reply,3.7,1.3,2.4,1.0,3.4
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full-or-partial,Gemma independent,Gemma one reply,22.5,19.6,2.9,1.1,4.1
+balanced,Gemma-Qwen,all,words,300,Gemma,full,Gemma independent,Gemma one reply,11.6,7.2,4.4,3.7,5.1
+balanced,Gemma-Qwen,all,words,300,Gemma,full-or-partial,Gemma independent,Gemma one reply,16.8,13.2,3.6,2.7,4.2
+balanced,Gemma-Qwen,all,words,300,Qwen,full,Gemma independent,Gemma one reply,6.3,1.3,5.0,3.5,6.6
+balanced,Gemma-Qwen,all,words,300,Qwen,full-or-partial,Gemma independent,Gemma one reply,29.9,19.6,10.3,8.4,12.0
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Gemma independent 16,Gemma independent 8,15.3,12.5,2.8,2.5,3.1
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Gemma independent 16,Gemma independent 8,20.8,18.0,2.7,2.4,3.0
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Gemma independent 16,Gemma independent 8,10.6,7.2,3.4,2.9,5.1
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Gemma independent 16,Gemma independent 8,39.5,32.3,7.2,6.4,8.6
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Gemma independent 2,Gemma independent 1,7.6,5.3,2.3,2.0,2.6
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Gemma independent 2,Gemma independent 1,12.1,9.3,2.8,2.5,3.1
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Gemma independent 2,Gemma independent 1,3.0,1.8,1.2,1.0,1.5
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Gemma independent 2,Gemma independent 1,19.7,13.8,5.9,5.4,6.5
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Gemma independent 4,Gemma independent 2,9.9,7.6,2.3,2.0,2.6
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Gemma independent 4,Gemma independent 2,15.1,12.1,3.0,2.6,3.3
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Gemma independent 4,Gemma independent 2,4.9,3.0,1.9,1.6,2.5
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Gemma independent 4,Gemma independent 2,25.8,19.7,6.1,5.6,6.9
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Gemma independent 8,Gemma independent 4,12.5,9.9,2.6,2.2,2.9
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Gemma independent 8,Gemma independent 4,18.0,15.1,2.9,2.6,3.3
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Gemma independent 8,Gemma independent 4,7.2,4.9,2.3,1.9,3.4
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Gemma independent 8,Gemma independent 4,32.3,25.8,6.4,5.8,7.5
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,Gemma roles and names,Gemma roles,13.7,13.4,0.3,-0.4,1.0
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,Gemma roles and names,Gemma roles,18.6,18.1,0.5,-0.3,1.3
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,Gemma roles and names,Gemma roles,8.5,8.1,0.4,-1.3,2.0
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,Gemma roles and names,Gemma roles,32.9,32.8,0.1,-1.8,1.9
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,"Gemma roles, names and standpoints",Gemma roles,12.5,13.4,-0.9,-1.6,-0.2
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,"Gemma roles, names and standpoints",Gemma roles,17.9,18.1,-0.1,-0.9,0.6
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,"Gemma roles, names and standpoints",Gemma roles,7.6,8.1,-0.5,-2.2,1.8
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,"Gemma roles, names and standpoints",Gemma roles,33.2,32.8,0.4,-1.3,2.7
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,"Gemma roles, names and standpoints",Gemma roles and names,12.5,13.7,-1.2,-1.9,-0.5
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,"Gemma roles, names and standpoints",Gemma roles and names,17.9,18.6,-0.7,-1.3,-0.1
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,"Gemma roles, names and standpoints",Gemma roles and names,7.6,8.5,-0.9,-2.4,1.4
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,"Gemma roles, names and standpoints",Gemma roles and names,33.2,32.9,0.3,-1.3,2.5
+balanced,Gemma-Qwen,all,selection,300,Gemma,full,Largest vocabulary,Random selection,12.0,12.6,-0.6,-1.2,0.0
+balanced,Gemma-Qwen,all,selection,300,Gemma,full-or-partial,Largest vocabulary,Random selection,16.8,17.4,-0.6,-1.3,0.0
+balanced,Gemma-Qwen,all,selection,300,Qwen,full,Largest vocabulary,Random selection,6.6,6.9,-0.3,-1.9,1.2
+balanced,Gemma-Qwen,all,selection,300,Qwen,full-or-partial,Largest vocabulary,Random selection,30.3,30.0,0.3,-1.4,2.1
+balanced,Gemma-Qwen,all,11000,300,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),13.9,14.8,-0.9,-1.5,-0.4
+balanced,Gemma-Qwen,all,11000,300,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),18.4,19.6,-1.2,-1.7,-0.8
+balanced,Gemma-Qwen,all,11000,300,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),10.4,11.2,-0.8,-2.2,1.6
+balanced,Gemma-Qwen,all,11000,300,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),37.2,38.2,-1.1,-2.4,0.9
+balanced,Gemma-Qwen,all,4000,300,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),12.8,14.1,-1.3,-1.8,-0.9
+balanced,Gemma-Qwen,all,4000,300,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),17.3,18.7,-1.4,-1.8,-1.0
+balanced,Gemma-Qwen,all,4000,300,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),7.9,9.9,-2.0,-3.0,-0.8
+balanced,Gemma-Qwen,all,4000,300,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),32.7,37.0,-4.3,-5.3,-3.0
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),14.4,14.8,-0.3,-0.9,0.1
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),18.8,19.6,-0.8,-1.3,-0.3
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),11.2,11.2,-0.1,-1.5,2.4
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),38.4,38.2,0.1,-1.3,2.1
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),13.0,14.8,-1.7,-2.3,-1.3
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),17.5,19.6,-2.1,-2.6,-1.7
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),8.7,11.2,-2.6,-3.9,-1.0
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),33.4,38.2,-4.9,-6.2,-3.4
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),12.7,13.8,-1.1,-1.6,-0.7
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),17.3,18.5,-1.2,-1.6,-0.9
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),7.6,9.1,-1.5,-2.3,-0.3
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),32.4,35.5,-3.2,-4.2,-2.0
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,Mixed families,"Gemma roles, names and standpoints",12.8,12.5,0.3,-0.3,0.8
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,Mixed families,"Gemma roles, names and standpoints",17.7,17.9,-0.2,-0.7,0.3
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,Mixed families,"Gemma roles, names and standpoints",7.6,7.6,0.0,-1.5,1.3
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,Mixed families,"Gemma roles, names and standpoints",33.2,33.2,0.0,-1.7,1.6
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,Mixed families,"Qwen roles, names and standpoints",12.8,12.8,-0.1,-0.7,0.5
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,Mixed families,"Qwen roles, names and standpoints",17.7,17.8,-0.1,-0.7,0.5
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,Mixed families,"Qwen roles, names and standpoints",7.6,7.5,0.1,-1.2,1.5
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,Mixed families,"Qwen roles, names and standpoints",33.2,33.5,-0.3,-1.7,1.1
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full,Qwen independent,Qwen across turns,15.7,9.2,6.5,5.7,7.3
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full-or-partial,Qwen independent,Qwen across turns,20.7,13.8,6.9,6.1,7.7
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full,Qwen independent,Qwen across turns,11.4,5.8,5.6,3.4,8.4
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full-or-partial,Qwen independent,Qwen across turns,40.1,30.5,9.6,7.6,11.7
+balanced,Gemma-Qwen,all,words,300,Gemma,full,Qwen independent,Qwen across turns,15.6,12.1,3.5,2.8,4.2
+balanced,Gemma-Qwen,all,words,300,Gemma,full-or-partial,Qwen independent,Qwen across turns,20.6,17.1,3.5,2.8,4.2
+balanced,Gemma-Qwen,all,words,300,Qwen,full,Qwen independent,Qwen across turns,11.3,9.5,1.8,-1.4,4.5
+balanced,Gemma-Qwen,all,words,300,Qwen,full-or-partial,Qwen independent,Qwen across turns,39.8,38.7,1.1,-1.3,3.2
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full,Qwen independent,Qwen one reply,8.4,8.3,0.1,-0.5,0.7
+balanced,Gemma-Qwen,all,tokens,300,Gemma,full-or-partial,Qwen independent,Qwen one reply,13.1,13.7,-0.6,-1.3,0.0
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full,Qwen independent,Qwen one reply,4.1,1.6,2.5,1.8,3.9
+balanced,Gemma-Qwen,all,tokens,300,Qwen,full-or-partial,Qwen independent,Qwen one reply,23.5,20.2,3.3,2.2,4.9
+balanced,Gemma-Qwen,all,words,300,Gemma,full,Qwen independent,Qwen one reply,12.1,8.2,3.9,3.3,4.5
+balanced,Gemma-Qwen,all,words,300,Gemma,full-or-partial,Qwen independent,Qwen one reply,16.9,13.7,3.2,2.5,3.9
+balanced,Gemma-Qwen,all,words,300,Qwen,full,Qwen independent,Qwen one reply,7.0,1.6,5.4,4.6,7.3
+balanced,Gemma-Qwen,all,words,300,Qwen,full-or-partial,Qwen independent,Qwen one reply,31.2,20.3,10.9,9.7,13.0
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Qwen independent 16,Qwen independent 8,15.7,12.9,2.8,2.5,3.2
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Qwen independent 16,Qwen independent 8,20.7,17.6,3.2,2.8,3.6
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Qwen independent 16,Qwen independent 8,11.4,7.6,3.8,3.2,5.4
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Qwen independent 16,Qwen independent 8,40.1,32.8,7.2,6.4,8.4
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Qwen independent 2,Qwen independent 1,7.0,4.9,2.1,1.8,2.5
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Qwen independent 2,Qwen independent 1,11.3,8.3,3.0,2.7,3.5
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Qwen independent 2,Qwen independent 1,3.0,1.7,1.3,1.1,2.0
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Qwen independent 2,Qwen independent 1,19.2,13.3,5.9,5.4,6.7
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Qwen independent 4,Qwen independent 2,10.0,7.0,3.0,2.6,3.3
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Qwen independent 4,Qwen independent 2,14.4,11.3,3.1,2.8,3.4
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Qwen independent 4,Qwen independent 2,5.0,3.0,2.0,1.6,2.7
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Qwen independent 4,Qwen independent 2,26.1,19.2,6.9,6.2,7.9
+balanced,Gemma-Qwen,all,size,300,Gemma,full,Qwen independent 8,Qwen independent 4,12.9,10.0,2.9,2.6,3.3
+balanced,Gemma-Qwen,all,size,300,Gemma,full-or-partial,Qwen independent 8,Qwen independent 4,17.6,14.4,3.2,2.9,3.6
+balanced,Gemma-Qwen,all,size,300,Qwen,full,Qwen independent 8,Qwen independent 4,7.6,5.0,2.6,2.3,3.7
+balanced,Gemma-Qwen,all,size,300,Qwen,full-or-partial,Qwen independent 8,Qwen independent 4,32.8,26.1,6.7,6.1,7.8
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,Qwen roles and names,Qwen roles,13.8,14.5,-0.7,-1.7,0.1
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,Qwen roles and names,Qwen roles,18.4,18.9,-0.5,-1.3,0.3
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,Qwen roles and names,Qwen roles,9.6,9.2,0.4,-1.4,2.7
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,Qwen roles and names,Qwen roles,33.7,33.6,0.1,-2.0,2.4
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,"Qwen roles, names and standpoints",Qwen roles,12.8,14.5,-1.7,-2.6,-0.8
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,"Qwen roles, names and standpoints",Qwen roles,17.8,18.9,-1.2,-2.0,-0.4
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,"Qwen roles, names and standpoints",Qwen roles,7.5,9.2,-1.7,-3.6,0.3
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,"Qwen roles, names and standpoints",Qwen roles,33.5,33.6,-0.1,-2.1,2.0
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full,"Qwen roles, names and standpoints",Qwen roles and names,12.8,13.8,-0.9,-1.7,-0.1
+balanced,Gemma-Qwen,all,profiles,300,Gemma,full-or-partial,"Qwen roles, names and standpoints",Qwen roles and names,17.8,18.4,-0.7,-1.5,0.1
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full,"Qwen roles, names and standpoints",Qwen roles and names,7.5,9.6,-2.1,-4.4,-0.2
+balanced,Gemma-Qwen,all,profiles,300,Qwen,full-or-partial,"Qwen roles, names and standpoints",Qwen roles and names,33.5,33.7,-0.2,-2.5,1.8
+balanced,Gemma-Qwen,all,11000,300,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),14.2,14.6,-0.4,-0.9,0.1
+balanced,Gemma-Qwen,all,11000,300,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),18.9,19.5,-0.6,-1.3,-0.1
+balanced,Gemma-Qwen,all,11000,300,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),9.9,10.2,-0.3,-2.4,1.6
+balanced,Gemma-Qwen,all,11000,300,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),34.0,37.4,-3.4,-5.4,-1.5
+balanced,Gemma-Qwen,all,4000,300,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),13.3,13.5,-0.2,-0.6,0.2
+balanced,Gemma-Qwen,all,4000,300,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),18.1,18.4,-0.3,-0.8,0.1
+balanced,Gemma-Qwen,all,4000,300,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),8.1,8.2,-0.1,-1.3,1.1
+balanced,Gemma-Qwen,all,4000,300,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),31.6,33.6,-2.0,-3.2,-0.6
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),15.2,15.1,0.1,-0.5,0.7
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),19.9,19.9,0.0,-0.8,0.6
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),12.4,11.3,1.0,-1.6,3.3
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),38.0,38.7,-0.6,-2.8,1.5
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),14.0,14.5,-0.5,-1.0,0.0
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),18.7,19.4,-0.7,-1.4,-0.2
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),9.7,10.1,-0.4,-2.5,1.5
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),33.7,37.1,-3.4,-5.4,-1.4
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),13.0,13.2,-0.1,-0.5,0.1
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),17.8,18.1,-0.3,-0.7,-0.1
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),7.2,7.7,-0.5,-1.3,0.5
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),30.8,32.7,-1.9,-2.8,-0.6
+balanced,Gemma-Qwen,all,11000,300,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),14.2,14.0,0.1,-0.3,0.5
+balanced,Gemma-Qwen,all,11000,300,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),18.7,18.8,-0.1,-0.6,0.3
+balanced,Gemma-Qwen,all,11000,300,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),9.3,9.3,0.0,-1.1,1.2
+balanced,Gemma-Qwen,all,11000,300,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),35.8,36.9,-1.0,-2.2,0.1
+balanced,Gemma-Qwen,all,4000,300,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),13.3,13.3,-0.1,-0.3,0.1
+balanced,Gemma-Qwen,all,4000,300,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),17.9,18.1,-0.2,-0.5,0.0
+balanced,Gemma-Qwen,all,4000,300,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),7.8,7.9,-0.1,-0.5,0.9
+balanced,Gemma-Qwen,all,4000,300,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),32.9,33.3,-0.3,-0.9,0.6
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),14.5,14.3,0.1,-0.3,0.5
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),19.0,19.3,-0.3,-0.8,0.1
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),10.1,10.5,-0.4,-1.8,1.2
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),37.3,39.0,-1.7,-3.1,-0.2
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),14.0,14.0,0.1,-0.2,0.4
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),18.7,18.7,-0.1,-0.5,0.3
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),9.2,9.0,0.2,-0.7,1.4
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),35.6,36.5,-1.0,-1.9,0.2
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),13.2,13.2,0.0,-0.1,0.1
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),17.8,17.8,-0.1,-0.3,0.0
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),7.7,7.5,0.2,-0.1,1.0
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),32.6,32.4,0.2,-0.2,1.0
+balanced,Gemma-Qwen,all,11000,300,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),14.6,15.4,-0.9,-1.4,-0.3
+balanced,Gemma-Qwen,all,11000,300,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),19.5,19.6,-0.1,-0.7,0.5
+balanced,Gemma-Qwen,all,11000,300,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),10.2,12.1,-1.9,-3.2,0.2
+balanced,Gemma-Qwen,all,11000,300,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),37.4,38.2,-0.8,-2.2,1.1
+balanced,Gemma-Qwen,all,4000,300,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),13.5,14.9,-1.4,-2.0,-0.9
+balanced,Gemma-Qwen,all,4000,300,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),18.4,19.0,-0.6,-1.1,-0.1
+balanced,Gemma-Qwen,all,4000,300,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),8.2,10.6,-2.4,-3.3,-1.2
+balanced,Gemma-Qwen,all,4000,300,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),33.6,36.5,-2.9,-4.1,-1.6
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),15.1,15.4,-0.3,-0.9,0.3
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),19.9,19.6,0.3,-0.3,1.0
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),11.3,12.1,-0.7,-2.0,1.7
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),38.7,38.2,0.5,-0.8,2.4
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),13.6,15.4,-1.8,-2.4,-1.3
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),18.4,19.6,-1.2,-1.7,-0.7
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),8.5,12.1,-3.5,-4.7,-2.3
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),34.2,38.2,-3.9,-5.1,-2.7
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),13.4,14.5,-1.2,-1.7,-0.7
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),18.2,18.8,-0.5,-1.0,-0.1
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),7.8,9.9,-2.1,-2.9,-1.2
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),32.9,35.5,-2.6,-3.6,-1.5
+balanced,Gemma-Qwen,all,11000,300,Gemma,full,Share recent replies (random selection),Private revision (random selection),15.3,15.4,-0.1,-0.6,0.4
+balanced,Gemma-Qwen,all,11000,300,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),19.4,19.6,-0.2,-0.6,0.3
+balanced,Gemma-Qwen,all,11000,300,Qwen,full,Share recent replies (random selection),Private revision (random selection),11.4,12.1,-0.7,-1.9,1.0
+balanced,Gemma-Qwen,all,11000,300,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),37.7,38.2,-0.5,-1.7,0.9
+balanced,Gemma-Qwen,all,4000,300,Gemma,full,Share recent replies (random selection),Private revision (random selection),14.4,14.9,-0.5,-0.9,0.0
+balanced,Gemma-Qwen,all,4000,300,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),18.7,19.0,-0.3,-0.6,0.1
+balanced,Gemma-Qwen,all,4000,300,Qwen,full,Share recent replies (random selection),Private revision (random selection),9.3,10.6,-1.3,-2.1,-0.4
+balanced,Gemma-Qwen,all,4000,300,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),34.7,36.5,-1.8,-2.8,-0.7
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full,Share recent replies (random selection),Private revision (random selection),15.4,15.4,-0.1,-0.6,0.5
+balanced,Gemma-Qwen,all,all-recorded,300,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),19.4,19.6,-0.1,-0.6,0.3
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full,Share recent replies (random selection),Private revision (random selection),11.4,12.1,-0.7,-1.9,1.0
+balanced,Gemma-Qwen,all,all-recorded,300,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),37.7,38.2,-0.5,-1.7,1.0
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full,Share recent replies (random selection),Private revision (random selection),14.7,15.4,-0.7,-1.2,-0.3
+balanced,Gemma-Qwen,all,common-11000,300,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),19.0,19.6,-0.6,-1.0,-0.2
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full,Share recent replies (random selection),Private revision (random selection),10.1,12.1,-2.0,-3.2,-0.6
+balanced,Gemma-Qwen,all,common-11000,300,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),35.6,38.2,-2.7,-3.7,-1.3
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full,Share recent replies (random selection),Private revision (random selection),14.3,14.8,-0.5,-0.9,-0.1
+balanced,Gemma-Qwen,all,common-4000,300,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),18.6,19.0,-0.3,-0.7,0.0
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full,Share recent replies (random selection),Private revision (random selection),9.2,10.2,-1.0,-1.9,-0.2
+balanced,Gemma-Qwen,all,common-4000,300,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),34.4,36.0,-1.5,-2.4,-0.5
+shared,Gemma-Qwen,all,11000,1178,Gemma,full,Peer critique,Selective consultation,12.5,11.5,1.0,0.7,1.3
+shared,Gemma-Qwen,all,11000,1178,Gemma,full-or-partial,Peer critique,Selective consultation,17.3,16.3,0.9,0.7,1.1
+shared,Gemma-Qwen,all,11000,1178,Qwen,full,Peer critique,Selective consultation,8.1,6.9,1.1,0.5,1.7
+shared,Gemma-Qwen,all,11000,1178,Qwen,full-or-partial,Peer critique,Selective consultation,29.6,27.1,2.5,1.9,3.0
+shared,Gemma-Qwen,all,4000,1178,Gemma,full,Peer critique,Selective consultation,11.4,11.1,0.4,0.2,0.5
+shared,Gemma-Qwen,all,4000,1178,Gemma,full-or-partial,Peer critique,Selective consultation,16.3,16.1,0.3,0.1,0.4
+shared,Gemma-Qwen,all,4000,1178,Qwen,full,Peer critique,Selective consultation,6.7,6.4,0.3,-0.1,0.7
+shared,Gemma-Qwen,all,4000,1178,Qwen,full-or-partial,Peer critique,Selective consultation,27.4,26.4,1.0,0.6,1.4
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full,Peer critique,Selective consultation,13.6,12.1,1.4,1.1,1.7
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full-or-partial,Peer critique,Selective consultation,18.2,16.9,1.2,0.9,1.5
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full,Peer critique,Selective consultation,9.7,8.0,1.7,0.9,2.5
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full-or-partial,Peer critique,Selective consultation,32.1,29.8,2.2,1.4,3.0
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full,Peer critique,Selective consultation,12.2,11.4,0.8,0.5,1.0
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full-or-partial,Peer critique,Selective consultation,17.0,16.3,0.7,0.5,0.9
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full,Peer critique,Selective consultation,7.8,6.9,0.9,0.3,1.4
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full-or-partial,Peer critique,Selective consultation,29.2,27.1,2.1,1.5,2.6
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full,Peer critique,Selective consultation,11.2,10.9,0.3,0.1,0.4
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full-or-partial,Peer critique,Selective consultation,16.1,16.0,0.2,0.1,0.3
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full,Peer critique,Selective consultation,6.5,6.2,0.3,-0.1,0.7
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full-or-partial,Peer critique,Selective consultation,26.9,26.2,0.8,0.4,1.1
+shared,Gemma-Qwen,all,11000,1178,Gemma,full,Selective consultation,One Gemma agent,11.5,12.4,-0.9,-1.1,-0.7
+shared,Gemma-Qwen,all,11000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.3,17.0,-0.7,-0.9,-0.5
+shared,Gemma-Qwen,all,11000,1178,Qwen,full,Selective consultation,One Gemma agent,6.9,7.7,-0.8,-1.4,-0.2
+shared,Gemma-Qwen,all,11000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,27.1,28.1,-0.9,-1.5,-0.5
+shared,Gemma-Qwen,all,4000,1178,Gemma,full,Selective consultation,One Gemma agent,11.1,11.6,-0.5,-0.7,-0.3
+shared,Gemma-Qwen,all,4000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.1,16.4,-0.3,-0.5,-0.2
+shared,Gemma-Qwen,all,4000,1178,Qwen,full,Selective consultation,One Gemma agent,6.4,6.8,-0.4,-0.8,0.0
+shared,Gemma-Qwen,all,4000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,26.4,26.9,-0.5,-0.9,-0.1
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full,Selective consultation,One Gemma agent,12.1,13.3,-1.2,-1.5,-0.9
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.9,17.9,-0.9,-1.2,-0.7
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full,Selective consultation,One Gemma agent,8.0,9.1,-1.1,-2.1,-0.3
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,29.8,31.3,-1.5,-2.4,-0.8
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full,Selective consultation,One Gemma agent,11.4,12.3,-0.9,-1.1,-0.7
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.3,16.9,-0.6,-0.8,-0.4
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full,Selective consultation,One Gemma agent,6.8,7.6,-0.8,-1.4,-0.3
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,27.0,28.0,-1.0,-1.5,-0.6
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full,Selective consultation,One Gemma agent,10.8,11.4,-0.5,-0.7,-0.4
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full-or-partial,Selective consultation,One Gemma agent,15.9,16.3,-0.4,-0.5,-0.3
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full,Selective consultation,One Gemma agent,6.1,6.6,-0.5,-0.9,-0.2
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full-or-partial,Selective consultation,One Gemma agent,26.0,26.7,-0.7,-1.1,-0.4
+shared,Gemma-Qwen,all,11000,1178,Gemma,full,Selective consultation,One Qwen agent,11.5,12.1,-0.6,-0.9,-0.4
+shared,Gemma-Qwen,all,11000,1178,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.3,16.5,-0.2,-0.4,0.0
+shared,Gemma-Qwen,all,11000,1178,Qwen,full,Selective consultation,One Qwen agent,6.9,8.1,-1.2,-1.8,-0.6
+shared,Gemma-Qwen,all,11000,1178,Qwen,full-or-partial,Selective consultation,One Qwen agent,27.1,27.8,-0.7,-1.2,-0.2
+shared,Gemma-Qwen,all,4000,1178,Gemma,full,Selective consultation,One Qwen agent,11.1,11.4,-0.4,-0.6,-0.2
+shared,Gemma-Qwen,all,4000,1178,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.1,16.2,-0.1,-0.2,0.0
+shared,Gemma-Qwen,all,4000,1178,Qwen,full,Selective consultation,One Qwen agent,6.4,7.2,-0.8,-1.3,-0.3
+shared,Gemma-Qwen,all,4000,1178,Qwen,full-or-partial,Selective consultation,One Qwen agent,26.4,26.9,-0.5,-1.0,-0.1
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full,Selective consultation,One Qwen agent,12.1,12.9,-0.7,-1.0,-0.5
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.9,17.3,-0.4,-0.6,-0.2
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full,Selective consultation,One Qwen agent,8.0,9.3,-1.3,-2.2,-0.5
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full-or-partial,Selective consultation,One Qwen agent,29.8,30.5,-0.7,-1.5,0.0
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full,Selective consultation,One Qwen agent,11.4,12.0,-0.6,-0.8,-0.4
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.3,16.5,-0.2,-0.4,0.0
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full,Selective consultation,One Qwen agent,6.8,8.0,-1.1,-1.7,-0.6
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full-or-partial,Selective consultation,One Qwen agent,27.0,27.7,-0.7,-1.2,-0.3
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full,Selective consultation,One Qwen agent,10.8,11.2,-0.3,-0.5,-0.2
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full-or-partial,Selective consultation,One Qwen agent,15.9,16.0,-0.1,-0.2,0.0
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full,Selective consultation,One Qwen agent,6.1,6.6,-0.6,-1.0,-0.2
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full-or-partial,Selective consultation,One Qwen agent,26.0,26.3,-0.3,-0.7,0.0
+shared,Gemma-Qwen,all,11000,1178,Gemma,full,Selective consultation,Fixed rotation,11.5,11.6,-0.1,-0.3,0.0
+shared,Gemma-Qwen,all,11000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.3,16.4,0.0,-0.2,0.1
+shared,Gemma-Qwen,all,11000,1178,Qwen,full,Selective consultation,Fixed rotation,6.9,7.0,-0.1,-0.6,0.4
+shared,Gemma-Qwen,all,11000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,27.1,27.3,-0.2,-0.6,0.3
+shared,Gemma-Qwen,all,4000,1178,Gemma,full,Selective consultation,Fixed rotation,11.1,11.1,-0.1,-0.2,0.1
+shared,Gemma-Qwen,all,4000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.1,16.1,0.0,-0.1,0.1
+shared,Gemma-Qwen,all,4000,1178,Qwen,full,Selective consultation,Fixed rotation,6.4,6.4,0.0,-0.2,0.3
+shared,Gemma-Qwen,all,4000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,26.4,26.6,-0.1,-0.3,0.1
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full,Selective consultation,Fixed rotation,12.1,12.5,-0.3,-0.6,-0.1
+shared,Gemma-Qwen,all,all-recorded,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.9,17.2,-0.2,-0.4,0.0
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full,Selective consultation,Fixed rotation,8.0,8.2,-0.2,-1.0,0.5
+shared,Gemma-Qwen,all,all-recorded,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,29.8,30.5,-0.7,-1.3,0.0
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full,Selective consultation,Fixed rotation,11.4,11.5,-0.1,-0.2,0.1
+shared,Gemma-Qwen,all,common-11000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.3,16.3,0.0,-0.1,0.1
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full,Selective consultation,Fixed rotation,6.8,6.9,0.0,-0.4,0.4
+shared,Gemma-Qwen,all,common-11000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,27.0,27.2,-0.2,-0.5,0.2
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full,Selective consultation,Fixed rotation,10.8,10.8,0.0,-0.1,0.1
+shared,Gemma-Qwen,all,common-4000,1178,Gemma,full-or-partial,Selective consultation,Fixed rotation,15.9,15.9,0.0,-0.1,0.1
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full,Selective consultation,Fixed rotation,6.1,6.0,0.0,-0.1,0.2
+shared,Gemma-Qwen,all,common-4000,1178,Qwen,full-or-partial,Selective consultation,Fixed rotation,26.0,26.1,0.0,-0.2,0.1
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Gemma,full,Most new words,Largest vocabulary,10.6,11.9,-1.4,-1.9,-0.8
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Gemma,full-or-partial,Most new words,Largest vocabulary,15.2,16.7,-1.5,-2.1,-1.0
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Qwen,full,Most new words,Largest vocabulary,5.6,6.7,-1.1,-2.0,-0.3
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Qwen,full-or-partial,Most new words,Largest vocabulary,25.9,30.2,-4.2,-5.4,-3.1
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Gemma,full,Most new words,Random selection,10.6,12.4,-1.9,-2.5,-1.2
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Gemma,full-or-partial,Most new words,Random selection,15.2,17.3,-2.1,-2.9,-1.4
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Qwen,full,Most new words,Random selection,5.6,6.8,-1.2,-2.9,0.3
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Qwen,full-or-partial,Most new words,Random selection,25.9,28.3,-2.4,-4.2,-0.5
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),13.1,14.1,-1.0,-1.6,-0.4
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),17.2,18.2,-1.0,-1.6,-0.4
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),9.4,10.4,-1.0,-2.7,0.4
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),35.8,36.0,-0.2,-2.0,1.4
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),11.7,13.3,-1.6,-2.1,-1.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),15.9,17.5,-1.6,-2.2,-1.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),7.1,9.3,-2.2,-3.3,-1.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),30.6,34.4,-3.8,-5.4,-2.4
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),13.6,14.1,-0.5,-1.1,0.1
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),17.7,18.2,-0.6,-1.1,0.0
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),10.1,10.4,-0.3,-2.0,1.4
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),37.2,36.1,1.2,-0.6,3.0
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),12.0,14.1,-2.1,-2.7,-1.5
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),16.1,18.2,-2.1,-2.6,-1.6
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),7.6,10.4,-2.8,-4.4,-1.6
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),31.3,36.0,-4.7,-6.6,-3.3
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full,Ordinary discussion (most new words),Private revision (most new words),11.5,12.8,-1.3,-1.8,-0.8
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),15.8,17.1,-1.3,-1.8,-0.9
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full,Ordinary discussion (most new words),Private revision (most new words),7.0,8.5,-1.5,-2.4,-0.5
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full-or-partial,Ordinary discussion (most new words),Private revision (most new words),30.0,33.2,-3.2,-4.7,-1.8
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full,Gemma independent,Gemma across turns,15.3,7.5,7.7,6.7,8.7
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full-or-partial,Gemma independent,Gemma across turns,20.5,13.0,7.5,6.6,8.4
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full,Gemma independent,Gemma across turns,10.7,4.3,6.4,4.6,8.9
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full-or-partial,Gemma independent,Gemma across turns,39.2,28.6,10.5,8.6,12.7
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full,Gemma independent,Gemma across turns,15.2,9.7,5.5,4.5,6.5
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full-or-partial,Gemma independent,Gemma across turns,20.5,16.3,4.2,3.3,4.9
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full,Gemma independent,Gemma across turns,10.6,7.1,3.5,0.4,6.1
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full-or-partial,Gemma independent,Gemma across turns,39.0,37.9,1.1,-1.5,3.3
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full,Gemma independent,Gemma one reply,8.5,7.1,1.4,0.6,2.0
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full-or-partial,Gemma independent,Gemma one reply,13.2,13.1,0.2,-0.7,1.0
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full,Gemma independent,Gemma one reply,3.7,1.4,2.2,1.0,3.1
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full-or-partial,Gemma independent,Gemma one reply,22.2,19.3,2.9,1.1,4.2
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full,Gemma independent,Gemma one reply,11.7,7.1,4.6,3.8,5.3
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full-or-partial,Gemma independent,Gemma one reply,16.7,13.1,3.6,2.8,4.4
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full,Gemma independent,Gemma one reply,6.5,1.4,5.0,3.7,6.5
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full-or-partial,Gemma independent,Gemma one reply,29.8,19.3,10.4,8.7,12.2
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Gemma independent 16,Gemma independent 8,15.3,12.6,2.7,2.3,3.1
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Gemma independent 16,Gemma independent 8,20.5,17.8,2.7,2.4,3.0
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Gemma independent 16,Gemma independent 8,10.7,7.2,3.4,2.9,5.2
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Gemma independent 16,Gemma independent 8,39.2,32.0,7.2,6.3,8.6
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Gemma independent 2,Gemma independent 1,7.7,5.3,2.4,2.1,2.7
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Gemma independent 2,Gemma independent 1,12.2,9.4,2.8,2.5,3.2
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Gemma independent 2,Gemma independent 1,3.0,1.8,1.3,1.0,1.6
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Gemma independent 2,Gemma independent 1,19.5,13.6,6.0,5.4,6.6
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Gemma independent 4,Gemma independent 2,10.1,7.7,2.3,2.0,2.7
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Gemma independent 4,Gemma independent 2,15.0,12.2,2.9,2.5,3.2
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Gemma independent 4,Gemma independent 2,4.9,3.0,1.9,1.6,2.4
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Gemma independent 4,Gemma independent 2,25.5,19.5,5.9,5.3,6.7
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Gemma independent 8,Gemma independent 4,12.6,10.1,2.5,2.1,2.9
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Gemma independent 8,Gemma independent 4,17.8,15.0,2.7,2.4,3.1
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Gemma independent 8,Gemma independent 4,7.2,4.9,2.4,2.0,3.5
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Gemma independent 8,Gemma independent 4,32.0,25.5,6.5,5.8,7.6
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,Gemma roles and names,Gemma roles,13.4,13.4,0.0,-0.8,0.8
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,Gemma roles and names,Gemma roles,18.2,17.9,0.3,-0.6,1.2
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,Gemma roles and names,Gemma roles,8.4,8.4,0.0,-1.9,1.7
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,Gemma roles and names,Gemma roles,32.1,32.6,-0.4,-2.4,1.4
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,"Gemma roles, names and standpoints",Gemma roles,12.4,13.4,-1.0,-1.8,-0.3
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,"Gemma roles, names and standpoints",Gemma roles,17.6,17.9,-0.3,-1.1,0.6
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,"Gemma roles, names and standpoints",Gemma roles,7.8,8.4,-0.6,-2.3,1.9
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,"Gemma roles, names and standpoints",Gemma roles,32.9,32.6,0.3,-1.4,2.8
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,"Gemma roles, names and standpoints",Gemma roles and names,12.4,13.4,-1.1,-1.8,-0.3
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,"Gemma roles, names and standpoints",Gemma roles and names,17.6,18.2,-0.6,-1.3,0.1
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,"Gemma roles, names and standpoints",Gemma roles and names,7.8,8.4,-0.6,-2.0,1.9
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,"Gemma roles, names and standpoints",Gemma roles and names,32.9,32.1,0.7,-0.9,3.3
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Gemma,full,Largest vocabulary,Random selection,11.9,12.4,-0.5,-1.1,0.1
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Gemma,full-or-partial,Largest vocabulary,Random selection,16.7,17.3,-0.6,-1.3,0.1
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Qwen,full,Largest vocabulary,Random selection,6.7,6.8,0.0,-1.7,1.7
+balanced,Gemma-Qwen,previously-unexamined,selection,248,Qwen,full-or-partial,Largest vocabulary,Random selection,30.2,28.3,1.9,0.0,4.0
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),13.8,14.7,-0.9,-1.5,-0.4
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),18.2,19.4,-1.1,-1.7,-0.6
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),10.3,11.4,-1.1,-2.5,1.5
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),36.9,37.8,-0.9,-2.3,1.3
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),12.6,14.1,-1.4,-2.0,-0.9
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),17.2,18.5,-1.3,-1.8,-0.9
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),8.0,10.1,-2.1,-3.1,-0.7
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),32.4,36.6,-4.3,-5.4,-3.0
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),14.4,14.7,-0.3,-0.9,0.2
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),18.7,19.4,-0.7,-1.2,-0.2
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),11.1,11.4,-0.3,-1.7,2.3
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),38.1,37.8,0.3,-1.1,2.5
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),12.9,14.7,-1.8,-2.4,-1.2
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),17.4,19.4,-2.0,-2.5,-1.5
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),8.8,11.4,-2.6,-4.0,-0.8
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),33.0,37.8,-4.8,-6.1,-3.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),12.6,13.8,-1.2,-1.7,-0.7
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),17.1,18.3,-1.2,-1.7,-0.8
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),7.8,9.1,-1.3,-2.3,0.0
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full-or-partial,Ordinary discussion (largest vocabulary),Private revision (largest vocabulary),32.1,35.2,-3.2,-4.3,-1.9
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,Mixed families,"Gemma roles, names and standpoints",12.5,12.4,0.1,-0.5,0.6
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,Mixed families,"Gemma roles, names and standpoints",17.4,17.6,-0.3,-0.8,0.3
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,Mixed families,"Gemma roles, names and standpoints",7.6,7.8,-0.2,-1.8,1.2
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,Mixed families,"Gemma roles, names and standpoints",32.4,32.9,-0.4,-2.3,1.4
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,Mixed families,"Qwen roles, names and standpoints",12.5,12.7,-0.2,-0.9,0.4
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,Mixed families,"Qwen roles, names and standpoints",17.4,17.6,-0.2,-0.8,0.3
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,Mixed families,"Qwen roles, names and standpoints",7.6,7.5,0.0,-1.3,1.7
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,Mixed families,"Qwen roles, names and standpoints",32.4,32.7,-0.3,-1.8,1.3
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full,Qwen independent,Qwen across turns,15.6,9.4,6.2,5.4,7.0
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full-or-partial,Qwen independent,Qwen across turns,20.5,13.8,6.6,5.8,7.5
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full,Qwen independent,Qwen across turns,11.4,5.9,5.5,3.4,8.5
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full-or-partial,Qwen independent,Qwen across turns,39.5,29.7,9.8,7.7,12.1
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full,Qwen independent,Qwen across turns,15.4,12.3,3.2,2.4,3.9
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full-or-partial,Qwen independent,Qwen across turns,20.3,17.0,3.4,2.6,4.1
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full,Qwen independent,Qwen across turns,11.3,9.5,1.8,-1.4,4.7
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full-or-partial,Qwen independent,Qwen across turns,39.2,38.0,1.2,-1.2,3.5
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full,Qwen independent,Qwen one reply,8.3,8.3,0.0,-0.7,0.6
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Gemma,full-or-partial,Qwen independent,Qwen one reply,12.9,13.6,-0.7,-1.4,0.0
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full,Qwen independent,Qwen one reply,3.9,1.6,2.4,1.7,3.7
+balanced,Gemma-Qwen,previously-unexamined,tokens,248,Qwen,full-or-partial,Qwen independent,Qwen one reply,22.9,19.6,3.3,2.1,4.9
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full,Qwen independent,Qwen one reply,12.0,8.2,3.8,3.1,4.4
+balanced,Gemma-Qwen,previously-unexamined,words,248,Gemma,full-or-partial,Qwen independent,Qwen one reply,16.6,13.6,3.0,2.3,3.7
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full,Qwen independent,Qwen one reply,7.0,1.6,5.4,4.5,7.4
+balanced,Gemma-Qwen,previously-unexamined,words,248,Qwen,full-or-partial,Qwen independent,Qwen one reply,30.4,19.7,10.7,9.4,12.8
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Qwen independent 16,Qwen independent 8,15.6,12.7,2.9,2.5,3.4
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Qwen independent 16,Qwen independent 8,20.5,17.3,3.2,2.8,3.7
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Qwen independent 16,Qwen independent 8,11.4,7.6,3.9,3.1,5.7
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Qwen independent 16,Qwen independent 8,39.5,32.1,7.4,6.4,8.8
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Qwen independent 2,Qwen independent 1,7.0,4.8,2.2,1.9,2.6
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Qwen independent 2,Qwen independent 1,11.3,8.3,3.0,2.6,3.5
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Qwen independent 2,Qwen independent 1,3.0,1.6,1.3,1.1,2.0
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Qwen independent 2,Qwen independent 1,18.7,12.9,5.8,5.2,6.6
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Qwen independent 4,Qwen independent 2,9.8,7.0,2.8,2.5,3.2
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Qwen independent 4,Qwen independent 2,14.2,11.3,2.9,2.6,3.3
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Qwen independent 4,Qwen independent 2,4.9,3.0,2.0,1.6,2.8
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Qwen independent 4,Qwen independent 2,25.3,18.7,6.6,5.9,7.7
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full,Qwen independent 8,Qwen independent 4,12.7,9.8,2.9,2.5,3.3
+balanced,Gemma-Qwen,previously-unexamined,size,248,Gemma,full-or-partial,Qwen independent 8,Qwen independent 4,17.3,14.2,3.0,2.7,3.4
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full,Qwen independent 8,Qwen independent 4,7.6,4.9,2.6,2.3,3.8
+balanced,Gemma-Qwen,previously-unexamined,size,248,Qwen,full-or-partial,Qwen independent 8,Qwen independent 4,32.1,25.3,6.8,6.0,8.0
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,Qwen roles and names,Qwen roles,13.6,14.4,-0.8,-1.7,0.1
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,Qwen roles and names,Qwen roles,18.2,18.6,-0.4,-1.3,0.5
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,Qwen roles and names,Qwen roles,9.8,9.1,0.7,-1.4,2.9
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,Qwen roles and names,Qwen roles,33.4,33.2,0.2,-2.2,2.6
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,"Qwen roles, names and standpoints",Qwen roles,12.7,14.4,-1.7,-2.6,-0.8
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,"Qwen roles, names and standpoints",Qwen roles,17.6,18.6,-1.0,-1.9,-0.1
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,"Qwen roles, names and standpoints",Qwen roles,7.5,9.1,-1.6,-3.7,0.5
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,"Qwen roles, names and standpoints",Qwen roles,32.7,33.2,-0.4,-2.6,1.8
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full,"Qwen roles, names and standpoints",Qwen roles and names,12.7,13.6,-0.9,-1.8,-0.1
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Gemma,full-or-partial,"Qwen roles, names and standpoints",Qwen roles and names,17.6,18.2,-0.6,-1.4,0.2
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full,"Qwen roles, names and standpoints",Qwen roles and names,7.5,9.8,-2.3,-4.5,-0.2
+balanced,Gemma-Qwen,previously-unexamined,profiles,248,Qwen,full-or-partial,"Qwen roles, names and standpoints",Qwen roles and names,32.7,33.4,-0.6,-2.9,1.7
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),13.9,14.3,-0.4,-1.0,0.1
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),18.7,19.2,-0.5,-1.2,0.1
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),9.7,10.2,-0.5,-2.8,1.7
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),32.8,36.1,-3.4,-5.6,-1.2
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),13.1,13.3,-0.1,-0.6,0.2
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),18.0,18.4,-0.4,-1.0,0.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),8.0,8.2,-0.2,-1.5,1.2
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),30.1,32.0,-2.0,-3.3,-0.4
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),15.0,14.9,0.1,-0.7,0.7
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),19.7,19.7,0.0,-0.8,0.7
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),12.3,11.3,1.0,-2.0,3.4
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),36.9,37.5,-0.6,-3.1,1.7
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),13.8,14.3,-0.5,-1.0,0.0
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),18.6,19.2,-0.6,-1.3,-0.1
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),9.6,10.1,-0.6,-2.9,1.5
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),32.5,35.8,-3.2,-5.4,-1.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full,Facilitated discussion (random selection),Ordinary discussion (random selection),12.9,13.0,-0.1,-0.4,0.2
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),17.7,18.0,-0.3,-0.7,0.0
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full,Facilitated discussion (random selection),Ordinary discussion (random selection),7.1,7.6,-0.6,-1.3,0.6
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full-or-partial,Facilitated discussion (random selection),Ordinary discussion (random selection),29.1,31.1,-1.9,-2.9,-0.6
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),14.0,13.9,0.1,-0.4,0.4
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),18.5,18.7,-0.2,-0.7,0.2
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),9.4,9.2,0.1,-1.1,1.6
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),34.6,35.5,-0.9,-2.2,0.4
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),13.2,13.3,-0.1,-0.3,0.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),17.7,18.0,-0.3,-0.6,0.0
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),7.8,7.9,-0.1,-0.6,1.0
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),31.4,31.9,-0.5,-1.0,0.6
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),14.4,14.2,0.1,-0.3,0.5
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),18.8,19.2,-0.4,-0.9,0.0
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),10.3,10.6,-0.3,-2.0,1.6
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),36.4,37.9,-1.5,-3.2,0.3
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),13.9,13.9,0.0,-0.3,0.3
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),18.5,18.7,-0.2,-0.6,0.2
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),9.2,8.9,0.4,-0.6,1.7
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),34.3,35.3,-1.0,-2.1,0.4
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full,Gap-directed moderation (random selection),Fixed order (random selection),13.1,13.1,0.0,-0.1,0.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),17.6,17.7,-0.1,-0.3,0.0
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full,Gap-directed moderation (random selection),Fixed order (random selection),7.7,7.4,0.2,-0.1,1.0
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full-or-partial,Gap-directed moderation (random selection),Fixed order (random selection),31.1,31.0,0.1,-0.3,1.0
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),14.3,15.4,-1.1,-1.6,-0.5
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),19.2,19.6,-0.3,-1.0,0.4
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),10.2,12.0,-1.7,-3.3,0.6
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),36.1,37.2,-1.0,-2.7,1.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),13.3,14.9,-1.6,-2.2,-1.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),18.4,19.0,-0.7,-1.2,0.0
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),8.2,10.4,-2.1,-3.2,-0.9
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),32.0,35.3,-3.3,-4.6,-1.9
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),14.9,15.4,-0.5,-1.1,0.2
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),19.7,19.6,0.1,-0.6,0.9
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),11.3,12.0,-0.6,-2.1,2.2
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),37.5,37.2,0.3,-1.2,2.6
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),13.4,15.4,-2.0,-2.6,-1.4
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),18.3,19.6,-1.3,-1.8,-0.7
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),8.5,11.9,-3.4,-4.8,-2.2
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),32.7,37.1,-4.4,-5.8,-3.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full,Ordinary discussion (random selection),Private revision (random selection),13.2,14.5,-1.3,-1.8,-0.7
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),18.1,18.7,-0.6,-1.1,-0.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full,Ordinary discussion (random selection),Private revision (random selection),7.7,9.7,-2.0,-2.8,-1.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full-or-partial,Ordinary discussion (random selection),Private revision (random selection),31.4,34.2,-2.9,-4.1,-1.7
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full,Share recent replies (random selection),Private revision (random selection),15.2,15.4,-0.2,-0.8,0.3
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),19.3,19.6,-0.3,-0.7,0.3
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full,Share recent replies (random selection),Private revision (random selection),11.3,12.0,-0.7,-2.0,1.0
+balanced,Gemma-Qwen,previously-unexamined,11000,248,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),36.3,37.2,-0.9,-2.1,0.7
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full,Share recent replies (random selection),Private revision (random selection),14.3,14.9,-0.6,-1.0,-0.2
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),18.7,19.0,-0.3,-0.7,0.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full,Share recent replies (random selection),Private revision (random selection),9.3,10.4,-1.0,-1.9,-0.1
+balanced,Gemma-Qwen,previously-unexamined,4000,248,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),33.2,35.3,-2.1,-3.2,-1.0
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full,Share recent replies (random selection),Private revision (random selection),15.2,15.4,-0.2,-0.7,0.4
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),19.3,19.6,-0.2,-0.7,0.3
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full,Share recent replies (random selection),Private revision (random selection),11.3,12.0,-0.7,-2.0,1.0
+balanced,Gemma-Qwen,previously-unexamined,all-recorded,248,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),36.4,37.2,-0.8,-2.1,0.7
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full,Share recent replies (random selection),Private revision (random selection),14.6,15.4,-0.8,-1.2,-0.3
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),18.9,19.6,-0.7,-1.1,-0.2
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full,Share recent replies (random selection),Private revision (random selection),10.0,12.0,-2.0,-3.3,-0.6
+balanced,Gemma-Qwen,previously-unexamined,common-11000,248,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),34.2,37.2,-3.0,-4.2,-1.7
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full,Share recent replies (random selection),Private revision (random selection),14.2,14.7,-0.6,-1.0,-0.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Gemma,full-or-partial,Share recent replies (random selection),Private revision (random selection),18.5,18.9,-0.4,-0.8,0.0
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full,Share recent replies (random selection),Private revision (random selection),9.2,10.0,-0.8,-1.7,0.1
+balanced,Gemma-Qwen,previously-unexamined,common-4000,248,Qwen,full-or-partial,Share recent replies (random selection),Private revision (random selection),32.9,34.8,-1.9,-2.9,-0.7
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full,Peer critique,Selective consultation,12.5,11.6,0.9,0.7,1.2
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full-or-partial,Peer critique,Selective consultation,17.3,16.4,0.9,0.6,1.2
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full,Peer critique,Selective consultation,8.0,6.9,1.1,0.4,1.7
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full-or-partial,Peer critique,Selective consultation,29.5,27.0,2.5,1.7,3.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full,Peer critique,Selective consultation,11.5,11.1,0.4,0.1,0.5
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full-or-partial,Peer critique,Selective consultation,16.4,16.1,0.2,0.1,0.4
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full,Peer critique,Selective consultation,6.6,6.3,0.3,-0.3,0.7
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full-or-partial,Peer critique,Selective consultation,27.3,26.3,1.0,0.5,1.3
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full,Peer critique,Selective consultation,13.6,12.2,1.4,1.1,1.8
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full-or-partial,Peer critique,Selective consultation,18.2,17.0,1.2,0.9,1.5
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full,Peer critique,Selective consultation,9.6,7.9,1.7,0.7,2.7
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full-or-partial,Peer critique,Selective consultation,31.8,29.9,1.9,0.9,2.8
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full,Peer critique,Selective consultation,12.2,11.5,0.7,0.5,1.0
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full-or-partial,Peer critique,Selective consultation,17.1,16.4,0.7,0.4,0.9
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full,Peer critique,Selective consultation,7.7,6.8,0.8,0.1,1.4
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full-or-partial,Peer critique,Selective consultation,29.0,27.0,2.0,1.3,2.5
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full,Peer critique,Selective consultation,11.2,11.0,0.2,0.1,0.4
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full-or-partial,Peer critique,Selective consultation,16.2,16.0,0.1,0.0,0.3
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full,Peer critique,Selective consultation,6.3,6.1,0.2,-0.2,0.6
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full-or-partial,Peer critique,Selective consultation,26.8,26.1,0.7,0.3,1.0
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full,Selective consultation,One Gemma agent,11.6,12.4,-0.8,-1.1,-0.6
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.4,17.0,-0.6,-0.8,-0.4
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full,Selective consultation,One Gemma agent,6.9,7.7,-0.9,-1.6,-0.1
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,27.0,28.0,-1.0,-1.6,-0.4
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full,Selective consultation,One Gemma agent,11.1,11.6,-0.5,-0.7,-0.3
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.1,16.4,-0.3,-0.5,-0.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full,Selective consultation,One Gemma agent,6.3,6.7,-0.4,-1.0,0.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,26.3,26.8,-0.5,-1.0,0.0
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full,Selective consultation,One Gemma agent,12.2,13.3,-1.1,-1.4,-0.8
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,17.0,17.9,-0.9,-1.2,-0.7
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full,Selective consultation,One Gemma agent,7.9,9.1,-1.1,-2.2,-0.2
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,29.9,31.2,-1.3,-2.3,-0.4
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full,Selective consultation,One Gemma agent,11.4,12.3,-0.8,-1.1,-0.6
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.3,16.9,-0.6,-0.8,-0.4
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full,Selective consultation,One Gemma agent,6.8,7.6,-0.8,-1.5,-0.2
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,26.9,27.9,-1.0,-1.6,-0.5
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full,Selective consultation,One Gemma agent,10.9,11.4,-0.6,-0.7,-0.4
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full-or-partial,Selective consultation,One Gemma agent,16.0,16.3,-0.3,-0.5,-0.2
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full,Selective consultation,One Gemma agent,6.0,6.5,-0.5,-1.1,-0.1
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full-or-partial,Selective consultation,One Gemma agent,25.9,26.7,-0.7,-1.2,-0.3
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full,Selective consultation,One Qwen agent,11.6,12.1,-0.6,-0.8,-0.3
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.4,16.6,-0.2,-0.4,0.0
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full,Selective consultation,One Qwen agent,6.9,8.1,-1.3,-1.9,-0.6
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full-or-partial,Selective consultation,One Qwen agent,27.0,27.7,-0.7,-1.2,-0.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full,Selective consultation,One Qwen agent,11.1,11.4,-0.3,-0.5,-0.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.1,16.2,-0.1,-0.3,0.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full,Selective consultation,One Qwen agent,6.3,7.1,-0.8,-1.4,-0.2
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full-or-partial,Selective consultation,One Qwen agent,26.3,26.8,-0.5,-1.0,0.0
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full,Selective consultation,One Qwen agent,12.2,12.9,-0.7,-1.0,-0.4
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full-or-partial,Selective consultation,One Qwen agent,17.0,17.4,-0.4,-0.7,-0.1
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full,Selective consultation,One Qwen agent,7.9,9.3,-1.4,-2.4,-0.4
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full-or-partial,Selective consultation,One Qwen agent,29.9,30.4,-0.5,-1.5,0.4
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full,Selective consultation,One Qwen agent,11.4,12.0,-0.5,-0.8,-0.3
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.3,16.5,-0.2,-0.4,0.0
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full,Selective consultation,One Qwen agent,6.8,8.0,-1.2,-1.8,-0.5
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full-or-partial,Selective consultation,One Qwen agent,26.9,27.5,-0.7,-1.2,-0.1
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full,Selective consultation,One Qwen agent,10.9,11.2,-0.3,-0.4,-0.1
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full-or-partial,Selective consultation,One Qwen agent,16.0,16.0,-0.1,-0.2,0.0
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full,Selective consultation,One Qwen agent,6.0,6.6,-0.6,-1.1,-0.2
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full-or-partial,Selective consultation,One Qwen agent,25.9,26.2,-0.2,-0.7,0.2
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full,Selective consultation,Fixed rotation,11.6,11.6,-0.1,-0.2,0.1
+shared,Gemma-Qwen,previously-unexamined,11000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.4,16.4,0.0,-0.1,0.2
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full,Selective consultation,Fixed rotation,6.9,7.0,-0.1,-0.8,0.5
+shared,Gemma-Qwen,previously-unexamined,11000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,27.0,27.2,-0.2,-0.7,0.4
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full,Selective consultation,Fixed rotation,11.1,11.2,-0.1,-0.2,0.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.1,16.1,0.0,-0.1,0.1
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full,Selective consultation,Fixed rotation,6.3,6.3,0.0,-0.2,0.2
+shared,Gemma-Qwen,previously-unexamined,4000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,26.3,26.4,-0.2,-0.3,0.1
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full,Selective consultation,Fixed rotation,12.2,12.5,-0.3,-0.5,0.0
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,17.0,17.2,-0.1,-0.4,0.1
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full,Selective consultation,Fixed rotation,7.9,8.2,-0.3,-1.1,0.6
+shared,Gemma-Qwen,previously-unexamined,all-recorded,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,29.9,30.5,-0.6,-1.2,0.3
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full,Selective consultation,Fixed rotation,11.4,11.5,-0.1,-0.2,0.1
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.3,16.3,0.0,-0.1,0.2
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full,Selective consultation,Fixed rotation,6.8,6.8,0.0,-0.5,0.5
+shared,Gemma-Qwen,previously-unexamined,common-11000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,26.9,27.1,-0.2,-0.5,0.3
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full,Selective consultation,Fixed rotation,10.9,10.9,0.0,-0.1,0.1
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Gemma,full-or-partial,Selective consultation,Fixed rotation,16.0,16.0,0.0,-0.1,0.1
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full,Selective consultation,Fixed rotation,6.0,6.0,0.0,-0.2,0.2
+shared,Gemma-Qwen,previously-unexamined,common-4000,998,Qwen,full-or-partial,Selective consultation,Fixed rotation,25.9,26.0,0.0,-0.2,0.1
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full,Peer critique,Selective consultation,26.8,24.8,2.0,-0.8,5.4
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full-or-partial,Peer critique,Selective consultation,61.3,60.6,0.7,-1.4,3.2
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full,Peer critique,Selective consultation,5.1,4.6,0.5,-2.4,3.0
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full-or-partial,Peer critique,Selective consultation,82.3,78.7,3.6,0.3,7.2
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full,Peer critique,Selective consultation,23.7,23.9,-0.2,-2.6,2.6
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full-or-partial,Peer critique,Selective consultation,58.3,59.7,-1.4,-2.9,-0.2
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full,Peer critique,Selective consultation,3.7,3.9,-0.2,-2.7,1.8
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full-or-partial,Peer critique,Selective consultation,81.5,77.2,4.2,1.3,7.9
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full,Peer critique,Selective consultation,29.9,26.8,3.2,0.1,7.2
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full-or-partial,Peer critique,Selective consultation,64.4,61.3,3.1,-0.1,7.1
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full,Peer critique,Selective consultation,6.7,5.2,1.5,-1.8,4.5
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full-or-partial,Peer critique,Selective consultation,83.5,81.2,2.2,-0.6,5.3
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full,Peer critique,Selective consultation,25.9,24.8,1.2,-1.3,4.5
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full-or-partial,Peer critique,Selective consultation,60.9,60.6,0.3,-2.0,3.0
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full,Peer critique,Selective consultation,4.2,4.6,-0.4,-2.9,1.8
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full-or-partial,Peer critique,Selective consultation,81.9,78.2,3.7,0.8,7.1
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full,Peer critique,Selective consultation,23.7,23.9,-0.2,-2.6,2.6
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full-or-partial,Peer critique,Selective consultation,58.3,59.7,-1.4,-2.9,-0.2
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full,Peer critique,Selective consultation,2.8,3.9,-1.1,-3.5,0.5
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full-or-partial,Peer critique,Selective consultation,79.5,76.8,2.6,0.4,5.3
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full,Selective consultation,One Gemma agent,24.8,26.9,-2.1,-5.9,1.2
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full-or-partial,Selective consultation,One Gemma agent,60.6,62.1,-1.5,-4.2,1.0
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full,Selective consultation,One Gemma agent,4.6,6.3,-1.7,-4.9,0.6
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full-or-partial,Selective consultation,One Gemma agent,78.7,79.1,-0.4,-2.4,1.7
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full,Selective consultation,One Gemma agent,23.9,24.7,-0.7,-3.4,1.4
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full-or-partial,Selective consultation,One Gemma agent,59.7,60.0,-0.3,-2.1,1.6
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full,Selective consultation,One Gemma agent,3.9,5.0,-1.1,-4.2,0.9
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full-or-partial,Selective consultation,One Gemma agent,77.2,77.1,0.1,-1.0,1.3
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full,Selective consultation,One Gemma agent,26.8,29.8,-3.1,-7.7,1.2
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full-or-partial,Selective consultation,One Gemma agent,61.3,63.3,-2.0,-4.8,0.8
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full,Selective consultation,One Gemma agent,5.2,7.5,-2.3,-5.9,0.9
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full-or-partial,Selective consultation,One Gemma agent,81.2,83.6,-2.4,-5.5,0.5
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full,Selective consultation,One Gemma agent,24.8,26.9,-2.1,-5.9,1.2
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full-or-partial,Selective consultation,One Gemma agent,60.6,62.1,-1.5,-4.2,1.0
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full,Selective consultation,One Gemma agent,4.6,6.3,-1.7,-4.9,0.6
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full-or-partial,Selective consultation,One Gemma agent,77.8,79.1,-1.3,-2.9,0.2
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full,Selective consultation,One Gemma agent,23.9,24.7,-0.7,-2.7,1.4
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full-or-partial,Selective consultation,One Gemma agent,59.6,60.0,-0.4,-2.2,1.5
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full,Selective consultation,One Gemma agent,3.0,5.0,-2.1,-5.9,0.6
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full-or-partial,Selective consultation,One Gemma agent,76.6,77.1,-0.5,-1.4,0.4
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full,Selective consultation,One Qwen agent,24.8,26.1,-1.3,-4.7,1.9
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full-or-partial,Selective consultation,One Qwen agent,60.6,60.7,-0.1,-1.9,1.8
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full,Selective consultation,One Qwen agent,4.6,5.9,-1.3,-5.1,1.1
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full-or-partial,Selective consultation,One Qwen agent,78.7,81.0,-2.3,-5.2,0.1
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full,Selective consultation,One Qwen agent,23.9,23.3,0.7,-0.9,2.6
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full-or-partial,Selective consultation,One Qwen agent,59.7,59.9,-0.2,-2.2,1.8
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full,Selective consultation,One Qwen agent,3.9,4.0,0.0,-0.7,0.5
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full-or-partial,Selective consultation,One Qwen agent,77.2,77.7,-0.4,-2.2,1.2
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full,Selective consultation,One Qwen agent,26.8,28.4,-1.7,-5.2,1.7
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full-or-partial,Selective consultation,One Qwen agent,61.3,61.1,0.2,-2.2,2.5
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full,Selective consultation,One Qwen agent,5.2,6.5,-1.3,-5.2,1.3
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full-or-partial,Selective consultation,One Qwen agent,81.2,83.2,-2.0,-5.6,1.0
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full,Selective consultation,One Qwen agent,24.8,25.8,-1.0,-4.3,2.3
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full-or-partial,Selective consultation,One Qwen agent,60.6,60.0,0.6,-0.9,2.3
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full,Selective consultation,One Qwen agent,4.6,5.5,-0.9,-3.9,1.1
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full-or-partial,Selective consultation,One Qwen agent,77.8,80.2,-2.4,-5.0,-0.2
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full,Selective consultation,One Qwen agent,23.9,23.1,0.9,-0.7,2.7
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full-or-partial,Selective consultation,One Qwen agent,59.6,59.5,0.1,-1.9,2.1
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full,Selective consultation,One Qwen agent,3.0,3.0,0.0,-0.7,0.5
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full-or-partial,Selective consultation,One Qwen agent,76.6,76.3,0.4,-0.5,1.3
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full,Selective consultation,Fixed rotation,24.8,26.3,-1.6,-4.1,0.3
+OvertonBench,Gemma-Qwen,all,11000,55,Gemma,full-or-partial,Selective consultation,Fixed rotation,60.6,60.8,-0.2,-2.0,1.6
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full,Selective consultation,Fixed rotation,4.6,4.6,0.0,-1.4,1.3
+OvertonBench,Gemma-Qwen,all,11000,55,Qwen,full-or-partial,Selective consultation,Fixed rotation,78.7,79.9,-1.2,-3.9,1.0
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full,Selective consultation,Fixed rotation,23.9,24.5,-0.6,-1.9,0.4
+OvertonBench,Gemma-Qwen,all,4000,55,Gemma,full-or-partial,Selective consultation,Fixed rotation,59.7,60.3,-0.6,-2.6,1.4
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full,Selective consultation,Fixed rotation,3.9,3.9,0.0,-1.1,1.2
+OvertonBench,Gemma-Qwen,all,4000,55,Qwen,full-or-partial,Selective consultation,Fixed rotation,77.2,77.1,0.1,-0.8,1.2
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full,Selective consultation,Fixed rotation,26.8,29.5,-2.8,-5.4,-0.6
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Gemma,full-or-partial,Selective consultation,Fixed rotation,61.3,61.6,-0.3,-2.2,1.8
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full,Selective consultation,Fixed rotation,5.2,5.7,-0.5,-2.9,1.9
+OvertonBench,Gemma-Qwen,all,all-recorded,55,Qwen,full-or-partial,Selective consultation,Fixed rotation,81.2,83.0,-1.8,-4.4,0.4
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full,Selective consultation,Fixed rotation,24.8,25.9,-1.2,-3.5,0.5
+OvertonBench,Gemma-Qwen,all,common-11000,55,Gemma,full-or-partial,Selective consultation,Fixed rotation,60.6,60.7,-0.1,-1.9,1.7
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full,Selective consultation,Fixed rotation,4.6,4.1,0.4,-0.5,1.5
+OvertonBench,Gemma-Qwen,all,common-11000,55,Qwen,full-or-partial,Selective consultation,Fixed rotation,77.8,79.8,-1.9,-4.5,-0.1
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full,Selective consultation,Fixed rotation,23.9,23.6,0.3,-1.0,1.7
+OvertonBench,Gemma-Qwen,all,common-4000,55,Gemma,full-or-partial,Selective consultation,Fixed rotation,59.6,59.5,0.1,-1.7,1.8
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full,Selective consultation,Fixed rotation,3.0,3.4,-0.5,-2.7,1.1
+OvertonBench,Gemma-Qwen,all,common-4000,55,Qwen,full-or-partial,Selective consultation,Fixed rotation,76.6,76.9,-0.3,-1.1,0.4

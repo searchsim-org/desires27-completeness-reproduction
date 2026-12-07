@@ -9,20 +9,19 @@ from comparisons import comparisons, masks, measure
 from records import RESULTS, TRACKS, records, scores, metadata
 
 
-def estimate(groups, nstrata):
-    if len(groups) != nstrata:
+def estimate(groups, group_count):
+    if len(groups) != group_count:
         return {}
     values = list(next(iter(groups.values()))[0])
     result = np.zeros(len(values))
     draws = np.zeros((2000, 2))
     for j, group in enumerate(groups.values()):
         matrix = np.array([[row[k] for k in values] for row in group])
-        result += matrix.mean(axis=0) / nstrata
-        # Distinct streams keep strata independent even when their sizes coincide.
+        result += matrix.mean(axis=0) / group_count
         bounds = matrix[
             :, [values.index(k) for k in ["difference_low", "difference_high"]]
         ]
-        draws += weights_for(len(group), j) @ bounds / nstrata
+        draws += weights_for(len(group), j) @ bounds / group_count
     if any(len(g) < 2 for g in groups.values()):
         return dict(zip(values, result))
     return dict(
@@ -33,8 +32,8 @@ def estimate(groups, nstrata):
 
 
 @lru_cache(maxsize=24)
-def weights_for(n, stratum):
-    rng = np.random.default_rng([8471, stratum, n])
+def weights_for(n, group_index):
+    rng = np.random.default_rng([8471, group_index, n])
     return rng.multinomial(n, np.full(n, 1 / n), size=2000).astype(np.float32) / n
 
 

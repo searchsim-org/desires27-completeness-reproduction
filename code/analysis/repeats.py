@@ -34,12 +34,12 @@ def measures(state):
 
 def weights(rows):
     rng = np.random.default_rng(20261203)
-    strata = defaultdict(list)
+    sampling_groups = defaultdict(list)
     for i, r in enumerate(rows):
-        strata[r["community"], r["quartile"]].append(i)
-    assert len(strata) == 12 and {len(s) for s in strata.values()} == {25}
+        sampling_groups[r["community"], r["quartile"]].append(i)
+    assert len(sampling_groups) == 12 and {len(s) for s in sampling_groups.values()} == {25}
     w = np.ones((10001, len(rows)))
-    for group in strata.values():
+    for group in sampling_groups.values():
         w[1:, group] = rng.multinomial(
             len(group), [1 / len(group)] * len(group), size=10000
         )
