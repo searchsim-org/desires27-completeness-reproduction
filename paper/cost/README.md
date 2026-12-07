@@ -2,7 +2,7 @@
 
 At 84,000 tokens, members who read peer replies contribute about eight fewer replies. The [paired estimates](../results#paired-differences) also compare the first sixteen replies from each society.
 
-The [turn counts and token use](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) show how many positions each method adds as expenditure increases. The [individual calls](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) separate input and output tokens.
+The [turn counts and token use](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) show how many perspectives each method adds as expenditure increases. The [individual calls](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) separate input and output tokens.
 
 Reading another reply costs input tokens. At the same allowance, members who read more may have fewer opportunities to speak. We compare complete replies at several stopping points.
 

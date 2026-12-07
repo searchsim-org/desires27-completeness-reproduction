@@ -1,6 +1,6 @@
 # What does a second attempt add?
 
-After private revision, we can ask the same members to answer again privately or let them read one another’s replies. The table gives the extra percentage of human positions recovered across 300 discussions. Each exchange has 16 replies. Ranges reflect unresolved judgments.
+After private revision, we can ask the same members to answer again privately or let them read one another’s replies. The table gives the extra percentage of human perspectives recovered across 300 discussions. Each exchange has 16 replies. Ranges reflect unresolved judgments.
 
 | First exchange | Second exchange | Gemma judge | Qwen judge |
 | --- | --- | ---: | ---: |
@@ -22,7 +22,7 @@ Each of 300 discussions has four exchanges. We run private revision and sharing 
 | SP | Sharing | Private |
 | SS | Sharing | Sharing |
 
-Each pair receives credit once for every human reference position expressed anywhere in its answers. PS minus PP measures the benefit of switching after a private exchange. SP minus SS measures the benefit of switching after sharing. The primary estimate averages these differences. A gain in one direction can offset a loss in the other.
+Each pair receives credit once for every human reference perspective expressed anywhere in its answers. PS minus PP measures the benefit of switching after a private exchange. SP minus SS measures the benefit of switching after sharing. The primary estimate averages these differences. A gain in one direction can offset a loss in the other.
 
 ## What if each exchange has the same token allowance?
 
@@ -45,11 +45,11 @@ At 84,000 tokens per exchange, both judges favor a private second attempt. Entri
 - `matched` retains complete replies up to the lowest expenditure across the four 16-reply exchanges in a discussion.
 - `high` allows 84,000 tokens per exchange, including interviews.
 
-Gemma and Qwen judge the answers separately. The main measure requires a full match. The second measure also credits partial matches. Positions outside the human reference do not enter either measure.
+Gemma and Qwen judge the answers separately. The main measure requires a full match. The second measure also credits partial matches. Perspectives outside the human reference do not enter either measure.
 
 ## Read the counts
 
-Each row groups reference positions in one discussion with the same pattern of coverage. The `states` column adds the following values for exchanges that cover a position.
+Each row groups reference perspectives in one discussion with the same pattern of coverage. The `states` column adds the following values for exchanges that cover a perspective.
 
 | Exchange | Value |
 |---|---:|
@@ -58,7 +58,7 @@ Each row groups reference positions in one discussion with the same pattern of c
 | Repeat private | 4 |
 | Repeat sharing | 8 |
 
-For instance, 5 means both private exchanges covered the position and neither sharing exchange did. A position covered in the common answers has value 15. A space separates possible values when a judge left a decision unresolved. For example, `1 5` means the original private exchange covered the position and the repeat may also have covered it. Each contrast uses the smallest and largest differences consistent with these possibilities. The `count` column gives the number of positions. Counts sum to `references` within discussion, comparison, judge and matching rule.
+For instance, 5 means both private exchanges covered the perspective and neither sharing exchange did. A perspective covered in the common answers has value 15. A space separates possible values when a judge left a decision unresolved. For example, `1 5` means the original private exchange covered the perspective and the repeat may also have covered it. Each contrast uses the smallest and largest differences consistent with these possibilities. The `count` column gives the number of perspectives. Counts sum to `references` within discussion, comparison, judge and matching rule.
 
 The last six columns give input and output token counts. Each pair pays once for the interviews and common first reply, then for the remaining replies in both exchanges.
 

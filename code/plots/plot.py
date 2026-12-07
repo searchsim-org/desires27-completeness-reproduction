@@ -204,10 +204,10 @@ def draw(filename, name):
     fig.legend(
         handles,
         [
-            "Human reference",
+            "Reference perspective",
             "Full match",
             "Partial match only",
-            "Additional position",
+            "Additional perspective",
         ],
         ncol=4,
         loc="lower center",

@@ -4,6 +4,6 @@
 
 | Directory | Contents |
 | --- | --- |
-| [analysis](analysis/) | Recall, member selection, exchange, repeated attempts, additional positions and agreement |
-| [generate](generate/) | Generation, matching and grouping new positions |
-| [plots](plots/) | Coverage by group size and position maps |
+| [analysis](analysis/) | Recall, member selection, exchange, repeated attempts, additional perspectives and agreement |
+| [generate](generate/) | Generation, matching and grouping new perspectives |
+| [plots](plots/) | Coverage by group size and perspective maps |

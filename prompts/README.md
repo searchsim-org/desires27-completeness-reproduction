@@ -9,9 +9,9 @@ Each agent receives the [system message](generation/system.txt). The [prompt bui
 | Continue the same interviews (Table 1 and Figure 2) | [Controlled exchange](generation/controlled.txt), [speaker instructions](generation/instructions.json) |
 | Choose whom to consult | [Exchange template](generation/exchange.txt), [speaker instructions](generation/instructions.json) |
 | Score a reply against the human reference | [Full, partial, absent or unclear](judging/match.txt) |
-| Check whether a reply expresses the whole position | [Independent review](judging/independent.txt) |
+| Check whether a reply expresses the whole perspective | [Independent review](judging/independent.txt) |
 | Choose complementary members | [Roles](selection/perspectives.txt), [answers](selection/inventory.txt), [selection](selection/choose.txt), [individual ranking](selection/rank.txt), [matching](selection/focused.txt) |
-| Find positions outside the reference | [Extract](additional/extract.txt), [group](additional/group.txt), [screen](additional/screen.txt), [locate evidence](additional/evidence.txt) |
+| Find perspectives outside the reference | [Extract](additional/extract.txt), [group](additional/group.txt), [screen](additional/screen.txt), [locate evidence](additional/evidence.txt) |
 
 The public tables display Harper’s role as Employee. The prompt files retain the wording used during generation.
 

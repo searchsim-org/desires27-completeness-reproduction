@@ -9,7 +9,7 @@ The [evaluation guide](https://huggingface.co/datasets/searchsim/agent-society-c
 - [Roles](../../prompts/generation/roles.json) list the name, role and standpoint brief of each candidate.
 - [Generation prompts](../../prompts/generation) include the system message, private interviews, single-agent instructions, exchange and controlled access to peer replies.
 - [Matching](../../prompts/judging) includes both the main and independent instructions.
-- [Additional positions](../../prompts/additional) covers extraction, grouping, screening and evidence.
+- [Additional perspectives](../../prompts/additional) covers extraction, grouping, screening and evidence.
 
 The [prompt reconstruction](../../dataset/code/messages.py) uses the recorded choices and replies. The [generator](generate.py) makes fresh choices from the interviews. Repeated sampling, provider changes and batch order can change replies and judgments.
 
@@ -37,17 +37,17 @@ Generation uses temperature 0.6. The normal reply cap is 512 tokens. A single lo
 
 ## Reading the outputs
 
-Each generation directory contains a receipt and one file per call. The receipt lists initial answers, public replies and charged calls. The preparation command selects the common-start comparison eligible for the additional-position audit. It excludes critique and private instructions. Other balanced comparisons remain in the receipt. The two membership lists identify which anonymous replies fit each allowance.
+Each generation directory contains a receipt and one file per call. The receipt lists initial answers, public replies and charged calls. The preparation command selects the common-start comparison eligible for the additional-perspective audit. It excludes critique and private instructions. Other balanced comparisons remain in the receipt. The two membership lists identify which anonymous replies fit each allowance.
 
-The scorer compares the interviews and eligible replies with every reference position. Each judge writes a score file. The evidence directory retains individual responses and normalized spans. For a hand-built input, [example.json](example.json) gives the required fields. Omit initial answers to run only reference matching.
+The scorer compares the interviews and eligible replies with every reference perspective. Each judge writes a score file. The evidence directory retains individual responses and normalized spans. For a hand-built input, [example.json](example.json) gives the required fields. Omit initial answers to run only reference matching.
 
-For the pooled audit the judges see the initial answers separately. They group proposals, compare each group with the references and interviews, and locate evidence in later replies. The grouping procedure considers candidates in batches of up to 32. Equivalent proposals split across batches may survive separately. The output retains both judges' decisions. A malformed response that remains unresolved can stop this fresh audit. Historical runs also used explicit format reminders on retries.
+For the pooled audit the judges see the initial answers separately. They group paraphrases, compare each group with the references and interviews, and locate evidence in later replies. The grouping procedure considers candidates in batches of up to 32. Paraphrases in different batches may count twice. The output retains both judges' decisions. A malformed response that remains unresolved can stop this fresh audit. Historical runs also used explicit format reminders on retries.
 
 Fresh calls do not reproduce historical provider sampling or independent reviews. The [released decisions](../../dataset) support the numerical reproduction, including the actual membership and stopping choices for each question.
 
 ## Interviews and source excerpts
 
-The [interview comparison](interviews.py) uses the same endpoint settings and scikit-learn. Each input contains an ID, a question and at least two reference positions with their original excerpts. The following example illustrates the format.
+The [interview comparison](interviews.py) uses the same endpoint settings and scikit-learn. Each input contains an ID, a question and at least two reference perspectives with their original excerpts. The following example illustrates the format.
 
 ```json
 {"id":"library","question":"Should the library open on Sundays?","reference":[{"position":"Open if more staff can be hired.","excerpts":["Only if the library hires more staff."]},{"position":"Extend Saturday hours instead.","excerpts":["I would keep it open later on Saturday."]}]}

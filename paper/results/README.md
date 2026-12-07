@@ -6,9 +6,9 @@ Figure 1 and Table 1 each cover 300 discussions. They use [different samples](..
 
 The [scores by turn](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/coverage/study) and [counts beyond the reference](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/additional_counts/study) give the individual observations behind the comparisons.
 
-Ranges within estimates allow unresolved judgments to go either way. Confidence intervals also account for variation across discussions. All changes in reference coverage are in percentage points. Additional positions are counts per discussion.
+Ranges within estimates allow unresolved judgments to go either way. Confidence intervals also account for variation across discussions. All changes in reference coverage are in percentage points. Additional perspectives are counts per discussion.
 
-[Which positions do members miss?](../reference/#which-positions-do-members-miss) · [Choosing eight members](../membership/#choosing-eight-members) · [Human judgments](../judging/#human-judgments)
+[Which perspectives do members miss?](../reference/#which-positions-do-members-miss) · [Choosing eight members](../membership/#choosing-eight-members) · [Human judgments](../judging/#human-judgments)
 
 ## How much does pooling add?
 
@@ -51,18 +51,20 @@ All four methods start with the same eight interviews. Sharing lets members read
 
 The saved [Gemma](../../dataset/estimates/study-gemma-summary.json) and [Qwen](../../dataset/estimates/study-qwen-summary.json) estimates use `access` for sharing and `no-access` for private revision. For example, open `comparisons → high/access/no-access`. Under `bounds`, read `cumulative_full` for sharing and `difference_full` for its gain over private revision. Under `intervals`, the same difference includes sampling uncertainty.
 
-## Counting additional positions
+<a name="counting-additional-positions"></a>
 
-These are the last two columns of Table 1. Each entry is a mean per discussion at 84,000 tokens. Both judges must accept an addition and cite the same reply. The first count allows their groups to share just one proposal. The second requires the groups to be identical.
+## Counting additional perspectives
 
-| Method | Common proposal | Same grouping |
+These are the last two columns of Table 1. Each entry is a mean per discussion at 84,000 tokens. Both judges must accept an addition and cite the same reply. The first count allows their groups to share a single wording. The second requires the groups to be identical.
+
+| Method | Overlapping groups | Same grouping |
 | --- | ---: | ---: |
 | Private revision | 12.02 | 2.52 |
 | Sharing replies | 10.40 | 2.13 |
 | One Gemma agent | 9.91 | 3.11 |
 | One Qwen agent | 8.41 | 2.34 |
 
-Private revision leads under the first rule. One Gemma agent leads under the second. The [counting code](../../code/analysis/additional.py) checks both against the saved estimates for [common proposals](../../dataset/estimates/study-additional-overlap.json) and [identical groups](../../dataset/estimates/study-additional-summary.json). [Read an addition and its evidence](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study).
+Private revision leads under the first rule. One Gemma agent leads under the second. The [counting code](../../code/analysis/additional.py) checks both against the saved estimates for [overlapping groups](../../dataset/estimates/study-additional-overlap.json) and [identical groups](../../dataset/estimates/study-additional-summary.json). [Read an addition and its evidence](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study).
 
 ## Paired differences
 
@@ -132,9 +134,11 @@ Each row subtracts the comparator from the named method at 11,000 follow-up toke
 | OvertonBench | Gemma | Selective consultation | rotation | -1.56 | -4.07 to 0.29 |
 | OvertonBench | Qwen | Selective consultation | rotation | -0.03 | -1.43 to 1.25 |
 
-## Positions beyond the reference
+<a name="positions-beyond-the-reference"></a>
 
-The judges consider distinct positions absent from both the reference and the interviews. The stricter exploratory count requires agreement on grouping and overlapping evidence. These positions do not enter recall. Each difference subtracts rotation from selective consultation.
+## Perspectives beyond the reference
+
+The judges consider distinct perspectives absent from both the reference and the interviews. The stricter exploratory count requires agreement on grouping and overlapping evidence. These perspectives do not enter recall. Each difference subtracts rotation from selective consultation.
 
 | Models | Judge | Discussions | Selective | Rotation | 95% interval for difference |
 |---|---|---|---|---|---|
@@ -145,4 +149,4 @@ The judges consider distinct positions absent from both the reference and the in
 | Gemma-Qwen | Gemma | 1178 | 1.77 | 1.84 | -0.16 to 0.02 |
 | Gemma-Qwen | Qwen | 1178 | 2.08 | 2.17 | -0.19 to 0.01 |
 
-The difference between pairings emerged during analysis. On the 1,032 discussions still awaiting assessment, the gain from selection was 0.43 positions larger with DeepSeek than with Qwen (95% interval 0.33 to 0.54). In the [paired estimates](../../dataset/estimates/exploratory-family-difference.csv), select `later-audits`, `11000` and `both-strict-exploratory`. The [speaker counts](../../dataset/estimates/exploratory-speakers.csv) show how often each model contributed.
+The difference between pairings emerged during analysis. On the 1,032 discussions still awaiting assessment, the gain from selection was 0.43 perspectives larger with DeepSeek than with Qwen (95% interval 0.33 to 0.54). In the [paired estimates](../../dataset/estimates/exploratory-family-difference.csv), select `later-audits`, `11000` and `both-strict-exploratory`. The [speaker counts](../../dataset/estimates/exploratory-speakers.csv) show how often each model contributed.

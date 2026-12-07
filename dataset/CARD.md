@@ -237,17 +237,19 @@ dataset_info:
 ---
 # Measuring Completeness in Agent Societies
 
-The collection follows 1,178 WildSCOPE discussions and 55 OvertonBench questions. Each reply links to the positions it addresses, the earlier replies the speaker could read and the passages the judges cited. Separate tables cover positions proposed beyond the human reference.
+The collection follows 1,178 WildSCOPE discussions and 55 OvertonBench questions. Each reply links to the perspectives it addresses, the earlier replies the speaker could read and the passages the judges cited. Separate tables cover perspectives proposed beyond the human reference.
 
-**Access.** The complete text archive is restricted. The [public dataset](https://huggingface.co/datasets/searchsim/agent-society-completeness) includes screened questions, reference positions, replies and passages alongside the numerical records. See the [release terms](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/TERMS.md).
+**Access.** The complete text archive is restricted. The [public dataset](https://huggingface.co/datasets/searchsim/agent-society-completeness) includes screened questions, reference perspectives, replies and passages alongside the numerical records. See the [release terms](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/TERMS.md).
 
-## Follow a position
+<a name="follow-a-position"></a>
+
+## Follow a perspective
 
 1. Choose a question and study in `questions`. Keep both `question_id` and `track` in every join. The same question occurs under several conditions.
 2. Select a method and sequence in `sequences`. Sort by step. The initial interviews precede the published answers. Setup calls include interviews that members never read.
 3. Join each call to `calls` by call ID. Use its answer ID to find the two judgments in `matches`. Reference IDs link to `positions`.
-4. For each judge, count a position at its first full match. Compare its earlier partial matches with the cited passages in `evidence`. Keep unresolved judgments separate.
-5. For positions outside the reference, join `groups` to `additional_evidence` by judge and representative. Candidate IDs refer to `candidates`. Count each accepted group once per method with supporting evidence. Restrict replies to the comparison and allowance in the numerical edition.
+4. For each judge, count a perspective at its first full match. Compare its earlier partial matches with the cited passages in `evidence`. Keep unresolved judgments separate.
+5. For perspectives outside the reference, join `groups` to `additional_evidence` by judge and representative. Candidate IDs refer to `candidates`. Count each accepted group once per method with supporting evidence. Restrict replies to the comparison and allowance in the numerical edition.
 
 ## Tables
 
@@ -260,8 +262,8 @@ The collection follows 1,178 WildSCOPE discussions and 55 OvertonBench questions
 | matches | 4,789,757 | Both judges' decisions for one scored answer and reference entry |
 | evidence | 626,414 | One judge's cited passage for a full or partial match |
 | reviews | 12,790 | One independent reviewer decision, with a quote where supplied |
-| candidates | 152,340 | A proposed additional position, its extractor and source answer |
-| groups | 118,622 | One judge's grouping and decision, including rejected proposals |
+| candidates | 152,340 | A proposed additional perspective, its extractor and source answer |
+| groups | 118,622 | One judge's grouping and decision, including rejected candidates |
 | additional_evidence | 135,887 | A passage that supports a group according to one judge |
 
 Each table contains gzip JSON Lines in batches of up to 75 questions. Filenames align across tables. A missing batch for an optional table means there were no rows. IDs are local to a question and study unless stated otherwise. Candidate IDs repeat across source replies. The nearest field is a source identifier interpreted according to the decision. Segment numbers start at one and include both endpoints. The two scoring tasks use different segment rules. Main matches preserve whitespace when splitting at punctuation or newlines. Additional evidence joins the selected segments with spaces.
@@ -285,6 +287,6 @@ for path in sorted(Path("matches").glob("controlled-*.jsonl.gz")):
 
 ## Scope
 
-The single split contains study observations. Keep all appearances of each question together when making new splits. Repeated calls, candidate groups and judgments are dependent. The controlled sample overlaps the broader study. Automated labels describe what each judge credited. They can share errors. Additional positions have no independent guarantee of accuracy or endorsement. No score estimates the proportion of every conceivable position on a question.
+The single split contains study observations. Keep all appearances of each question together when making new splits. Repeated calls, candidate groups and judgments are dependent. The controlled sample overlaps the broader study. Automated labels describe what each judge credited. They can share errors. Additional perspectives have no independent guarantee of accuracy or endorsement. No score estimates the proportion of every conceivable perspective on a question.
 
-[WildSCOPE and PluralEval](https://aclanthology.org/2026.acl-long.1957/) provide discussion-based positions. [OvertonBench](https://huggingface.co/datasets/elinorpd/overtonbench) supplies voting clusters, each represented here by a participant response. Credit both sources and *Measuring Completeness in Agent Societies*. Retain each source's terms and attribution. No blanket license covers this collection. Do not identify participants.
+[WildSCOPE and PluralEval](https://aclanthology.org/2026.acl-long.1957/) provide discussion-based perspectives. [OvertonBench](https://huggingface.co/datasets/elinorpd/overtonbench) supplies voting clusters, each represented here by a participant response. Credit both sources and *Measuring Completeness in Agent Societies*. Retain each source's terms and attribution. No blanket license covers this collection. Do not identify participants.

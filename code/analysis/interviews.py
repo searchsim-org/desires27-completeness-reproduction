@@ -1,4 +1,4 @@
-"""Reproduce the comparisons of eight members and the analysis of missed positions."""
+"""Reproduce the comparisons of eight members and the analysis of missed perspectives."""
 import gzip
 import json
 from itertools import combinations

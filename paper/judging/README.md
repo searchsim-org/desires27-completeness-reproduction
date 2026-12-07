@@ -1,8 +1,8 @@
 # How reliable are the judgments?
 
-In the [inflation exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md), a member explains why employers might avoid nominal wage cuts. Gemma credits the position that such cuts are rare. Qwen withholds full credit. The reply leaves the frequency implicit.
+In the [inflation exchange](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/EXAMPLE.md), a member explains why employers might avoid nominal wage cuts. Gemma credits the perspective that such cuts are rare. Qwen withholds full credit. The reply leaves the frequency implicit.
 
-The [individual judgments](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_positions/study) link positions to replies. The [independent reviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/reviews/study) cover selected cases.
+The [individual judgments](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_positions/study) link perspectives to replies. The [independent reviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/reviews/study) cover selected cases.
 
 Gemma and Qwen score each answer independently. Both also generated answers in parts of the study. We report the estimates separately. The independent checks below use two other models, Sol and Opus. All four sets of decisions are automated.
 
@@ -10,9 +10,9 @@ Gemma and Qwen score each answer independently. Both also generated answers in p
 
 ## Human judgments
 
-Does the answer express the position in full? Agreement counts cases where both judges say yes or both say no. Cohen's κ adjusts for chance agreement. The last column shows how often both judges gave full credit among cases where at least one did.
+Does the answer express the perspective in full? Agreement counts cases where both judges say yes or both say no. Cohen's κ adjusts for chance agreement. The last column shows how often both judges gave full credit among cases where at least one did.
 
-Two people (A and B) independently assessed 18 passages for six positions in six discussions. The sample deliberately includes model disagreements. One person left one passage unclear. All comparisons below use the remaining 17.
+Two people (A and B) independently assessed 18 passages for six perspectives in six discussions. The sample deliberately includes model disagreements. One person left one passage unclear. All comparisons below use the remaining 17.
 
 | Judges | Cases | Agreement | Cohen's κ | Both full / either full |
 | --- | ---: | ---: | ---: | ---: |
@@ -25,13 +25,13 @@ Two people (A and B) independently assessed 18 passages for six positions in six
 
 The two people agreed on 16 decisions. Both gave full credit once and both withheld it 15 times. When distinguishing full, partial and absent matches, they agreed on 12 of 17 grades (κ = 0.47). These few cases cannot establish which model best matches human judgments across the study.
 
-Both people also checked two additional positions. They agreed that the cited passages expressed both in full. Only one person checked for duplicates and flagged one.
+Both people also checked two additional perspectives. They agreed that the cited passages expressed both in full. Only one person checked for duplicates and flagged one.
 
 [Instructions and sampling](../../prompts/judging/human.md) · [Counts by grade](../../dataset/checks/agreement.json)
 
 ## Agreement across complete exchanges
 
-In a separate sample, four models assessed 48 reference positions across 12 discussions. Each case pairs one answer with one position. Each row excludes cases that either judge left unclear. The human check includes selected disagreements. The exchange check covers every answer for the sampled positions. Agreement rates therefore describe different samples.
+In a separate sample, four models assessed 48 reference perspectives across 12 discussions. Each case pairs one answer with one perspective. Each row excludes cases that either judge left unclear. The human check includes selected disagreements. The exchange check covers every answer for the sampled perspectives. Agreement rates therefore describe different samples.
 
 | Judges | Cases | Agreement | Cohen's κ | Both full / either full |
 | --- | ---: | ---: | ---: | ---: |
@@ -44,19 +44,21 @@ In a separate sample, four models assessed 48 reference positions across 12 disc
 
 Gemma and Qwen both withheld full credit in 5,614 cases. This accounts for most of their 99.2% agreement. They both gave full credit in only two cases.
 
-Across the 300 discussions, Gemma credits 82 reference positions to discussion alone. Qwen agrees on 11. The [overlap counts](../figures/#do-the-societies-cover-the-same-positions) compare the positions recovered at any point in the exchange.
+Across the 300 discussions, Gemma credits 82 reference perspectives to discussion alone. Qwen agrees on 11. The [overlap counts](../figures/#do-the-societies-cover-the-same-positions) compare the perspectives recovered at any point in the exchange.
 
 `python3 code/analysis/agreement.py` reproduces both tables from the [passage counts](../../dataset/checks/agreement.json) and [exchange judgments](../../dataset/records/controlled). The passage comparison uses the original judgments. Entries labeled `revised` use different instructions and show three passages together.
 
 ## What the judges see
 
-The main judge sees the question, numbered reference positions and numbered passages from answers. Method names are hidden. Full credit requires the position, including its essential reasons and conditions, within one answer. A partial match captures a substantive part. Agreement with the position is unnecessary. Each positive decision identifies a contiguous passage.
+The main judge sees the question, numbered reference perspectives and numbered passages from answers. Method names are hidden. Full credit requires the perspective, including its essential reasons and conditions, within one answer. A partial match captures a substantive part. Agreement with the perspective is unnecessary. Each positive decision identifies a contiguous passage.
 
-Each batch has up to ten answers and twelve positions. A checked answer with an omitted position receives zero for that position. Invalid output triggers a retry and smaller batches. An unresolved pair stays unclear. The parser checks the cited range. Two judges can still agree on a questionable match.
+Each batch has up to ten answers and twelve perspectives. A checked answer with an omitted perspective receives zero for that perspective. Invalid output triggers a retry and smaller batches. An unresolved pair stays unclear. The parser checks the cited range. Two judges can still agree on a questionable match.
 
-## Which positions did the interviews already cover?
+<a name="which-positions-did-the-interviews-already-cover"></a>
 
-We sampled 48 of the 1,232 cases where either judge credited a new position to peer critique alone or selective consultation alone. Sol found 32 of these positions in the interviews. Opus found 26. This sample excludes positions both judges missed.
+## Which perspectives did the interviews already cover?
+
+We sampled 48 of the 1,232 cases where either judge credited a new perspective to peer critique alone or selective consultation alone. Sol found 32 of these perspectives in the interviews. Opus found 26. This sample excludes perspectives both judges missed.
 
 `python3 code/analysis/review.py` reconstructs this comparison and counts unclear judgments separately. In the complete exchanges above, either Sol or Opus gave full credit in 163 cases. The other judge left 17 of these unclear, leaving 146 for comparison.
 

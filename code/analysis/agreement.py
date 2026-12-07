@@ -1,4 +1,4 @@
-"""Agreement on whether an answer expresses a reference position in full."""
+"""Agreement on whether an answer expresses a reference perspective in full."""
 import json
 from itertools import combinations
 from collections import Counter, defaultdict

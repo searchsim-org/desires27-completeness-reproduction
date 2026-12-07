@@ -2,7 +2,7 @@
 
 [What members learn from peers](#which-positions-do-members-pick-up-from-peers)
 
-[Repeating each exchange](repeats) separates the gain from trying again from the gain of changing how members communicate. [Which positions overlap?](../figures#do-the-societies-cover-the-same-positions)
+[Repeating each exchange](repeats) separates the gain from trying again from the gain of changing how members communicate. [Which perspectives overlap?](../figures#do-the-societies-cover-the-same-positions)
 
 [Table 1](../results#what-does-exchange-add) compares four ways to continue the same interviews. [Figure 2](../figures) follows the first matches in ten discussions. The table averages all 300.
 
@@ -25,7 +25,7 @@ At 84,000 tokens the 95% intervals for the difference in new full matches span �
 | Selective consultation and rotation | Who speaks next, given the same running memory |
 | Peer critique and selective consultation | Another member comments before the speaker revises |
 
-The selective rule uses words in the interviews and recent context to choose a speaker. It can return to the same member. The gap rule uses a fixed list of aspects. Neither consults reference positions. The [exact rules](../../dataset/code/messages.py) show the text available on each turn. The methods above cover different subsets. [Sample sizes](../../dataset/estimates/comparisons.csv) accompany each comparison.
+The selective rule uses words in the interviews and recent context to choose a speaker. It can return to the same member. The gap rule uses a fixed list of aspects. Neither consults reference perspectives. The [exact rules](../../dataset/code/messages.py) show the text available on each turn. The methods above cover different subsets. [Sample sizes](../../dataset/estimates/comparisons.csv) accompany each comparison.
 
 [Controlled prompt](../../prompts/generation/controlled.txt) · [Exchange prompt](../../prompts/generation/exchange.txt) · [Speaker instructions](../../prompts/generation/instructions.json) · [Gemma estimates](../../dataset/estimates/study-gemma-summary.json) · [Qwen estimates](../../dataset/estimates/study-qwen-summary.json) · [Speaker counts](../../dataset/estimates/exploratory-speakers.csv)
 
@@ -33,11 +33,13 @@ The selective rule uses words in the interviews and recent context to choose a s
 
 [Reproduce the paper](..) · [Results](../results) · [Prompts](../../prompts)
 
-## Which positions do members pick up from peers?
+<a name="which-positions-do-members-pick-up-from-peers"></a>
+
+## Which perspectives do members pick up from peers?
 
 In the [comparison with source excerpts](../reference/#does-seeing-the-opinions-help), eight members answer twice. We repeat the second round with the same members, excerpts and first replies. In one case members can read all eight replies. In the other they can read only their own.
 
-For 2,750 positions, at least one member received a supporting excerpt in the first round and at least one received none for that position in either round. We ask whether any member in the latter group expresses the position in full. We retrieve the two closest eligible replies per position and condition by character similarity and give the pooled replies to each judge.
+For 2,750 perspectives, at least one member received a supporting excerpt in the first round and at least one received none for that perspective in either round. We ask whether any member in the latter group expresses the perspective in full. We retrieve the two closest eligible replies per perspective and condition by character similarity and give the pooled replies to each judge.
 
 | Gain from sharing, in percentage points | Gemma | Qwen |
 | --- | ---: | ---: |
@@ -45,8 +47,8 @@ For 2,750 positions, at least one member received a supporting excerpt in the fi
 | Missing in the first round | 1.24 | 0.95 |
 | Either | 5.28 | 4.62 |
 
-The two rows use the same denominator. Values differ slightly from their sum through rounding. They describe what members without an excerpt recover. A position already expressed by anyone adds nothing to society recall.
+The two rows use the same denominator. Values differ slightly from their sum through rounding. They describe what members without an excerpt recover. A perspective already expressed by anyone adds nothing to society recall.
 
-Across all 7,625 reference positions, we also check the two closest replies per round from any member. The change in mean society recall is −0.38 points under Gemma and −0.57 under Qwen. Both 95% intervals include zero. This comparison fixes the number of replies. Reading peers’ replies costs additional input tokens.
+Across all 7,625 reference perspectives, we also check the two closest replies per round from any member. The change in mean society recall is −0.38 points under Gemma and −0.57 under Qwen. Both 95% intervals include zero. This comparison fixes the number of replies. Reading peers’ replies costs additional input tokens.
 
-[Estimates and paired intervals](../../dataset/estimates/sharing.csv) give the weighted differences for all eligible positions (`gain_peer_recall`), those already expressed (`gain_peer_repeat_recall`), those missing (`gain_peer_new_recall`) and the whole society (`gain_added`). The first three weight eligible positions by discussion sampling weight. The last averages discussion scores.
+[Estimates and paired intervals](../../dataset/estimates/sharing.csv) give the weighted differences for all eligible perspectives (`gain_peer_recall`), those already expressed (`gain_peer_repeat_recall`), those missing (`gain_peer_new_recall`) and the whole society (`gain_added`). The first three weight eligible perspectives by discussion sampling weight. The last averages discussion scores.

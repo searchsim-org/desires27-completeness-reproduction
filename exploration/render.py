@@ -137,7 +137,7 @@ def example_html(example, number, upper):
                        + table(("Text reviewed", "Judgment", "Quoted evidence"), rows) + "</details>")
     title = example["question"].split("\n", 1)[0].strip()
     body = example["question"][len(title):].strip()
-    overview_head = ("Human reference position", "Common start", *(label_for_method(m) for m in arms))
+    overview_head = ("Reference perspective", "Common start", *(label_for_method(m) for m in arms))
     transcripts = "".join(f'<details><summary>{esc(label_for_method(m))} · {len(example["methods"][m]["all"])} replies</summary>'
                           + answer_blocks(example, example["methods"][m]["all"], m, profiles,
                                           example["methods"][m].get(str(upper))) + "</details>"
@@ -150,9 +150,9 @@ def example_html(example, number, upper):
 <p><strong>Speaker order</strong> {esc(" → ".join(profiles[k]["name"] for k in example["speaker_order"]))}</p>
 <details><summary>All {len(example["candidate_profiles"])} candidate profiles</summary>{profile_cards(example["candidate_profiles"])}</details>
 <h3>Perspectives recovered or missed</h3>
-<p>Follow-up columns use replies within the {upper:,}-token allowance. Each cell shows the best match in that column’s replies. Click a position for every individual judgment, including later replies.</p>
-<div class="tools"><label>Find a position <input type="search"></label>
-<label>Coverage <select><option value="all">All positions</option><option value="missing">No full match anywhere</option>
+<p>Follow-up columns use replies within the {upper:,}-token allowance. Each cell shows the best match in that column’s replies. Click a perspective for every individual judgment, including later replies.</p>
+<div class="tools"><label>Find a perspective <input type="search"></label>
+<label>Coverage <select><option value="all">All perspectives</option><option value="missing">No full match anywhere</option>
 <option value="new">New full match in follow-ups</option><option value="starting">Full match in common start</option></select></label></div>
 {table(overview_head, overview)}
 <h3>Transcripts</h3>
@@ -161,9 +161,9 @@ def example_html(example, number, upper):
 <h3>Peer completion</h3>
 <p><strong>Author</strong> {esc(profiles[target["author"]]["name"])} · <strong>Peer</strong> {esc(profiles[target["peer"]]["name"])}</p>
 <blockquote>{esc(target["quote"])}</blockquote><p><strong>Open question</strong> {esc(target["open_question"])}</p>
-<details><summary>Blinded completion judgments · {len(audited)} reference positions</summary>{''.join(audited)}</details>
+<details><summary>Blinded completion judgments · {len(audited)} reviewed</summary>{''.join(audited)}</details>
 <h3>Individual matching judgments</h3>
-<p>Each row is one answer judged against the selected reference position. Positive judgments include the exact quoted passage. These are model judgments and can contain errors.</p>
+<p>Each row is one answer judged against the selected reference perspective. Positive judgments include the exact quoted passage. These are model judgments and can contain errors.</p>
 {''.join(judgments)}
 <p><a href="#top">Back to examples</a></p></article>'''
 

@@ -1,4 +1,4 @@
-"""Print the recorded calls and both judgments for a position."""
+"""Print the recorded calls and both judgments for a perspective."""
 import argparse,json
 from records import records
 

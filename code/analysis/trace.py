@@ -1,4 +1,4 @@
-"""Follow the first full match to each position in a single exchange."""
+"""Follow the first full match to each perspective in a single exchange."""
 import argparse
 from records import records
 
