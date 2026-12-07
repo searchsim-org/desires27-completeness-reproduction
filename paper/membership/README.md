@@ -1,6 +1,6 @@
 # Why use several agents?
 
-[Figure 1](../figures) compares independent answers with one agent at comparable token use. See the [recall curves and paired intervals](../results#how-much-does-pooling-add).
+[Figure 1](../figures) shows how recall changes as we pool more independent answers. [Recall by group size and comparison with one agent](../results#how-much-does-pooling-add).
 
 The [interviews](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/shared_start/study) give the roles, models and initial answers for 30 questions. The [call records](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/calls/study) and [answer order](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/sequences/study) cover the larger membership comparisons.
 
@@ -10,7 +10,7 @@ Pooling answers tells us what different members contribute before anyone reads a
 
 The balanced sample contains 100 discussions per community. Each question has three assignments of roles and answer order. We pool the first 1, 2, 4, 8 and 16 answers within each assignment, then average within question. Larger pools include the smaller ones. Recall can only rise or stay constant. The size of the gain and the comparison with one agent are empirical.
 
-For example, Gemma as judge credits 5.30–5.31% of perspectives to one independent Gemma answer and 15.29–15.35% to sixteen. The ranges allow for unclear matches. [All sizes and both judges](../results#how-much-does-pooling-add).
+With Gemma generating and judging the answers, mean recall rises from 5.3% for one member to 15.3% for sixteen. [All sizes and both judges](../results#how-much-does-pooling-add).
 
 ## Choice of members
 
@@ -26,14 +26,14 @@ In a separate comparison on the 300 controlled discussions, four members per fam
 
 We ask a model to rank the sixteen interviews by the perspectives each adds to those already chosen. We retain the first four per family. Only the retained answers count. All methods have access to the same interviews. Ranking adds about 4,724 tokens per discussion.
 
-| Eight retained answers | Gemma | Qwen |
+| Eight retained answers | Gemma recall (%) | Qwen recall (%) |
 | --- | ---: | ---: |
-| Random, averaged across all 4,900 groups | 19.55% | 23.50% |
-| Ranked individually | 19.99% | 24.32% |
-| Selected for complementary perspectives | 20.10% | 24.49% |
-| Random groups of similar length | 20.09% | 24.26% |
+| Random, averaged across all 4,900 groups | 19.5 | 23.5 |
+| Ranked individually | 20.0 | 24.3 |
+| Selected for complementary perspectives | 20.1 | 24.5 |
+| Random groups of similar length | 20.1 | 24.3 |
 
-The selected interviews average 1,727 words, compared with 1,538 for a random group. Among groups within 5% of the selected word count, the advantage is 0.01 points [−0.39, 0.41] and 0.23 [−0.19, 0.64]. We added the length comparison after inspecting the first 26 discussions.
+The selected interviews average 1,727 words, compared with 1,538 for a random group. Among groups within 5% of the selected word count, the gain from selection is 0.0 percentage points under Gemma (95% CI [−0.4, 0.4]) and 0.2 under Qwen (95% CI [−0.2, 0.6]). We added this comparison after inspecting the first 26 discussions.
 
 Looking back, in 296 discussions at least one group retained every perspective each judge credited to the sixteen answers. The same eight members had to suffice for both judges. The model found such a group in 35.3% of discussions, compared with 27.0% for random selection and 33.5% for similar lengths. These percentages use the study weights. This retrospective comparison concerns perspectives already expressed in the interviews.
 

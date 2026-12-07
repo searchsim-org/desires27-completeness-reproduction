@@ -22,12 +22,12 @@ An excerpt is a passage from the original discussion used to construct a referen
 
 For each discussion we compute recall separately for the two groups. We then average the discussion scores with the same weights as in the controlled comparison. Only full matches count.
 
-| Society | Judge | One excerpt | Several excerpts | Difference in points (95% interval) |
-| --- | --- | ---: | ---: | ---: |
-| Private revision | Gemma | 6.17% | 24.52% | 18.36 [16.60, 20.12] |
-| Sharing | Gemma | 5.93% | 24.05% | 18.12 [16.28, 19.90] |
-| Private revision | Qwen | 6.77% | 17.99% | 11.22 [9.41, 13.02] |
-| Sharing | Qwen | 6.18% | 16.39% | 10.22 [8.46, 11.97] |
+| Method | Judge | One excerpt (%) | Several excerpts (%) | Difference (points) | 95% CI |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Private revision | Gemma | 6.2 | 24.5 | 18.4 | [16.6, 20.1] |
+| Discussion | Gemma | 5.9 | 24.0 | 18.1 | [16.3, 19.9] |
+| Private revision | Qwen | 6.8 | 18.0 | 11.2 | [9.4, 13.0] |
+| Discussion | Qwen | 6.2 | 16.4 | 10.2 | [8.5, 12.0] |
 
 Several excerpts can come from one participant. The comparison describes how much of the discussion supports a perspective. It cannot establish how many people share it or whether a model knows it.
 
@@ -35,11 +35,10 @@ Several excerpts can come from one participant. The comparison describes how muc
 
 We randomly choose half the perspectives in each discussion and distribute their excerpts among eight members. Members answer independently and then read the first replies before answering again. They see neither the group labels nor the reference summaries. We compare with the same roles answering the question alone.
 
-| Change in full recall, percentage points | Gemma | Qwen |
-| --- | ---: | ---: |
-| Perspectives whose excerpts members received | +13.42 | +16.52 |
-| Remaining perspectives | −0.05 | +1.05 |
-| Difference in gains (95% interval) | 13.46 [11.86, 15.06] | 15.46 [13.82, 17.16] |
+| Judge | Gain with excerpts (points) | Gain for remaining perspectives (points) | Difference (points) | 95% CI |
+| --- | ---: | ---: | ---: | ---: |
+| Gemma | 13.4 | 0.0 | 13.5 | [11.9, 15.1] |
+| Qwen | 16.5 | 1.1 | 15.5 | [13.8, 17.2] |
 
 The gain follows the information supplied. The excerpts come from the same discussions used to build the reference, so this measures reconstruction. Similar views can occur in both halves. Fourteen withheld groups share an identical excerpt with a supplied group.
 

@@ -2,7 +2,7 @@
 
 ## How much does each member add?
 
-[Figure 1 estimates](../../dataset/estimates/comparisons.csv) cover 300 discussions. Circles and squares distinguish the models answering the question. Color identifies the judge. The shaded range shows how recall changes if every unresolved match counts. The adjacent table compares independent answers with one agent at comparable token use.
+[Figure 1](../results/#how-much-does-pooling-add) shows mean recall across 300 discussions. The lines count confirmed matches. Shading shows how far recall could rise if every unclear match counted. [Compare with one agent](../results/#could-one-agent-cover-as-much).
 
 <a name="when-does-each-position-first-appear"></a>
 

@@ -6,7 +6,7 @@ Each line in `interviews.jsonl.gz` describes one of the 300 discussions. Questio
 
 | Field | Meaning |
 | --- | --- |
-| community, quartile, weight | Community, reference-size stratum and sampling weight |
+| community, quartile, weight | Community, reference size group and sampling weight |
 | support | Number of source excerpts for each perspective |
 | shown | Whether we assigned that perspective’s excerpts to members in the withholding comparison |
 | words | Length of each interview. The first eight use general roles. The next eight use roles derived from the question. Gemma and Qwen alternate, starting with Gemma. |

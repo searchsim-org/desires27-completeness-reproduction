@@ -1,13 +1,13 @@
-# What does a second attempt add?
+# How much does repeating an exchange add?
 
-After private revision, we can ask the same members to answer again privately or let them read one another’s replies. The table gives the extra percentage of human perspectives recovered across 300 discussions. Each exchange has 16 replies. Ranges reflect unresolved judgments.
+We pool two exchanges of 16 replies each, starting from the same interviews. The table gives the increase in full recall over the first exchange, in percentage points, across 300 discussions. Only confirmed matches count.
 
 | First exchange | Second exchange | Gemma judge | Qwen judge |
 | --- | --- | ---: | ---: |
-| Private | Private | 1.50 | 2.55–2.69 |
-| Private | Sharing | 1.48 | 2.12–2.27 |
-| Sharing | Private | 1.71 | 2.75–2.91 |
-| Sharing | Sharing | 1.42 | 2.06–2.23 |
+| Private revision | Private revision | 1.5 | 2.6 |
+| Private revision | Discussion | 1.5 | 2.2 |
+| Discussion | Private revision | 1.7 | 2.8 |
+| Discussion | Discussion | 1.4 | 2.1 |
 
 [How members exchange replies](..) · [Judging instructions](../../../prompts/judging/match.txt) · [Counts by discussion](../../../dataset/repeats/fixed16.csv.gz)
 
@@ -26,20 +26,20 @@ Each pair receives credit once for every human reference perspective expressed a
 
 ## What if each exchange has the same token allowance?
 
-At 84,000 tokens per exchange, both judges favor a private second attempt. Entries give the extra recall from choosing private revision over sharing for that attempt, in percentage points. The intervals are individual 95% intervals.
+Each exchange has 84,000 tokens. The difference gives the gain in full recall from choosing private revision over discussion for the second exchange. The 95% confidence intervals account for unclear matches and variation across discussions.
 
-| First exchange | Judge | Gain | Interval |
+| First exchange | Judge | Difference (points) | 95% CI |
 | --- | --- | ---: | ---: |
-| Private | Gemma | 0.44–0.48 | 0.07–0.85 |
-| Private | Qwen | 0.96–1.36 | 0.39–1.97 |
-| Sharing | Gemma | 0.79–0.82 | 0.33–1.31 |
-| Sharing | Qwen | 1.26–1.73 | 0.65–2.37 |
+| Private revision | Gemma | 0.5 | [0.1, 0.9] |
+| Private revision | Qwen | 1.1 | [0.4, 2.0] |
+| Discussion | Gemma | 0.8 | [0.3, 1.3] |
+| Discussion | Qwen | 1.4 | [0.6, 2.4] |
 
 [Counts at 84,000 tokens](../../../dataset/repeats/high.csv.gz). The two attempts use about 148,000 tokens together when we count the common start once. In the code, the private-first rows reverse the sign of `PS_minus_PP`. The sharing-first rows use `SP_minus_SS` directly.
 
 ## Reproduce the estimates
 
-`python3 code/analysis/repeats.py` prints recall, paired differences, confidence intervals and mean token use. NumPy is the only dependency. The compressed CSV files contain counts for each discussion. No model access is needed.
+`python3 code/analysis/repeats.py` prints recall, paired differences, confidence intervals and mean token use. Use `estimate` for the tables above. The `bounds` field allows unclear matches to count either way. NumPy is the only dependency. The compressed CSV files contain counts for each discussion. No model access is needed.
 
 - `fixed16` allows 16 replies in each exchange, including the common first reply.
 - `matched` retains complete replies up to the lowest expenditure across the four 16-reply exchanges in a discussion.

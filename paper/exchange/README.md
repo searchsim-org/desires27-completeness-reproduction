@@ -12,7 +12,7 @@ Eight members start from the same interviews, speak in the same order and share 
 
 The sample contains 25 discussions per reference-size quartile in each of three communities. We exclude questions flagged for prior use or reserved for calibration. These discussions also occur in the broader study.
 
-At 84,000 tokens the 95% intervals for the difference in new full matches span −1.17 to 0.26 percentage points with Gemma judging and −2.84 to 0.60 with Qwen. Both include zero. The [fixed-turn comparison](../cost) gives each method sixteen replies.
+At 84,000 tokens, discussion trails private revision by 0.5 percentage points under Gemma and 1.1 under Qwen. The [paired differences and 95% confidence intervals](../results#paired-differences) also cover the comparison at 16 replies.
 
 ## Other ways to exchange information
 

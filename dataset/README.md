@@ -88,7 +88,7 @@ for key in method["prefixes"]["fixed16"]:
 | Field | Meaning |
 | --- | --- |
 | track, id, order | Sample, SHA-256 of the source question ID, order used for resampling. Join on track and id. |
-| community, models, prior_use, quartile, weight | Source, generator families, recorded prior exposure, size stratum and sampling weight where applicable. Null means unavailable. |
+| community, models, prior_use, quartile, weight | Source, generator families, recorded prior exposure, reference size group and sampling weight where applicable. Null means unavailable. |
 | references | Perspective IDs within this question. All enter the denominator. |
 | methods | Ordered call IDs for independent answers, profiles and follow-ups. Initial answers count toward coverage. Setup includes all interviews charged. Only published answers earn credit after the start. Prefixes give complete replies through each controlled stopping point. |
 | calls | Call ID to answer ID, requested model, cap, stop reason, input and output tokens, words and, where recorded, speaker and visible calls. Interview IDs end in the zero-based [role index](../prompts/generation/roles.json). |

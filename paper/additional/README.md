@@ -2,7 +2,7 @@
 
 # Which relevant perspectives fall outside the reference?
 
-[Table 1](../results#counting-additional-positions) gives two counts because judges can agree that a perspective is additional yet group its paraphrases differently.
+[The results table](../results#counting-additional-positions) gives two counts because judges can agree that a perspective is additional yet group its paraphrases differently.
 
 The [additional perspectives](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/read_additions/study) pair each perspective with a passage from an agent. The same perspective can appear under several methods or allowances. The [counts by question](https://huggingface.co/datasets/searchsim/agent-society-completeness/viewer/additional_counts/study) include comparisons with no additions.
 
@@ -21,9 +21,9 @@ For example, an agent attributed low third-party support to overlap between vote
 
 ## Agreement changes the count
 
-In the broader study the strict count requires both judges to accept the same group, choose the same representative and cite overlapping passages in the same reply. At 11,000 follow-up tokens, selective consultation and rotation contribute 1.63 and 1.24 additional perspectives per question with Gemma and DeepSeek. With Gemma and Qwen the means are 1.05 and 1.08. This audit includes the two single agents. It excludes critique and OvertonBench.
+In the broader study the strict count requires both judges to accept the same group, choose the same representative and cite overlapping passages in the same reply. At 11,000 follow-up tokens, selective consultation and rotation contribute 1.6 and 1.2 additional perspectives per question with Gemma and DeepSeek. With Gemma and Qwen the means are 1.0 and 1.1. This audit includes the two single agents. It excludes critique and OvertonBench.
 
-In the controlled study the judges must cite the same reply. For the first count we pair as many accepted groups as possible across judges, using each group once. A pair must share at least one wording. For the stricter count the groups must contain exactly the same wordings. The judges may choose different representatives or passages. At 84,000 tokens the stricter means are 2.13 with access to later peer replies and 2.52 without. Different grouping can exclude genuine additions. Judge-specific counts are much larger. Keep these comparisons separate.
+In the controlled study the judges must cite the same reply. For the first count we pair as many accepted groups as possible across judges, using each group once. A pair must share at least one wording. For the stricter count the groups must contain exactly the same wordings. The judges may choose different representatives or passages. At 84,000 tokens the stricter means are 2.1 for discussion and 2.5 for private revision. Different grouping can exclude genuine additions. Judge-specific counts are much larger. Keep these comparisons separate.
 
 [Pooling code](../../code/generate/pooled.py) · [Broader study](../../code/analysis/archive.py) · [Controlled counts](../../dataset/estimates/study-additional-summary.json) · [Alternative grouping](../../dataset/estimates/study-additional-overlap.json) · [Individual decisions](../../dataset/records)
 

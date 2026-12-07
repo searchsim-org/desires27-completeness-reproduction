@@ -60,15 +60,22 @@ def reconstruct(rows):
     w = weights(meta)
     names = list(measures(0))
     values = np.array([list(measures(i).values()) for i in range(16)])
+    confirmed = []
     bounds = []
     costs = []
     for g, r in zip(ordered, meta):
         n = int(r["references"])
         assert sum(int(x["count"]) for x in g) == n
+        confirmed_total = np.zeros(len(names))
         total = np.zeros((len(names), 2))
         for x in g:
-            a = values[list(map(int, x["states"].split()))]
+            states = list(map(int, x["states"].split()))
+            # A match is confirmed only if it occurs in every possible assignment.
+            confirmed_state = np.bitwise_and.reduce(states)
+            confirmed_total += int(x["count"]) * values[confirmed_state]
+            a = values[states]
             total += int(x["count"]) * np.stack((a.min(axis=0), a.max(axis=0)), axis=1)
+        confirmed.append(100 * confirmed_total / n)
         bounds.append(100 * total / n)
         costs.append(
             [
@@ -79,6 +86,7 @@ def reconstruct(rows):
         )
     draws = (w @ np.reshape(bounds, (300, -1))).reshape(10001, len(names), 2)
     out = {"tokens": dict(zip(("PP", "PS", "SP", "SS"), (w[0] @ costs).tolist()))}
+    estimates = w[0] @ np.asarray(confirmed)
     for j, k in enumerate(names):
         level = 0.95
         if meta[0]["comparison"] == "fixed16" and meta[0]["match"] == "full":
@@ -88,6 +96,7 @@ def reconstruct(rows):
                 level = 0.9875
         p = (1 - level) / 2
         out[k] = dict(
+            estimate=estimates[j],
             bounds=draws[0, j].tolist(),
             ci=[np.quantile(draws[1:, j, 0], p), np.quantile(draws[1:, j, 1], 1 - p)],
             level=level,

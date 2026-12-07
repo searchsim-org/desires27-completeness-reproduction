@@ -32,8 +32,8 @@ Install NumPy with `python3 -m pip install numpy`. The commands below use the sa
 | Missing perspectives and complementary interviews | `python3 code/analysis/interviews.py` | [Perspectives](reference/), [selection](membership/), [judgments](judging/) |
 | Figure 1 and member selection | `python3 code/analysis/archive.py` | [Pool sizes and gains over one agent](results#how-much-does-pooling-add), [roles and selection](membership) |
 | Table 1, replies and recall | `python3 code/analysis/controlled.py` | [Means](results#what-does-exchange-add), [paired intervals](results#paired-differences), [other stopping rules](cost) |
-| Repeating each exchange | `python3 code/analysis/repeats.py` | [Second attempts](exchange/repeats) |
-| Table 1, both counts of additional perspectives | `python3 code/analysis/additional.py` | [Overlapping and identical groups](results#counting-additional-positions) |
+| Repeating each exchange | `python3 code/analysis/repeats.py` | [Repeated exchanges](exchange/repeats) |
+| Both counts of additional perspectives | `python3 code/analysis/additional.py` | [Overlapping and identical groups](results#counting-additional-positions) |
 | Figure 2 | [Figure commands](figures) | [Which replies qualify](exchange) and [how additions are grouped](additional) |
 | Independent judgments | `python3 code/analysis/review.py` | [Samples and agreement counts](judging#two-independent-checks) |
 | Consultation across models and collections | Same `archive.py` command as Figure 1 | [Samples](transfer), [recall](results#whom-should-a-society-consult) and [additions](results#positions-beyond-the-reference) |
@@ -42,8 +42,8 @@ The archive and controlled scripts write regenerated estimates to `build/`. The 
 
 ## Read the estimates
 
-[comparisons.csv](../dataset/estimates/comparisons.csv) gives the first method minus the second. For recall, differences are percentage points. For additional perspectives they are counts per question. The lower and upper estimates allow unclear judgments to go either way. The confidence interval also accounts for variation across questions. Empty fields do not apply. Check the paired count before comparing rows.
+[comparisons.csv](../dataset/estimates/comparisons.csv) gives the first method minus the second. For recall, differences are percentage points. For additional perspectives they are counts per question. The tables use confirmed matches. Subtract `b_total_low` from `a_total_low` for the difference in recall. The two limits on the difference allow unclear judgments to count either way. The confidence interval also accounts for variation across questions. Empty fields do not apply. Check the paired count before comparing rows.
 
-WildSCOPE gives each community equal weight. The broader analysis averages repeats within question and resamples questions within strata 2,000 times. Its 95% intervals apply to individual comparisons. The controlled analysis weights size strata within communities and uses 10,000 paired resamples. Its main intervals account for the three comparisons with access to later replies within each judge. Agents and turns from the same question stay together.
+WildSCOPE gives each community equal weight. The broader analysis averages repeats within question and resamples questions within the original groups 2,000 times. Its 95% intervals apply to individual comparisons. The controlled analysis weights the four reference size groups within each community and uses 10,000 paired resamples. Its main intervals account for the three comparisons with access to later replies within each judge. Agents and turns from the same question stay together.
 
 The [data dictionary](../dataset) describes sample overlap, missing values and passage numbering. The [field guide](https://huggingface.co/datasets/searchsim/agent-society-completeness/blob/main/GUIDE.md) explains how to find the corresponding replies and judgments on Hugging Face.
